@@ -105,6 +105,10 @@
     "settingsOptionFamily": {
       "es_es": "Familia",
       "en_us": "Family"
+    },
+    "settingsIntelligenceProviders": {
+      "es_es": "Proveedores de inteligencia",
+      "en_us": "Intelligence providers"
     }
   }
 }

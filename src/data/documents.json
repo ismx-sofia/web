@@ -146,6 +146,27 @@
        "sha256": "bf7a715ef019a9c6c3d2a70367c9c6e1c58918bfa284ec4119a7c0d046080e10"
       }
      }
+    },
+    {
+     "version": 261130,
+     "effective": "2026-11-30T07:30:00Z",
+     "material": false,
+     "changes": {
+      "es": "Añade la sección «Proveedores de terceros»: si vinculas Claude (Anthropic) o ChatGPT (OpenAI) con tu propia clave, tu pregunta y el texto de la entrada sobre la que preguntas salen de SofIA hacia ese proveedor, que puede conservarlos y usarlos para entrenar sus modelos según sus condiciones. Explica qué se envía y qué no, la custodia de tu clave, los costes, la edad mínima, la base jurídica y cómo desvincularlo.",
+      "en": "Adds the section «Third-party providers»: if you link Claude (Anthropic) or ChatGPT (OpenAI) with your own key, your question and the text of the entry you ask about leave SofIA for that provider, which may keep them and use them to train its models under its own terms. It explains what is sent and what is not, how your key is kept, the costs, the minimum age, the legal basis and how to unlink it.",
+      "ca": "Afegeix la secció «Proveïdors de tercers»: si vincules Claude (Anthropic) o ChatGPT (OpenAI) amb la teva pròpia clau, la teva pregunta i el text de l'entrada sobre la qual preguntes surten de SofIA cap a aquest proveïdor, que els pot conservar i fer servir per entrenar els seus models segons les seves condicions. Explica què s'envia i què no, la custòdia de la teva clau, els costos, l'edat mínima, la base jurídica i com desvincular-lo.",
+      "fr": "Ajoute la section « Fournisseurs tiers » : si tu associes Claude (Anthropic) ou ChatGPT (OpenAI) avec ta propre clé, ta question et le texte de l'entrée sur laquelle tu poses la question quittent SofIA vers ce fournisseur, qui peut les conserver et les utiliser pour entraîner ses modèles selon ses conditions. Elle explique ce qui est envoyé et ce qui ne l'est pas, la garde de ta clé, les coûts, l'âge minimum, la base juridique et comment le dissocier.",
+      "pt-BR": "Adiciona a seção «Provedores de terceiros»: se você vincular o Claude (Anthropic) ou o ChatGPT (OpenAI) com a sua própria chave, a sua pergunta e o texto da entrada sobre a qual você pergunta saem da SofIA para esse provedor, que pode guardá-los e usá-los para treinar os seus modelos segundo as suas condições. Explica o que é enviado e o que não é, a guarda da sua chave, os custos, a idade mínima, a base jurídica e como desvinculá-lo.",
+      "pt-PT": "Acrescenta a secção «Fornecedores terceiros»: se associares o Claude (Anthropic) ou o ChatGPT (OpenAI) com a tua própria chave, a tua pergunta e o texto da entrada sobre a qual perguntas saem da SofIA para esse fornecedor, que pode guardá-los e usá-los para treinar os seus modelos segundo as suas condições. Explica o que é enviado e o que não é, a guarda da tua chave, os custos, a idade mínima, a base jurídica e como desassociá-lo.",
+      "de": "Fügt den Abschnitt „Drittanbieter“ hinzu: Wenn du Claude (Anthropic) oder ChatGPT (OpenAI) mit deinem eigenen Schlüssel verknüpfst, gehen deine Frage und der Text des Eintrags, zu dem du fragst, von SofIA an diesen Anbieter, der sie nach seinen Bedingungen speichern und zum Training seiner Modelle verwenden kann. Erklärt, was gesendet wird und was nicht, wie dein Schlüssel verwahrt wird, die Kosten, das Mindestalter, die Rechtsgrundlage und wie du die Verknüpfung aufhebst.",
+      "it": "Aggiunge la sezione «Fornitori terzi»: se colleghi Claude (Anthropic) o ChatGPT (OpenAI) con la tua chiave, la tua domanda e il testo della pagina su cui chiedi escono da SofIA verso quel fornitore, che può conservarli e usarli per addestrare i suoi modelli secondo le sue condizioni. Spiega cosa viene inviato e cosa no, la custodia della tua chiave, i costi, l'età minima, la base giuridica e come scollegarlo."
+     },
+     "files": {
+      "es": {
+       "path": "ai/261130.html",
+       "sha256": "06a79bc5e6fdf8de35e1932338b914747fd2c19925a2ca5849ac0350019806ea"
+      }
+     }
     }
    ]
   },

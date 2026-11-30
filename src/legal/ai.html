@@ -1,8 +1,9 @@
-<!-- page: ai · title: Política de IA · description: Qué hace la inteligencia artificial de SofIA con tus entradas, dónde funciona, qué no hace y qué puedes decidir. · version: 261104 · since: 4 de noviembre de 2026 · lede: Qué hace la inteligencia artificial de SofIA con lo que escribes, dónde funciona, qué no hace nunca y qué puedes decidir tú. -->
+<!-- page: ai · title: Política de IA · description: Qué hace la inteligencia artificial de SofIA con tus entradas, dónde funciona, qué no hace y qué puedes decidir. · version: 261130 · since: 30 de noviembre de 2026 · lede: Qué hace la inteligencia artificial de SofIA con lo que escribes, dónde funciona, qué no hace nunca y qué puedes decidir tú. -->
 
 <section id="summary" data-title="Lo esencial" data-was="resumen">
 <div class="callout">
-<p><b>Dónde funciona:</b> en nuestros propios servidores, en Alemania, con modelos abiertos que ejecutamos nosotros. Tus entradas no se envían a OpenAI, Anthropic, Google ni a ningún otro proveedor de IA.</p>
+<p><b>Dónde funciona:</b> en nuestros propios servidores, en Alemania, con modelos abiertos que ejecutamos nosotros. Tus entradas no se envían a OpenAI, Anthropic, Google ni a ningún otro proveedor de IA, salvo que tú vincules uno con tu propia clave.</p>
+<p><b>Proveedores de terceros:</b> si vinculas Claude (Anthropic) o ChatGPT (OpenAI), lo que preguntas sobre una entrada tuya y el texto de esa entrada salen de SofIA hacia ese proveedor, que puede conservarlo y usarlo para entrenar sus modelos según sus condiciones. Es voluntario y lo puedes deshacer cuando quieras (ver <a href="#third-party">Proveedores de terceros</a>).</p>
 <p><b>Lo que nunca hacemos:</b> entrenar modelos con tu diario, venderlo, ni usarlo para elegir anuncios.</p>
 <p><b>Lo que hace:</b> transcribir tus audios y vídeos, resumir tus entradas, detectar de qué temas hablan para buscarlas, recomendarlas y velar lo sensible a quien no quiere verlo, proponerte ideas sobre las que escribir y revisar lo que se comparte según las <a href="/guidelines">Normas</a>. Y, cuando tú se lo pides, ayudarte a escribir y conversar sobre tu diario, con una cuota según tu plan.</p>
 <p><b>Tu consentimiento:</b> las herramientas que pides y la conversación con tu diario solo funcionan si activas «Habilitar inteligencia» en {path:settingsTitle,settingsOptionIntelligence}. Activarlo es dar tu consentimiento a esta política, y apagarlo lo retira cuando quieras, sin perder nada de tu diario. Lo que SofIA hace en todas tus entradas forma parte del diario y lo cubre el <a href="/consent-journal">consentimiento del diario</a>.</p>
@@ -20,6 +21,7 @@
 <tr><td>El reconocimiento de voz de tu móvil</td><td>Dictar un pensamiento rápido o una entrada</td><td>Tu móvil, sin conexión</td></tr>
 </tbody></table></div>
 <p>Nuestros servidores están alquilados a IONOS en Alemania y los modelos funcionan en una red privada, sin salida a servicios de IA de terceros. Cada resultado guarda qué modelo lo produjo.</p>
+<p>Si tu dispositivo tiene su propio modelo y activas «Utilizar modelo local», algunas herramientas responden en tu dispositivo y el texto no sale de él. Si vinculas un proveedor de terceros, responde él en la conversación sobre una entrada; lo explica <a href="#third-party">Proveedores de terceros</a>.</p>
 </section>
 
 <section id="entries" data-title="Qué hace con tus entradas" data-was="entradas">
@@ -46,6 +48,33 @@
 <p>Nada de esto ocurre si no tocas una herramienta. Las herramientas gastan tu cuota, que depende de tu plan: cuenta lo que el modelo procesa, en ventanas de 4 horas y de 7 días, y la ves en porcentaje en {path:settingsTitle,settingsOptionIntelligence}. Las reglas completas están en las <a href="/subscription">Condiciones de la suscripción</a>.</p>
 </section>
 
+<section id="third-party" data-title="Proveedores de terceros" data-was="terceros">
+<p>Además de la inteligencia de SofIA y del modelo de tu dispositivo, puedes vincular en {path:settingsTitle,settingsOptionIntelligence,settingsIntelligenceProviders} un proveedor de inteligencia de otra empresa con tu propia clave: hoy, <b>Claude</b> (Anthropic) y <b>ChatGPT</b> (OpenAI). Si lo eliges como proveedor por defecto, o para una conversación, ese proveedor responde a tus preguntas sobre una entrada de tu diario en lugar de SofIA. Las herramientas que usas mientras escribes las sigue atendiendo SofIA o tu dispositivo. Vincularlo es voluntario.</p>
+<h3 id="third-party-data" data-was="terceros-datos">Qué sale de SofIA y a dónde va</h3>
+<p>Con cada pregunta, SofIA envía al proveedor tu pregunta, el texto de la entrada sobre la que preguntas (dividido en frases numeradas, con su título y su fecha) y la primera frase de las respuestas anteriores de esa conversación junto con tus preguntas anteriores. Solo se envían entradas tuyas: nunca entradas de otras personas, tus datos de salud, tu perfil personal ni tus credenciales. Si lo que escribes o la entrada muestran señales de riesgo, no se envía nada y la app te muestra los recursos de ayuda.</p>
+<p>El texto viaja cifrado a los servidores del proveedor, <b>fuera de los sistemas de SofIA</b>, que pueden estar fuera del Espacio Económico Europeo. Desde ese momento, el tratamiento de lo enviado lo decide el proveedor con sus propias condiciones, que aceptas con él al crear tu clave.</p>
+<h3 id="third-party-training" data-was="terceros-entrenamiento">El proveedor puede usar tus datos para entrenar sus modelos</h3>
+<p><b>Lo que envías a un proveedor de terceros sale del control de SofIA: el proveedor puede conservarlo y usarlo para entrenar o mejorar sus modelos según sus condiciones y la configuración de tu cuenta con él.</b> Esto es lo que dicen hoy sus condiciones para las claves de API (comprobado el 29 de noviembre de 2026; pueden cambiar sin que SofIA lo sepa):</p>
+<div class="table"><table>
+<thead><tr><th>Proveedor</th><th>Entrenamiento</th><th>Conservación</th></tr></thead>
+<tbody>
+<tr><td>Anthropic (Claude)</td><td>No usa lo enviado por su API para entrenar, salvo que des permiso en tu cuenta</td><td>Lo borra a los 30 días; hasta 90 días si lo marca por su política de uso</td></tr>
+<tr><td>OpenAI (ChatGPT)</td><td>No usa lo enviado por su API para entrenar, salvo que des permiso en tu cuenta</td><td>SofIA le pide que no guarde la respuesta; conserva registros de abuso hasta 30 días</td></tr>
+</tbody></table></div>
+<p>La inteligencia de Google no está disponible en SofIA: en su nivel gratuito puede usar lo enviado para mejorar sus productos, y personas pueden revisarlo. Revisa las condiciones del proveedor antes de vincularlo. SofIA no puede pedir al proveedor que borre lo que ya le enviaste: tienes que pedírselo tú.</p>
+<h3 id="third-party-terms" data-was="terceros-condiciones">Responsabilidad, costes y tu clave</h3>
+<ul>
+<li><b>La relación con el proveedor es tuya:</b> su contrato, su facturación, sus límites y su servicio. SofIA no responde de lo que el proveedor haga con lo enviado ni de sus respuestas, que pueden contener errores. SofIA sigue aplicando sus filtros de seguridad a lo que se muestra.</li>
+<li><b>Costes:</b> cada pregunta la cobra el proveedor a tu cuenta con él, según sus tarifas, y no gasta tu cuota de SofIA. Si tu cuenta no tiene saldo o llega a su límite, la app te lo dice y no responde.</li>
+<li><b>Tu clave</b> se guarda cifrada con una clave que no está en la base de datos y solo se descifra en el servidor de SofIA para una pregunta. Nunca se muestra entera: solo ves cómo empieza y sus cuatro últimos caracteres. Al desvincular el proveedor, se borra. Conviene crear una clave solo para SofIA y fijarle un límite de gasto en la consola del proveedor.</li>
+<li><b>Lo que SofIA guarda:</b> tus conversaciones con cualquier proveedor, cifradas y durante 30 días, para que puedas consultarlas en el historial; después se borran. Guarda también, sin texto, qué proveedor respondió, cuándo y cuánto ocupó cada pregunta, para la seguridad del servicio y para mostrarte tu uso.</li>
+<li><b>Edad:</b> solo una cuenta de mayor de edad puede vincular un proveedor de terceros. Si tu cuenta pasa a considerarse de menor de edad, los proveedores vinculados se desvinculan y sus claves se borran.</li>
+</ul>
+<h3 id="third-party-rights" data-was="terceros-derechos">Base jurídica, derechos y riesgos</h3>
+<p>El envío a un proveedor de terceros se basa en tu consentimiento explícito (artículo 9.2.a del RGPD), que das al vincularlo, después de leer esta sección. Puedes retirarlo en cualquier momento desvinculando el proveedor o apagando «Habilitar inteligencia»; la retirada no afecta a lo enviado antes. Mantienes tus derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad frente a SofIA, y los que te reconozca el proveedor frente a él.</p>
+<p>Al usar un proveedor de terceros, el contenido de tu diario queda sujeto a las prácticas, la seguridad y la legislación del proveedor y del país donde lo trate. Si no quieres asumir estos riesgos, usa la inteligencia de SofIA o el modelo de tu dispositivo.</p>
+</section>
+
 <section id="recommendations" data-title="Recomendaciones y búsqueda" data-was="recomendaciones">
 <p>Con los temas de lo que lees, lo que te gusta, guardas o comentas, y los intereses que elegiste al registrarte, calculamos tus afinidades y las usamos para ordenar Para ti y la búsqueda. Los criterios están en la sección 3 de los <a href="/terms#recommendations">Términos</a>.</p>
 <p>Tus afinidades se calculan siempre; si apagas {path:settingsTitle,settingsOptionPreferences,settingsPreferencesInterests} › «Usar mis intereses para ordenar», dejan de usarse, y con «Restablecer intereses» empiezan de cero.</p>
@@ -68,7 +97,7 @@
 <section id="what-it-does-not-do" data-title="Lo que no hace" data-was="no-hace">
 <ul>
 <li><b>No entrena modelos</b> con tu diario, ni lo usa para ajustarlos. Cuando un tema propuesto por el modelo no está en el catálogo, una persona decide si se añade el concepto; nunca se añade solo.</li>
-<li><b>No envía tu contenido a terceros</b> para que lo procese una IA.</li>
+<li><b>No envía tu contenido a terceros</b> para que lo procese una IA, salvo a un proveedor que tú vincules (ver <a href="#third-party">Proveedores de terceros</a>).</li>
 <li><b>No toma decisiones con efectos jurídicos sobre ti</b>, salvo en moderación, donde siempre puedes recurrir y pedir que lo revise una persona.</li>
 <li><b>No es un consejo profesional</b>: ni médico, ni psicológico, ni jurídico, ni financiero.</li>
 <li><b>No interviene en los anuncios</b>: ningún dato de tu diario viaja en la petición de un anuncio.</li>
@@ -86,6 +115,8 @@
 <tr><td>No ver contenidos sensibles de otros</td><td>{path:settingsTitle,settingsOptionPreferences,settingsPreferencesSensitive}</td></tr>
 <tr><td>Que nada de una entrada siga procesado</td><td>Bórrala: a los 30 días desaparece con todo lo que la IA obtuvo de ella</td></tr>
 <tr><td>Ver cuánto llevas de tu cuota</td><td>{path:settingsTitle,settingsOptionIntelligence}</td></tr>
+<tr><td>Que responda un proveedor de terceros</td><td>Vincúlalo en {path:settingsTitle,settingsOptionIntelligence,settingsIntelligenceProviders} y elígelo como proveedor por defecto</td></tr>
+<tr><td>Que tu diario no salga hacia un proveedor de terceros</td><td>No lo vincules, o desvincúlalo en {path:settingsTitle,settingsOptionIntelligence,settingsIntelligenceProviders}</td></tr>
 <tr><td>Que no se envíe nada a la IA mientras escribes</td><td>No toques las herramientas: solo se usan cuando las pides</td></tr>
 <tr><td>Que una decisión de moderación la revise una persona</td><td>Recúrrela en {path:settingsTitle,settingsOptionLegal,settingsLegalModeration}</td></tr>
 </tbody></table></div>
