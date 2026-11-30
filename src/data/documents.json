@@ -1,6 +1,6 @@
 {
  "_doc": "Registry of the published versions of the legal documents (plan 261022-documentos-legales). One entry per version: `id` is the document in user_legal_document_type, `web` its URL slug, `version` YYMMDD of its effective date in Europe/Madrid, `material` → requires_acceptance, `changes` the «what changes» per i18n file (none on a first version), `files` the frozen bytes per web language with their sha256 and, for the versions published before /documents, the old URL they keep serving (`legacy`). A frozen file never changes: the build refuses one whose bytes no longer match. `serial` grows with every change of what the manifest says (core refuses a lower one, or the same one with other bytes). A document may list `withdrawn` versions (out of `versions`); a version that comes before others already published lists in theirs `includes`. `removed` lists the documents taken out of the history on purpose, deleted from core in the same window by its script (plan 261123 D18: the permission for Explorar became part of «Acompañar la cuenta de un menor»): signing does not ask them to stay. `reset` is the serial at which the history restarted (Israel, 04-11-2026, before launch: one version per document, the previous ones and their acceptances deleted): against a published manifest of a lower serial, signing it does not ask the old versions to stay.",
- "serial": 11,
+ "serial": 12,
  "documents": [
   {
    "id": "terms",
@@ -186,6 +186,27 @@
       "es": {
        "path": "ai/261201.html",
        "sha256": "fda2207dda20e061e586a229e4340411e71099c93b675d57ab7cf08bb7c14fc2"
+      }
+     }
+    },
+    {
+     "version": 261202,
+     "effective": "2026-12-02T00:00:00+01:00",
+     "material": false,
+     "changes": {
+      "es": "Explica que la conversación con tu diario y las herramientas que te hablan reciben una ficha breve para dirigirse a ti: tu género gramatical y, en la conversación, tu nombre, tu franja de edad y la fecha de hoy. Nunca sale a proveedores de terceros.",
+      "en": "Explains that the conversation with your journal and the tools that speak to you receive a short card to address you: your grammatical gender and, in the conversation, your name, your age range and today's date. It never goes to third-party providers.",
+      "ca": "Explica que la conversa amb el teu diari i les eines que et parlen reben una fitxa breu per adreçar-se a tu: el teu gènere gramatical i, a la conversa, el teu nom, la teva franja d'edat i la data d'avui. Mai no surt cap a proveïdors de tercers.",
+      "fr": "Explique que la conversation avec ton journal et les outils qui s'adressent à toi reçoivent une courte fiche pour te parler : ton genre grammatical et, dans la conversation, ton prénom, ta tranche d'âge et la date du jour. Elle n'est jamais envoyée à des fournisseurs tiers.",
+      "pt-BR": "Explica que a conversa com o seu diário e as ferramentas que falam com você recebem uma ficha breve para se dirigir a você: o seu gênero gramatical e, na conversa, o seu nome, a sua faixa etária e a data de hoje. Ela nunca vai para provedores de terceiros.",
+      "pt-PT": "Explica que a conversa com o teu diário e as ferramentas que falam contigo recebem uma ficha breve para se dirigirem a ti: o teu género gramatical e, na conversa, o teu nome, a tua faixa etária e a data de hoje. Nunca sai para fornecedores de terceiros.",
+      "de": "Erklärt, dass das Gespräch mit deinem Tagebuch und die Werkzeuge, die dich ansprechen, eine kurze Karte erhalten, um dich anzusprechen: dein grammatisches Geschlecht und im Gespräch deinen Namen, deine Altersgruppe und das heutige Datum. Sie geht nie an Drittanbieter.",
+      "it": "Spiega che la conversazione con il tuo diario e gli strumenti che ti parlano ricevono una breve scheda per rivolgersi a te: il tuo genere grammaticale e, nella conversazione, il tuo nome, la tua fascia d'età e la data di oggi. Non viene mai inviata a fornitori terzi."
+     },
+     "files": {
+      "es": {
+       "path": "ai/261202.html",
+       "sha256": "bcda73b2acd9adfc8447bac951fb56eba3dab16b8b28bf6ee80122caf4fa6afb"
       }
      }
     }
