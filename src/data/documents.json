@@ -1,6 +1,6 @@
 {
  "_doc": "Registry of the published versions of the legal documents (plan 261022-documentos-legales). One entry per version: `id` is the document in user_legal_document_type, `web` its URL slug, `version` YYMMDD of its effective date in Europe/Madrid, `material` → requires_acceptance, `changes` the «what changes» per i18n file (none on a first version), `files` the frozen bytes per web language with their sha256 and, for the versions published before /documents, the old URL they keep serving (`legacy`). A frozen file never changes: the build refuses one whose bytes no longer match. `serial` grows with every change of what the manifest says (core refuses a lower one, or the same one with other bytes). A document may list `withdrawn` versions (out of `versions`); a version that comes before others already published lists in theirs `includes`. `removed` lists the documents taken out of the history on purpose, deleted from core in the same window by its script (plan 261123 D18: the permission for Explorar became part of «Acompañar la cuenta de un menor»): signing does not ask them to stay. `reset` is the serial at which the history restarted (Israel, 04-11-2026, before launch: one version per document, the previous ones and their acceptances deleted): against a published manifest of a lower serial, signing it does not ask the old versions to stay.",
- "serial": 12,
+ "serial": 13,
  "documents": [
   {
    "id": "terms",
@@ -207,6 +207,27 @@
       "es": {
        "path": "ai/261202.html",
        "sha256": "bcda73b2acd9adfc8447bac951fb56eba3dab16b8b28bf6ee80122caf4fa6afb"
+      }
+     }
+    },
+    {
+     "version": 261203,
+     "effective": "2026-12-03T00:00:00+01:00",
+     "material": false,
+     "changes": {
+      "es": "Corrige «Lo que puedes decidir»: sin género en tu perfil, la IA no recibe ninguna concordancia y responde como sin ficha; ya no promete responder sin formas con género.",
+      "en": "Corrects «What you can decide»: without a gender in your profile, the AI receives no grammatical agreement and answers as without a card; it no longer promises answers without gendered forms.",
+      "ca": "Corregeix «El que pots decidir»: sense gènere al teu perfil, la IA no rep cap concordança i respon com sense fitxa; ja no promet respondre sense formes amb gènere.",
+      "fr": "Corrige « Ce que tu peux décider » : sans genre dans ton profil, l'IA ne reçoit aucun accord grammatical et répond comme sans fiche ; elle ne promet plus de répondre sans formes genrées.",
+      "pt-BR": "Corrige «O que você pode decidir»: sem gênero no seu perfil, a IA não recebe nenhuma concordância e responde como sem ficha; não promete mais responder sem formas com gênero.",
+      "pt-PT": "Corrige «O que podes decidir»: sem género no teu perfil, a IA não recebe nenhuma concordância e responde como sem ficha; já não promete responder sem formas com género.",
+      "de": "Korrigiert „Was du entscheiden kannst“: Ohne Geschlecht in deinem Profil erhält die KI keine grammatische Angleichung und antwortet wie ohne Karte; sie verspricht keine Antworten ohne geschlechtsspezifische Formen mehr.",
+      "it": "Corregge «Cosa puoi decidere»: senza genere nel tuo profilo, l'IA non riceve alcuna concordanza e risponde come senza scheda; non promette più di rispondere senza forme di genere."
+     },
+     "files": {
+      "es": {
+       "path": "ai/261203.html",
+       "sha256": "15434946724eaf32658f50d4de4672042ce1aaddb0e1030d7e8a7b5e292a1363"
       }
      }
     }
