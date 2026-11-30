@@ -1,4 +1,4 @@
-<!-- page: ai · title: Política de IA · description: Qué hace la inteligencia artificial de SofIA con tus entradas, dónde funciona, qué no hace y qué puedes decidir. · version: 261130 · since: 30 de noviembre de 2026 · lede: Qué hace la inteligencia artificial de SofIA con lo que escribes, dónde funciona, qué no hace nunca y qué puedes decidir tú. -->
+<!-- page: ai · title: Política de IA · description: Qué hace la inteligencia artificial de SofIA con tus entradas, dónde funciona, qué no hace y qué puedes decidir. · version: 261201 · since: 1 de diciembre de 2026 · lede: Qué hace la inteligencia artificial de SofIA con lo que escribes, dónde funciona, qué no hace nunca y qué puedes decidir tú. -->
 
 <section id="summary" data-title="Lo esencial" data-was="resumen">
 <div class="callout">
@@ -49,19 +49,21 @@
 </section>
 
 <section id="third-party" data-title="Proveedores de terceros" data-was="terceros">
-<p>Además de la inteligencia de SofIA y del modelo de tu dispositivo, puedes vincular en {path:settingsTitle,settingsOptionIntelligence,settingsIntelligenceProviders} un proveedor de inteligencia de otra empresa con tu propia clave: hoy, <b>Claude</b> (Anthropic) y <b>ChatGPT</b> (OpenAI). Si lo eliges como proveedor por defecto, o para una conversación, ese proveedor responde a tus preguntas sobre una entrada de tu diario en lugar de SofIA. Las herramientas que usas mientras escribes las sigue atendiendo SofIA o tu dispositivo. Vincularlo es voluntario.</p>
+<p>Además de la inteligencia de SofIA y del modelo de tu dispositivo, puedes vincular en {path:settingsTitle,settingsOptionIntelligence,settingsIntelligenceProviders} un proveedor de inteligencia de otra empresa con tu propia clave: hoy, <b>Claude</b> (Anthropic), <b>ChatGPT</b> (OpenAI) y <b>Gemini</b> (Google). Si lo eliges como proveedor por defecto, o para una conversación, ese proveedor responde a tus preguntas sobre una entrada de tu diario en lugar de SofIA. Las herramientas que usas mientras escribes las sigue atendiendo SofIA o tu dispositivo. Vincularlo es voluntario.</p>
 <h3 id="third-party-data" data-was="terceros-datos">Qué sale de SofIA y a dónde va</h3>
 <p>Con cada pregunta, SofIA envía al proveedor tu pregunta, el texto de la entrada sobre la que preguntas (dividido en frases numeradas, con su título y su fecha) y la primera frase de las respuestas anteriores de esa conversación junto con tus preguntas anteriores. Solo se envían entradas tuyas: nunca entradas de otras personas, tus datos de salud, tu perfil personal ni tus credenciales. Si lo que escribes o la entrada muestran señales de riesgo, no se envía nada y la app te muestra los recursos de ayuda.</p>
 <p>El texto viaja cifrado a los servidores del proveedor, <b>fuera de los sistemas de SofIA</b>, que pueden estar fuera del Espacio Económico Europeo. Desde ese momento, el tratamiento de lo enviado lo decide el proveedor con sus propias condiciones, que aceptas con él al crear tu clave.</p>
 <h3 id="third-party-training" data-was="terceros-entrenamiento">El proveedor puede usar tus datos para entrenar sus modelos</h3>
-<p><b>Lo que envías a un proveedor de terceros sale del control de SofIA: el proveedor puede conservarlo y usarlo para entrenar o mejorar sus modelos según sus condiciones y la configuración de tu cuenta con él.</b> Esto es lo que dicen hoy sus condiciones para las claves de API (comprobado el 29 de noviembre de 2026; pueden cambiar sin que SofIA lo sepa):</p>
+<p><b>Lo que envías a un proveedor de terceros sale del control de SofIA: el proveedor puede conservarlo y usarlo para entrenar o mejorar sus modelos según sus condiciones y la configuración de tu cuenta con él.</b> Esto es lo que dicen hoy sus condiciones para las claves de API (comprobado el 30 de noviembre de 2026; pueden cambiar sin que SofIA lo sepa):</p>
 <div class="table"><table>
 <thead><tr><th>Proveedor</th><th>Entrenamiento</th><th>Conservación</th></tr></thead>
 <tbody>
 <tr><td>Anthropic (Claude)</td><td>No usa lo enviado por su API para entrenar, salvo que des permiso en tu cuenta</td><td>Lo borra a los 30 días; hasta 90 días si lo marca por su política de uso</td></tr>
 <tr><td>OpenAI (ChatGPT)</td><td>No usa lo enviado por su API para entrenar, salvo que des permiso en tu cuenta</td><td>SofIA le pide que no guarde la respuesta; conserva registros de abuso hasta 30 días</td></tr>
+<tr><td>Google (Gemini)</td><td>Con una clave de un proyecto con facturación activa, no usa lo enviado para mejorar sus productos. Sin facturación (su nivel gratuito), sí lo usa, y personas pueden revisarlo</td><td>Con facturación, guarda registros durante un tiempo limitado, solo para detectar abusos</td></tr>
 </tbody></table></div>
-<p>La inteligencia de Google no está disponible en SofIA: en su nivel gratuito puede usar lo enviado para mejorar sus productos, y personas pueden revisarlo. Revisa las condiciones del proveedor antes de vincularlo. SofIA no puede pedir al proveedor que borre lo que ya le enviaste: tienes que pedírselo tú.</p>
+<p><b>Gemini solo se puede usar en SofIA con una clave de un proyecto de Google con facturación activa.</b> En su nivel gratuito, Google usa lo enviado para mejorar sus productos y personas pueden revisarlo, y sus condiciones no permiten ese nivel en aplicaciones que se ofrecen en Europa. SofIA no puede comprobar de antemano si tu proyecto tiene facturación: al vincular Gemini, declaras que la tiene. Si Google responde que la clave usa su nivel gratuito o que el proyecto no tiene facturación, la app te lo dice y no responde.</p>
+<p>Revisa las condiciones del proveedor antes de vincularlo. SofIA no puede pedir al proveedor que borre lo que ya le enviaste: tienes que pedírselo tú.</p>
 <h3 id="third-party-terms" data-was="terceros-condiciones">Responsabilidad, costes y tu clave</h3>
 <ul>
 <li><b>La relación con el proveedor es tuya:</b> su contrato, su facturación, sus límites y su servicio. SofIA no responde de lo que el proveedor haga con lo enviado ni de sus respuestas, que pueden contener errores. SofIA sigue aplicando sus filtros de seguridad a lo que se muestra.</li>

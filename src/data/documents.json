@@ -1,6 +1,6 @@
 {
  "_doc": "Registry of the published versions of the legal documents (plan 261022-documentos-legales). One entry per version: `id` is the document in user_legal_document_type, `web` its URL slug, `version` YYMMDD of its effective date in Europe/Madrid, `material` → requires_acceptance, `changes` the «what changes» per i18n file (none on a first version), `files` the frozen bytes per web language with their sha256 and, for the versions published before /documents, the old URL they keep serving (`legacy`). A frozen file never changes: the build refuses one whose bytes no longer match. `serial` grows with every change of what the manifest says (core refuses a lower one, or the same one with other bytes). A document may list `withdrawn` versions (out of `versions`); a version that comes before others already published lists in theirs `includes`. `removed` lists the documents taken out of the history on purpose, deleted from core in the same window by its script (plan 261123 D18: the permission for Explorar became part of «Acompañar la cuenta de un menor»): signing does not ask them to stay. `reset` is the serial at which the history restarted (Israel, 04-11-2026, before launch: one version per document, the previous ones and their acceptances deleted): against a published manifest of a lower serial, signing it does not ask the old versions to stay.",
- "serial": 10,
+ "serial": 11,
  "documents": [
   {
    "id": "terms",
@@ -165,6 +165,27 @@
       "es": {
        "path": "ai/261130.html",
        "sha256": "06a79bc5e6fdf8de35e1932338b914747fd2c19925a2ca5849ac0350019806ea"
+      }
+     }
+    },
+    {
+     "version": 261201,
+     "effective": "2026-12-01T00:00:00+01:00",
+     "material": false,
+     "changes": {
+      "es": "Añade Gemini (Google) a los proveedores de terceros, solo con una clave de un proyecto de Google con facturación activa: en su nivel gratuito, Google usa lo enviado para mejorar sus productos.",
+      "en": "Adds Gemini (Google) to the third-party providers, only with a key from a Google project with active billing: on its free tier, Google uses what is sent to improve its products.",
+      "ca": "Afegeix Gemini (Google) als proveïdors de tercers, només amb una clau d'un projecte de Google amb facturació activa: en el seu nivell gratuït, Google fa servir el que s'envia per millorar els seus productes.",
+      "fr": "Ajoute Gemini (Google) aux fournisseurs tiers, uniquement avec une clé d'un projet Google dont la facturation est active : dans son offre gratuite, Google utilise ce qui est envoyé pour améliorer ses produits.",
+      "pt-BR": "Adiciona o Gemini (Google) aos provedores de terceiros, só com uma chave de um projeto do Google com faturamento ativo: no nível gratuito, o Google usa o que é enviado para melhorar seus produtos.",
+      "pt-PT": "Acrescenta o Gemini (Google) aos fornecedores de terceiros, só com uma chave de um projeto da Google com faturação ativa: no nível gratuito, a Google usa o que é enviado para melhorar os seus produtos.",
+      "de": "Fügt Gemini (Google) zu den Drittanbietern hinzu, nur mit einem Schlüssel aus einem Google-Projekt mit aktiver Abrechnung: In der kostenlosen Stufe nutzt Google das Gesendete, um seine Produkte zu verbessern.",
+      "it": "Aggiunge Gemini (Google) ai fornitori terzi, solo con una chiave di un progetto Google con fatturazione attiva: nel livello gratuito, Google usa ciò che viene inviato per migliorare i suoi prodotti."
+     },
+     "files": {
+      "es": {
+       "path": "ai/261201.html",
+       "sha256": "fda2207dda20e061e586a229e4340411e71099c93b675d57ab7cf08bb7c14fc2"
       }
      }
     }

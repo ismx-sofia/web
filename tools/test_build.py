@@ -253,6 +253,9 @@ class BuildTest(unittest.TestCase):
                 continue
             text = live(text)
             for b in bad:
+                # Gemini is a provider of others since the AI policy 261201: only its page and history name it.
+                if b == "Gemini" and (page.endswith("ai.html") or "documents/ai/" in page):
+                    continue
                 self.assertNotIn(b, text, f"{page}: {b}")
             for m in re.finditer(r"extremo a extremo", text):
                 self.assertIn("no es", text[max(0, m.start() - 40):m.start()].lower(), f"{page}: end-to-end claim")
