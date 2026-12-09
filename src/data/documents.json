@@ -1,6 +1,6 @@
 {
  "_doc": "Registry of the published versions of the legal documents (plan 261022-documentos-legales). One entry per version: `id` is the document in user_legal_document_type, `web` its URL slug, `version` YYMMDD of its effective date in Europe/Madrid, `material` → requires_acceptance, `changes` the «what changes» per i18n file (none on a first version), `files` the frozen bytes per web language with their sha256 and, for the versions published before /documents, the old URL they keep serving (`legacy`). A frozen file never changes: the build refuses one whose bytes no longer match. `serial` grows with every change of what the manifest says (core refuses a lower one, or the same one with other bytes). A document may list `withdrawn` versions (out of `versions`); a version that comes before others already published lists in theirs `includes`. `removed` lists the documents taken out of the history on purpose, deleted from core in the same window by its script (plan 261123 D18: the permission for Explorar became part of «Acompañar la cuenta de un menor»): signing does not ask them to stay. `reset` is the serial at which the history restarted (Israel, 04-11-2026, before launch: one version per document, the previous ones and their acceptances deleted): against a published manifest of a lower serial, signing it does not ask the old versions to stay.",
- "serial": 13,
+ "serial": 14,
  "documents": [
   {
    "id": "terms",
@@ -125,6 +125,27 @@
        "sha256": "6ec9757c9a3cafdddb7875bdd42e77071cee070d1e6c0eb22cbf8ac88a7cf1b4"
       }
      }
+    },
+    {
+     "version": 261210,
+     "effective": "2026-12-10T08:00:00+01:00",
+     "material": false,
+     "changes": {
+      "es": "Contamos cómo guardamos tu diario cifrado con una llave propia de tu cuenta, qué no va cifrado y por qué, y el registro de quién lee tu diario, que puedes consultar en tu copia de datos. La copia incluye ahora todos tus datos, y detallamos las copias de seguridad, los plazos reales de lo que lees y de los registros técnicos, y el proveedor de IA que vincules.",
+      "en": "We explain how your journal is stored encrypted with a key of your own account, what isn't encrypted and why, and the log of who reads your journal, which you can check in the copy of your data. That copy now includes all your data, and we detail the backups, the actual periods for what you read and for technical logs, and the AI provider you link.",
+      "ca": "Expliquem com desem el teu diari xifrat amb una clau pròpia del teu compte, què no va xifrat i per què, i el registre de qui llegeix el teu diari, que pots consultar a la còpia de les teves dades. La còpia ara inclou totes les teves dades, i detallem les còpies de seguretat, els terminis reals del que llegeixes i dels registres tècnics, i el proveïdor d'IA que vinculis.",
+      "fr": "Nous expliquons comment ton journal est enregistré chiffré avec une clé propre à ton compte, ce qui n'est pas chiffré et pourquoi, et le registre de qui lit ton journal, que tu peux consulter dans la copie de tes données. Cette copie inclut désormais toutes tes données, et nous détaillons les sauvegardes, les durées réelles de ce que tu lis et des journaux techniques, et le fournisseur d'IA que tu associes.",
+      "pt-BR": "Explicamos como seu diário é guardado criptografado com uma chave própria da sua conta, o que não é criptografado e por quê, e o registro de quem lê o seu diário, que você pode consultar na cópia dos seus dados. Essa cópia agora inclui todos os seus dados, e detalhamos os backups, os prazos reais do que você lê e dos registros técnicos, e o provedor de IA que você vincular.",
+      "pt-PT": "Explicamos como o teu diário é guardado cifrado com uma chave própria da tua conta, o que não é cifrado e porquê, e o registo de quem lê o teu diário, que podes consultar na cópia dos teus dados. Essa cópia inclui agora todos os teus dados, e detalhamos as cópias de segurança, os prazos reais do que lês e dos registos técnicos, e o fornecedor de IA que associares.",
+      "de": "Wir erklären, wie dein Tagebuch verschlüsselt mit einem eigenen Schlüssel deines Kontos gespeichert wird, was nicht verschlüsselt ist und warum, und das Protokoll darüber, wer dein Tagebuch liest, das du in der Kopie deiner Daten einsehen kannst. Diese Kopie enthält jetzt alle deine Daten, und wir beschreiben die Sicherungskopien, die tatsächlichen Fristen für das, was du liest, und für technische Protokolle sowie den KI-Anbieter, den du verknüpfst.",
+      "it": "Spieghiamo come il tuo diario viene salvato cifrato con una chiave propria del tuo account, cosa non è cifrato e perché, e il registro di chi legge il tuo diario, che puoi consultare nella copia dei tuoi dati. Quella copia ora include tutti i tuoi dati, e descriviamo i backup, i tempi reali di ciò che leggi e dei registri tecnici, e il fornitore di IA che colleghi."
+     },
+     "files": {
+      "es": {
+       "path": "privacy/261210.html",
+       "sha256": "dfdd16267eaca85824bb748ba03fe35c7e3a99cf76f681e9e5fca26a8cab2e95"
+      }
+     }
     }
    ]
   },
@@ -228,6 +249,27 @@
       "es": {
        "path": "ai/261203.html",
        "sha256": "15434946724eaf32658f50d4de4672042ce1aaddb0e1030d7e8a7b5e292a1363"
+      }
+     }
+    },
+    {
+     "version": 261210,
+     "effective": "2026-12-10T08:00:00+01:00",
+     "material": false,
+     "changes": {
+      "es": "Lo que la IA obtiene de tus entradas se guarda cifrado con la llave de tu cuenta, y cada vez que nuestros procesos o la moderación leen tu diario queda anotado en un registro que puedes consultar. Explica también qué queda sin cifrar y que la conversación con tu diario se guarda cifrada 30 días.",
+      "en": "What the AI derives from your entries is stored encrypted with your account's key, and every time our processes or moderation read your journal it is recorded in a log you can check. It also explains what stays unencrypted and that the conversation with your journal is kept encrypted for 30 days.",
+      "ca": "El que la IA obté de les teves entrades es desa xifrat amb la clau del teu compte, i cada vegada que els nostres processos o la moderació llegeixen el teu diari queda anotat en un registre que pots consultar. També explica què queda sense xifrar i que la conversa amb el teu diari es desa xifrada 30 dies.",
+      "fr": "Ce que l'IA tire de tes entrées est enregistré chiffré avec la clé de ton compte, et chaque fois que nos processus ou la modération lisent ton journal, c'est consigné dans un registre que tu peux consulter. Elle explique aussi ce qui reste non chiffré et que la conversation avec ton journal est conservée chiffrée pendant 30 jours.",
+      "pt-BR": "O que a IA obtém dos seus registros é guardado criptografado com a chave da sua conta, e cada vez que nossos processos ou a moderação leem o seu diário fica anotado em um registro que você pode consultar. Explica também o que fica sem criptografia e que a conversa com o seu diário é guardada criptografada por 30 dias.",
+      "pt-PT": "O que a IA obtém dos teus registos é guardado cifrado com a chave da tua conta, e cada vez que os nossos processos ou a moderação leem o teu diário fica anotado num registo que podes consultar. Explica também o que fica sem cifra e que a conversa com o teu diário é guardada cifrada durante 30 dias.",
+      "de": "Was die KI aus deinen Einträgen gewinnt, wird mit dem Schlüssel deines Kontos verschlüsselt gespeichert, und jedes Mal, wenn unsere Prozesse oder die Moderation dein Tagebuch lesen, wird das in einem Protokoll festgehalten, das du einsehen kannst. Sie erklärt außerdem, was unverschlüsselt bleibt und dass das Gespräch mit deinem Tagebuch 30 Tage lang verschlüsselt aufbewahrt wird.",
+      "it": "Ciò che l'IA ricava dalle tue pagine è salvato cifrato con la chiave del tuo account, e ogni volta che i nostri processi o la moderazione leggono il tuo diario viene annotato in un registro che puoi consultare. Spiega anche cosa resta non cifrato e che la conversazione con il tuo diario è conservata cifrata per 30 giorni."
+     },
+     "files": {
+      "es": {
+       "path": "ai/261210.html",
+       "sha256": "31f9674502682705aab3cc9eaed186a21f9a1542ca739fe3a5ac05d6dbc3b446"
       }
      }
     }

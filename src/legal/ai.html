@@ -1,9 +1,10 @@
-<!-- page: ai · title: Política de IA · description: Qué hace la inteligencia artificial de SofIA con tus entradas, dónde funciona, qué no hace y qué puedes decidir. · version: 261203 · since: 3 de diciembre de 2026 · lede: Qué hace la inteligencia artificial de SofIA con lo que escribes, dónde funciona, qué no hace nunca y qué puedes decidir tú. -->
+<!-- page: ai · title: Política de IA · description: Qué hace la inteligencia artificial de SofIA con tus entradas, dónde funciona, qué no hace y qué puedes decidir. · version: 261210 · since: 10 de diciembre de 2026 · lede: Qué hace la inteligencia artificial de SofIA con lo que escribes, dónde funciona, qué no hace nunca y qué puedes decidir tú. -->
 
 <section id="summary" data-title="Lo esencial" data-was="resumen">
 <div class="callout">
 <p><b>Dónde funciona:</b> en nuestros propios servidores, en Alemania, con modelos abiertos que ejecutamos nosotros. Tus entradas no se envían a OpenAI, Anthropic, Google ni a ningún otro proveedor de IA, salvo que tú vincules uno con tu propia clave.</p>
 <p><b>Proveedores de terceros:</b> si vinculas Claude (Anthropic) o ChatGPT (OpenAI), lo que preguntas sobre una entrada tuya y el texto de esa entrada salen de SofIA hacia ese proveedor, que puede conservarlo y usarlo para entrenar sus modelos según sus condiciones. Es voluntario y lo puedes deshacer cuando quieras (ver <a href="#third-party">Proveedores de terceros</a>).</p>
+<p><b>Cifrado y registro:</b> lo que la IA obtiene de tus entradas se guarda cifrado con la llave de tu cuenta, y cada vez que uno de nuestros procesos automáticos lee tu diario queda anotado en un registro que puedes consultar (<a href="/privacy#security">Política de privacidad, sección 11</a>).</p>
 <p><b>Lo que nunca hacemos:</b> entrenar modelos con tu diario, venderlo, ni usarlo para elegir anuncios.</p>
 <p><b>Lo que hace:</b> transcribir tus audios y vídeos, resumir tus entradas, detectar de qué temas hablan para buscarlas, recomendarlas y velar lo sensible a quien no quiere verlo, proponerte ideas sobre las que escribir y revisar lo que se comparte según las <a href="/guidelines">Normas</a>. Y, cuando tú se lo pides, ayudarte a escribir y conversar sobre tu diario, con una cuota según tu plan.</p>
 <p><b>Tu consentimiento:</b> las herramientas que pides y la conversación con tu diario solo funcionan si activas «Habilitar inteligencia» en {path:settingsTitle,settingsOptionIntelligence}. Activarlo es dar tu consentimiento a esta política, y apagarlo lo retira cuando quieras, sin perder nada de tu diario. Lo que SofIA hace en todas tus entradas forma parte del diario y lo cubre el <a href="/consent-journal">consentimiento del diario</a>.</p>
@@ -20,19 +21,20 @@
 <tr><td>BGE-M3</td><td>Convertir el texto en una representación numérica para buscar, recomendar y relacionar temas</td><td>Nuestros servidores</td></tr>
 <tr><td>El reconocimiento de voz de tu móvil</td><td>Dictar un pensamiento rápido o una entrada</td><td>Tu móvil, sin conexión</td></tr>
 </tbody></table></div>
-<p>Nuestros servidores están alquilados a IONOS en Alemania y los modelos funcionan en una red privada, sin salida a servicios de IA de terceros. Cada resultado guarda qué modelo lo produjo.</p>
+<p>Nuestros servidores están alquilados a IONOS en Alemania y los modelos funcionan en una red privada y cifrada entre ellos, sin salida a servicios de IA de terceros. Para trabajar con una entrada, nuestros servidores piden la llave de tu cuenta al servicio que la guarda y le dicen para qué; lo que el modelo produce se guarda cifrado. Cada resultado guarda qué modelo lo produjo.</p>
 <p>Si tu dispositivo tiene su propio modelo y activas «Utilizar modelo local», algunas herramientas responden en tu dispositivo y el texto no sale de él. Si vinculas un proveedor de terceros, responde él en la conversación sobre una entrada; lo explica <a href="#third-party">Proveedores de terceros</a>.</p>
 </section>
 
 <section id="entries" data-title="Qué hace con tus entradas" data-was="entradas">
-<p>Cada vez que guardas una entrada, nuestros servidores hacen estos pasos. Ocurren en <b>todas</b> las entradas, también en las privadas, porque son parte de cómo funciona el diario: sin ellos no podrías buscar en él, ver los subtítulos de un vídeo ni recibir recomendaciones.</p>
+<p>Cada vez que guardas una entrada, nuestros servidores hacen estos pasos. Ocurren en <b>todas</b> las entradas, también en las privadas y en sus variantes, porque son parte de cómo funciona el diario: sin ellos no podrías buscar en él, ver los subtítulos de un vídeo ni recibir recomendaciones.</p>
 <ul>
 <li><b>Transcripción.</b> El audio y el vídeo se convierten en texto, con el tiempo de cada palabra para los subtítulos.</li>
 <li><b>Resumen.</b> Una línea con la idea principal de la entrada. Tus lectores la ven antes de leerla si tienes activado {path:settingsTitle,settingsOptionJournal,settingsJournalSummary}.</li>
 <li><b>Temas.</b> El modelo propone los temas de los que habla la entrada y los comparamos con un catálogo cerrado de conceptos. Sirven para buscar, para recomendar y para tus estadísticas.</li>
 <li><b>Representación numérica.</b> El texto se convierte en vectores que permiten encontrar entradas parecidas.</li>
 </ul>
-<p>Todo esto se guarda mientras exista la entrada y se borra con ella o con tu cuenta. Los vectores no se incluyen en tu exportación porque no son legibles.</p>
+<p>La transcripción, el resumen, los vectores y la frase de la que sale cada tema se guardan cifrados con la llave de tu cuenta. Sin cifrar quedan los temas y su peso, el número de palabras, el tono y el idioma de la entrada, y el vector de cada entrada que compartes, porque sin ellos no funcionan la búsqueda, las recomendaciones ni el velo de los temas sensibles (lo explica la <a href="/privacy#security-clear">Política de privacidad</a>). Todo se guarda mientras exista la entrada y se borra con ella o con tu cuenta. Los vectores no se incluyen en tu exportación porque no son legibles.</p>
+<p>Cada uno de estos pasos queda anotado en el registro de quién lee tu diario: qué proceso fue, para qué y cuándo, nunca el contenido. Lo ves en {path:settingsTitle,settingsOptionStorage,settingsStorageExport}, en el bloque «Accesos».</p>
 <h3 id="sensitive" data-was="sensible">Temas sensibles</h3>
 <p>Algunos conceptos del catálogo están marcados como sensibles: sexualidad, sustancias, juego, salud, salud mental, reproducción, duelo, violencia, acoso y accidentes. Cuando una entrada trata uno de ellos, quien la lee la ve como haya elegido en {path:settingsTitle,settingsOptionPreferences,settingsPreferencesSensitive}: tal cual, difuminada u oculta. La marca no es una sanción ni afecta a quién puede leer la entrada.</p>
 </section>
@@ -44,7 +46,7 @@
 
 <section id="tools" data-title="Herramientas que pides tú" data-was="herramientas">
 <p>Mientras escribes, puedes pedirle a SofIA que te proponga un título, resuma lo que llevas, te sugiera ideas, te ayude a seguir o reescriba un fragmento. Al tocar la herramienta, la app envía a nuestros servidores el texto de la entrada que estás escribiendo; el modelo responde y tú decides si usas lo que te propone. No guardamos ni lo que pides ni lo que responde, salvo lo que tú incorpores a tu entrada.</p>
-<p>En la conversación con tu diario, la app envía lo que preguntas y el modelo usa las entradas de tu diario que hacen falta para responder; nunca las de otras personas.</p>
+<p>En la conversación con tu diario, la app envía lo que preguntas y el modelo usa las entradas de tu diario que hacen falta para responder; nunca las de otras personas. La conversación se guarda cifrada, con una llave propia, durante 30 días, para que puedas verla en el historial; después se borra.</p>
 <p>Para dirigirse a ti, la conversación con tu diario y las herramientas que escriben con tu voz o te hablan reciben también una ficha breve: el género gramatical que corresponde a tu perfil y, en la conversación, tu nombre, tu franja de edad (nunca tu fecha de nacimiento) y la fecha de hoy. Sale de tu perfil y de la edad que SofIA aplica a tu cuenta, igual en nuestros servidores que en el modelo de tu teléfono. El modelo no deduce nada de ella, no se guarda con la respuesta y nunca se envía a un proveedor de terceros.</p>
 <p>Nada de esto ocurre si no tocas una herramienta. Las herramientas gastan tu cuota, que depende de tu plan: cuenta lo que el modelo procesa, en ventanas de 4 horas y de 7 días, y la ves en porcentaje en {path:settingsTitle,settingsOptionIntelligence}. Las reglas completas están en las <a href="/subscription">Condiciones de la suscripción</a>.</p>
 </section>
@@ -90,7 +92,7 @@
 <li>intermedia: decide una persona;</li>
 <li>baja: se desestima.</li>
 </ul>
-<p>Las respuestas son deterministas: la misma pregunta sobre el mismo texto da la misma respuesta. Cada decisión guarda el modelo, la versión de las instrucciones y la confianza, y te dice si fue automatizada. Toda decisión se puede recurrir; en segunda instancia la revisa una persona. Hoy el modelo no revisa imágenes. El procedimiento completo está en la sección 6 de los <a href="/terms#moderation">Términos</a>.</p>
+<p>Las respuestas son deterministas: la misma pregunta sobre el mismo texto da la misma respuesta. Cada decisión guarda el modelo, la versión de las instrucciones y la confianza, y te dice si fue automatizada. Toda decisión se puede recurrir; en segunda instancia la revisa una persona. Hoy el modelo no revisa imágenes. Cada vez que la moderación lee algo tuyo, queda anotado en el registro de quién lee tu diario. El procedimiento completo está en la sección 6 de los <a href="/terms#moderation">Términos</a>.</p>
 </section>
 
 <section id="voice" data-title="Dictado" data-was="voz">
@@ -119,6 +121,7 @@
 <tr><td>No ver contenidos sensibles de otros</td><td>{path:settingsTitle,settingsOptionPreferences,settingsPreferencesSensitive}</td></tr>
 <tr><td>Que nada de una entrada siga procesado</td><td>Bórrala: a los 30 días desaparece con todo lo que la IA obtuvo de ella</td></tr>
 <tr><td>Ver cuánto llevas de tu cuota</td><td>{path:settingsTitle,settingsOptionIntelligence}</td></tr>
+<tr><td>Saber cuándo y para qué han leído tu diario nuestros procesos o la moderación</td><td>Pide una copia en {path:settingsTitle,settingsOptionStorage,settingsStorageExport} con el bloque «Accesos»</td></tr>
 <tr><td>Que responda un proveedor de terceros</td><td>Vincúlalo en {path:settingsTitle,settingsOptionIntelligence,settingsIntelligenceProviders} y elígelo como proveedor por defecto</td></tr>
 <tr><td>Que tu diario no salga hacia un proveedor de terceros</td><td>No lo vincules, o desvincúlalo en {path:settingsTitle,settingsOptionIntelligence,settingsIntelligenceProviders}</td></tr>
 <tr><td>Que no se envíe nada a la IA mientras escribes</td><td>No toques las herramientas: solo se usan cuando las pides</td></tr>
