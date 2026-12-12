@@ -946,7 +946,9 @@ class InForceTest(unittest.TestCase):
     def test_translation_lags_behind_never_the_draft(self):
         site = self.site("2026-12-01T00:00:00Z")
         doc = site.documents.by_web("guardian")
-        last = doc["versions"][-1]
+        # The newest version before that day, translated; the ones registered after it are not part of this story.
+        last = next(v for v in reversed(doc["versions"]) if v["version"] < 261130)
+        doc["versions"] = [v for v in doc["versions"] if v["version"] <= last["version"]]
         doc["versions"].append({**last, "version": 261130, "effective": "2026-11-29T23:00:00Z",
                                 "files": {"es": last["files"]["es"]}})
         page = site.build_legal_translated("guardian", "en")

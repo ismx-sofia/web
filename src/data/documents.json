@@ -1,6 +1,6 @@
 {
  "_doc": "Registry of the published versions of the legal documents (plan 261022-documentos-legales). One entry per version: `id` is the document in user_legal_document_type, `web` its URL slug, `version` YYMMDD of its effective date in Europe/Madrid, `material` → requires_acceptance, `changes` the «what changes» per i18n file (none on a first version), `files` the frozen bytes per web language with their sha256 and, for the versions published before /documents, the old URL they keep serving (`legacy`). A frozen file never changes: the build refuses one whose bytes no longer match. `serial` grows with every change of what the manifest says (core refuses a lower one, or the same one with other bytes). A document may list `withdrawn` versions (out of `versions`); a version that comes before others already published lists in theirs `includes`. `removed` lists the documents taken out of the history on purpose, deleted from core in the same window by its script (plan 261123 D18: the permission for Explorar became part of «Acompañar la cuenta de un menor»): signing does not ask them to stay. `reset` is the serial at which the history restarted (Israel, 04-11-2026, before launch: one version per document, the previous ones and their acceptances deleted): against a published manifest of a lower serial, signing it does not ask the old versions to stay.",
- "serial": 14,
+ "serial": 15,
  "documents": [
   {
    "id": "terms",
@@ -83,6 +83,27 @@
        "sha256": "574bb23a73a0e382d1c70c5339b702801561882a3225fe9ce3e4007b3bf883b4"
       }
      }
+    },
+    {
+     "version": 261212,
+     "effective": "2026-12-12T21:00:00+01:00",
+     "material": false,
+     "changes": {
+      "es": "Cambian de nombre dos documentos: «Política de IA» pasa a llamarse «Consentimiento de IA» y «Acompañar la cuenta de un menor», «Declaración del responsable legal». Su contenido no cambia.",
+      "en": "Two documents are renamed: «AI Policy» is now «AI Consent» and «Accompanying a Minor's Account» is now «Legal Guardian Declaration». Their content does not change.",
+      "ca": "Dos documents canvien de nom: «Política d'IA» passa a dir-se «Consentiment d'IA» i «Acompanyar el compte d'un menor», «Declaració del responsable legal». El seu contingut no canvia.",
+      "fr": "Deux documents changent de nom : « Politique d'IA » devient « Consentement relatif à l'IA » et « Accompagner le compte d'un mineur » devient « Déclaration du représentant légal ». Leur contenu ne change pas.",
+      "pt-BR": "Dois documentos mudam de nome: «Política de IA» passa a se chamar «Consentimento de IA» e «Acompanhar a conta de um menor», «Declaração do responsável legal». O conteúdo deles não muda.",
+      "pt-PT": "Dois documentos mudam de nome: «Política de IA» passa a chamar-se «Consentimento de IA» e «Acompanhar a conta de um menor», «Declaração do responsável legal». O seu conteúdo não muda.",
+      "de": "Zwei Dokumente werden umbenannt: Aus „KI-Richtlinie“ wird „Einwilligung zur KI“ und aus „Das Konto einer minderjährigen Person begleiten“ wird „Erklärung der sorgeberechtigten Person“. Ihr Inhalt ändert sich nicht.",
+      "it": "Due documenti cambiano nome: «Politica sull'IA» diventa «Consenso per l'IA» e «Accompagnare l'account di un minore» diventa «Dichiarazione del responsabile legale». Il loro contenuto non cambia."
+     },
+     "files": {
+      "es": {
+       "path": "terms/261212.html",
+       "sha256": "17b1c7f75818f7581035742690637fcb9a888213b3ba8b3685063e231b50e76e"
+      }
+     }
     }
    ]
   },
@@ -146,13 +167,124 @@
        "sha256": "dfdd16267eaca85824bb748ba03fe35c7e3a99cf76f681e9e5fca26a8cab2e95"
       }
      }
+    },
+    {
+     "version": 261212,
+     "effective": "2026-12-12T21:00:00+01:00",
+     "material": false,
+     "changes": {
+      "es": "Tus pensamientos rápidos también se convierten en una representación numérica para buscar y recomendar, y los que haces públicos ayudan a recomendar tu perfil, también después de sus 24 horas. Aclaramos que quitar la inteligencia artificial no borra lo que SofIA obtiene de tu diario. Cambian de nombre dos documentos: «Política de IA» pasa a llamarse «Consentimiento de IA» y «Acompañar la cuenta de un menor», «Declaración del responsable legal». Su contenido no cambia.",
+      "en": "Your quick thoughts are also turned into a numerical representation for search and recommendations, and the ones you make public help recommend your profile, even after their 24 hours. We clarify that turning off artificial intelligence does not delete what SofIA derives from your journal. Two documents are renamed: «AI Policy» is now «AI Consent» and «Accompanying a Minor's Account» is now «Legal Guardian Declaration». Their content does not change.",
+      "ca": "Els teus pensaments ràpids també es converteixen en una representació numèrica per cercar i recomanar, i els que fas públics ajuden a recomanar el teu perfil, també després de les seves 24 hores. Aclarim que treure la intel·ligència artificial no esborra el que SofIA obté del teu diari. Dos documents canvien de nom: «Política d'IA» passa a dir-se «Consentiment d'IA» i «Acompanyar el compte d'un menor», «Declaració del responsable legal». El seu contingut no canvia.",
+      "fr": "Tes pensées rapides sont aussi converties en une représentation numérique pour rechercher et recommander, et celles que tu rends publiques aident à recommander ton profil, même après leurs 24 heures. Nous précisons que désactiver l'intelligence artificielle n'efface pas ce que SofIA tire de ton journal. Deux documents changent de nom : « Politique d'IA » devient « Consentement relatif à l'IA » et « Accompagner le compte d'un mineur » devient « Déclaration du représentant légal ». Leur contenu ne change pas.",
+      "pt-BR": "Seus pensamentos rápidos também viram uma representação numérica para buscar e recomendar, e os que você torna públicos ajudam a recomendar seu perfil, mesmo depois das 24 horas. Esclarecemos que desativar a inteligência artificial não apaga o que a SofIA obtém do seu diário. Dois documentos mudam de nome: «Política de IA» passa a se chamar «Consentimento de IA» e «Acompanhar a conta de um menor», «Declaração do responsável legal». O conteúdo deles não muda.",
+      "pt-PT": "Os teus pensamentos rápidos também são convertidos numa representação numérica para pesquisar e recomendar, e os que tornas públicos ajudam a recomendar o teu perfil, mesmo depois das 24 horas. Esclarecemos que desativar a inteligência artificial não apaga o que a SofIA obtém do teu diário. Dois documentos mudam de nome: «Política de IA» passa a chamar-se «Consentimento de IA» e «Acompanhar a conta de um menor», «Declaração do responsável legal». O seu conteúdo não muda.",
+      "de": "Deine schnellen Gedanken werden ebenfalls in eine numerische Darstellung umgewandelt, um zu suchen und zu empfehlen, und die, die du öffentlich machst, helfen, dein Profil zu empfehlen, auch nach ihren 24 Stunden. Wir stellen klar, dass das Ausschalten der künstlichen Intelligenz nicht löscht, was SofIA aus deinem Tagebuch gewinnt. Zwei Dokumente werden umbenannt: Aus „KI-Richtlinie“ wird „Einwilligung zur KI“ und aus „Das Konto einer minderjährigen Person begleiten“ wird „Erklärung der sorgeberechtigten Person“. Ihr Inhalt ändert sich nicht.",
+      "it": "Anche i tuoi pensieri rapidi vengono trasformati in una rappresentazione numerica per cercare e consigliare, e quelli che rendi pubblici aiutano a consigliare il tuo profilo, anche dopo le loro 24 ore. Chiariamo che disattivare l'intelligenza artificiale non cancella ciò che SofIA ricava dal tuo diario. Due documenti cambiano nome: «Politica sull'IA» diventa «Consenso per l'IA» e «Accompagnare l'account di un minore» diventa «Dichiarazione del responsabile legale». Il loro contenuto non cambia."
+     },
+     "files": {
+      "es": {
+       "path": "privacy/261212.html",
+       "sha256": "42dd4b36392e2929afd1986474c2668e6fe8c02b431a144644e7f30ee6399b90"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "journal",
+   "web": "consent-journal",
+   "title": "Consentimiento del diario",
+   "kind": "consent",
+   "summary": "Para guardar los datos especialmente protegidos que escribas, grabes o adjuntes.",
+   "versions": [
+    {
+     "version": 261104,
+     "effective": "2026-11-03T23:00:00Z",
+     "material": true,
+     "changes": {},
+     "files": {
+      "es": {
+       "path": "consent-journal/261104.html",
+       "sha256": "58e79a99c3eab7a63a3460a55517ab59072de0ab62dfbd85342580fdc8ad9b0f"
+      },
+      "en": {
+       "path": "consent-journal/en/261104.html",
+       "sha256": "0b21de1dc44140fc1972506c51a3bd8bcbe271d176afdd70654c178f1fb367a9"
+      },
+      "ca": {
+       "path": "consent-journal/ca/261104.html",
+       "sha256": "0389c2199940c7b3230e1dc56629f07d6e089dab68c30ef4d14fa1fbe2a46c02"
+      },
+      "fr": {
+       "path": "consent-journal/fr/261104.html",
+       "sha256": "5044a81bee45e7c199b0f4125eb4982197979122c1fd789cc19b888b817131e8"
+      },
+      "pt": {
+       "path": "consent-journal/pt/261104.html",
+       "sha256": "8f58edcb77ed3e7848c681e7382165898103e5fd231282fda653eeaf8b1b9b08"
+      },
+      "de": {
+       "path": "consent-journal/de/261104.html",
+       "sha256": "511d6d17f2f9883a98b3368d90e66c33233ead94ce1b7007761899a92e5c59a1"
+      },
+      "it": {
+       "path": "consent-journal/it/261104.html",
+       "sha256": "94fddbe31ed8ac44efce8d97524d715d00f31aab71b6a987fbe06f59230e081c"
+      }
+     }
+    },
+    {
+     "version": 261212,
+     "effective": "2026-12-12T21:00:00+01:00",
+     "material": false,
+     "changes": {
+      "es": "Cambian de nombre dos documentos: «Política de IA» pasa a llamarse «Consentimiento de IA» y «Acompañar la cuenta de un menor», «Declaración del responsable legal». Su contenido no cambia.",
+      "en": "Two documents are renamed: «AI Policy» is now «AI Consent» and «Accompanying a Minor's Account» is now «Legal Guardian Declaration». Their content does not change.",
+      "ca": "Dos documents canvien de nom: «Política d'IA» passa a dir-se «Consentiment d'IA» i «Acompanyar el compte d'un menor», «Declaració del responsable legal». El seu contingut no canvia.",
+      "fr": "Deux documents changent de nom : « Politique d'IA » devient « Consentement relatif à l'IA » et « Accompagner le compte d'un mineur » devient « Déclaration du représentant légal ». Leur contenu ne change pas.",
+      "pt-BR": "Dois documentos mudam de nome: «Política de IA» passa a se chamar «Consentimento de IA» e «Acompanhar a conta de um menor», «Declaração do responsável legal». O conteúdo deles não muda.",
+      "pt-PT": "Dois documentos mudam de nome: «Política de IA» passa a chamar-se «Consentimento de IA» e «Acompanhar a conta de um menor», «Declaração do responsável legal». O seu conteúdo não muda.",
+      "de": "Zwei Dokumente werden umbenannt: Aus „KI-Richtlinie“ wird „Einwilligung zur KI“ und aus „Das Konto einer minderjährigen Person begleiten“ wird „Erklärung der sorgeberechtigten Person“. Ihr Inhalt ändert sich nicht.",
+      "it": "Due documenti cambiano nome: «Politica sull'IA» diventa «Consenso per l'IA» e «Accompagnare l'account di un minore» diventa «Dichiarazione del responsabile legale». Il loro contenuto non cambia."
+     },
+     "files": {
+      "es": {
+       "path": "consent-journal/261212.html",
+       "sha256": "60f17c8edb1e09517e64ac425ca24308c4066a28e6aeef6494776557fdb5c1a7"
+      },
+      "en": {
+       "path": "consent-journal/en/261212.html",
+       "sha256": "cb3128d6bdd8ec32f23df1ef1dea221ee48cb10eb59647907c9c51fb855da979"
+      },
+      "ca": {
+       "path": "consent-journal/ca/261212.html",
+       "sha256": "920cc8a7de21a425ab90e159ec858446956b8d90d2cd26604501d86fcc37f037"
+      },
+      "fr": {
+       "path": "consent-journal/fr/261212.html",
+       "sha256": "43ea8ee3d7b4a282268ff8a0e5c541775f78570cb780c7fb79836293a2ddb9d3"
+      },
+      "pt": {
+       "path": "consent-journal/pt/261212.html",
+       "sha256": "e1fa4874a793fcb9dc35cef927e6e6e1e84137c2993c35806fc2696fa9a1910f"
+      },
+      "de": {
+       "path": "consent-journal/de/261212.html",
+       "sha256": "82f6437fba0c0b98010499c0e2fc270a25bac1dc2cae350f2542cd9cda115a10"
+      },
+      "it": {
+       "path": "consent-journal/it/261212.html",
+       "sha256": "8e75c414bba1c34ef30c919a9df1d220af1291a36962393eec6621fdbc85036a"
+      }
+     }
     }
    ]
   },
   {
    "id": "ai",
    "web": "ai",
-   "title": "Política de IA",
+   "title": "Consentimiento de IA",
    "kind": "consent",
    "summary": "Qué hace la inteligencia artificial con tus entradas, dónde funciona y qué puedes decidir.",
    "versions": [
@@ -272,49 +404,25 @@
        "sha256": "31f9674502682705aab3cc9eaed186a21f9a1542ca739fe3a5ac05d6dbc3b446"
       }
      }
-    }
-   ]
-  },
-  {
-   "id": "journal",
-   "web": "consent-journal",
-   "title": "Consentimiento del diario",
-   "kind": "consent",
-   "summary": "Para guardar los datos especialmente protegidos que escribas, grabes o adjuntes.",
-   "versions": [
+    },
     {
-     "version": 261104,
-     "effective": "2026-11-03T23:00:00Z",
-     "material": true,
-     "changes": {},
+     "version": 261212,
+     "effective": "2026-12-12T21:00:00+01:00",
+     "material": false,
+     "changes": {
+      "es": "Tus pensamientos rápidos también se convierten en una representación numérica para buscar y recomendar tu perfil. Se guarda cifrada mientras exista el pensamiento y no se borra al desactivar «Habilitar inteligencia». Cambian de nombre dos documentos: «Política de IA» pasa a llamarse «Consentimiento de IA» y «Acompañar la cuenta de un menor», «Declaración del responsable legal». Su contenido no cambia.",
+      "en": "Your quick thoughts are also turned into a numerical representation for search and to recommend your profile. It is stored encrypted for as long as the thought exists and is not deleted when you turn off «Enable intelligence». Two documents are renamed: «AI Policy» is now «AI Consent» and «Accompanying a Minor's Account» is now «Legal Guardian Declaration». Their content does not change.",
+      "ca": "Els teus pensaments ràpids també es converteixen en una representació numèrica per cercar i recomanar el teu perfil. Es desa xifrada mentre existeixi el pensament i no s’esborra en desactivar «Habilitar intel·ligència». Dos documents canvien de nom: «Política d'IA» passa a dir-se «Consentiment d'IA» i «Acompanyar el compte d'un menor», «Declaració del responsable legal». El seu contingut no canvia.",
+      "fr": "Tes pensées rapides sont aussi converties en une représentation numérique pour rechercher et recommander ton profil. Elle est conservée chiffrée tant que la pensée existe et n'est pas effacée quand tu désactives « Activer l'intelligence ». Deux documents changent de nom : « Politique d'IA » devient « Consentement relatif à l'IA » et « Accompagner le compte d'un mineur » devient « Déclaration du représentant légal ». Leur contenu ne change pas.",
+      "pt-BR": "Seus pensamentos rápidos também viram uma representação numérica para buscar e recomendar seu perfil. Ela é guardada criptografada enquanto o pensamento existir e não é apagada ao desativar «Habilitar inteligência». Dois documentos mudam de nome: «Política de IA» passa a se chamar «Consentimento de IA» e «Acompanhar a conta de um menor», «Declaração do responsável legal». O conteúdo deles não muda.",
+      "pt-PT": "Os teus pensamentos rápidos também são convertidos numa representação numérica para pesquisar e recomendar o teu perfil. É guardada cifrada enquanto o pensamento existir e não é apagada ao desativar «Ativar inteligência». Dois documentos mudam de nome: «Política de IA» passa a chamar-se «Consentimento de IA» e «Acompanhar a conta de um menor», «Declaração do responsável legal». O seu conteúdo não muda.",
+      "de": "Deine schnellen Gedanken werden ebenfalls in eine numerische Darstellung umgewandelt, um zu suchen und dein Profil zu empfehlen. Sie wird verschlüsselt gespeichert, solange der Gedanke existiert, und nicht gelöscht, wenn du „Intelligenz aktivieren“ ausschaltest. Zwei Dokumente werden umbenannt: Aus „KI-Richtlinie“ wird „Einwilligung zur KI“ und aus „Das Konto einer minderjährigen Person begleiten“ wird „Erklärung der sorgeberechtigten Person“. Ihr Inhalt ändert sich nicht.",
+      "it": "Anche i tuoi pensieri rapidi vengono trasformati in una rappresentazione numerica per cercare e consigliare il tuo profilo. Viene conservata cifrata finché il pensiero esiste e non viene cancellata quando disattivi «Abilita intelligenza». Due documenti cambiano nome: «Politica sull'IA» diventa «Consenso per l'IA» e «Accompagnare l'account di un minore» diventa «Dichiarazione del responsabile legale». Il loro contenuto non cambia."
+     },
      "files": {
       "es": {
-       "path": "consent-journal/261104.html",
-       "sha256": "58e79a99c3eab7a63a3460a55517ab59072de0ab62dfbd85342580fdc8ad9b0f"
-      },
-      "en": {
-       "path": "consent-journal/en/261104.html",
-       "sha256": "0b21de1dc44140fc1972506c51a3bd8bcbe271d176afdd70654c178f1fb367a9"
-      },
-      "ca": {
-       "path": "consent-journal/ca/261104.html",
-       "sha256": "0389c2199940c7b3230e1dc56629f07d6e089dab68c30ef4d14fa1fbe2a46c02"
-      },
-      "fr": {
-       "path": "consent-journal/fr/261104.html",
-       "sha256": "5044a81bee45e7c199b0f4125eb4982197979122c1fd789cc19b888b817131e8"
-      },
-      "pt": {
-       "path": "consent-journal/pt/261104.html",
-       "sha256": "8f58edcb77ed3e7848c681e7382165898103e5fd231282fda653eeaf8b1b9b08"
-      },
-      "de": {
-       "path": "consent-journal/de/261104.html",
-       "sha256": "511d6d17f2f9883a98b3368d90e66c33233ead94ce1b7007761899a92e5c59a1"
-      },
-      "it": {
-       "path": "consent-journal/it/261104.html",
-       "sha256": "94fddbe31ed8ac44efce8d97524d715d00f31aab71b6a987fbe06f59230e081c"
+       "path": "ai/261212.html",
+       "sha256": "ab8716d6b39a17678533dfcb4ff9be087d228b099095293fea8dd0a76458d661"
       }
      }
     }
@@ -366,159 +474,9 @@
    ]
   },
   {
-   "id": "subscription",
-   "web": "subscription",
-   "title": "Condiciones de la suscripción",
-   "kind": "contract",
-   "summary": "Qué incluyen SofIA Plus, Pro y Max, cómo se cobran, se renuevan y se cancelan.",
-   "versions": [
-    {
-     "version": 261104,
-     "effective": "2026-11-03T23:00:00Z",
-     "material": false,
-     "changes": {},
-     "files": {
-      "es": {
-       "path": "subscription/261104.html",
-       "sha256": "28dc09fad0a123b3d42f37c25e4101d29f623fa96dc968867e5c8a6f3190ea23"
-      },
-      "en": {
-       "path": "subscription/en/261104.html",
-       "sha256": "bb2b2a1f836a5b0402f1ef1e76f842632d7075a521586636cc5237f9476219b1"
-      },
-      "ca": {
-       "path": "subscription/ca/261104.html",
-       "sha256": "5b22238414dde724860afefcd4e37711df923ea87718b29754c86f364992e4cf"
-      },
-      "fr": {
-       "path": "subscription/fr/261104.html",
-       "sha256": "1302a03516b7ba44d4fbc8dbcaf64f719610dd69fe61f3231a51e047ebdab9a5"
-      },
-      "pt": {
-       "path": "subscription/pt/261104.html",
-       "sha256": "151861cd327e7a50d0445e8b815d9f559c1773d59d1602986058b123fd27b34f"
-      },
-      "de": {
-       "path": "subscription/de/261104.html",
-       "sha256": "258e6ab408877c3c7e82110a930bf4b201a1bf1b0295f2f859dde46474a57b07"
-      },
-      "it": {
-       "path": "subscription/it/261104.html",
-       "sha256": "0ca93684ae4ea3e985f246cafececa87fe4142fcbb4aed6d2e67bf82fa430a25"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "id": "guidelines",
-   "web": "guidelines",
-   "title": "Normas de la comunidad",
-   "kind": "information",
-   "summary": "Qué se puede y qué no se puede publicar en SofIA.",
-   "versions": [
-    {
-     "version": 261104,
-     "effective": "2026-11-03T23:00:00Z",
-     "material": false,
-     "changes": {},
-     "files": {
-      "es": {
-       "path": "guidelines/261104.html",
-       "sha256": "e69dbd1836ac86ed32529bd735ef29da3da0503e9abc5f182386230c084fb25c"
-      }
-     }
-    },
-    {
-     "version": 261126,
-     "effective": "2026-11-25T23:00:00Z",
-     "material": false,
-     "changes": {
-      "es": "Ordena lo que prohíbe la ley con un motivo para cada caso: la trata de personas se separa del tráfico de drogas, armas y explosivos, y se añaden el terrorismo, el maltrato animal y el uso de obras o marcas ajenas sin permiso. Antes contaban como «otro contenido ilegal» (gravedad media); ahora el terrorismo es crítico (10 puntos), el maltrato animal alto (3) y la propiedad intelectual bajo (1).",
-      "en": "What the law prohibits now has one reason for each case: human trafficking is separated from trafficking in drugs, weapons and explosives, and terrorism, animal cruelty and using other people's works or trademarks without permission are added. They used to count as «other illegal content» (medium severity); now terrorism is critical (10 points), animal cruelty high (3) and intellectual property low (1).",
-      "ca": "Ordena el que prohibeix la llei amb un motiu per a cada cas: el tràfic de persones se separa del tràfic de drogues, armes i explosius, i s'hi afegeixen el terrorisme, el maltractament animal i l'ús d'obres o marques alienes sense permís. Abans comptaven com a «altre contingut il·legal» (gravetat mitjana); ara el terrorisme és crític (10 punts), el maltractament animal alt (3) i la propietat intel·lectual baix (1).",
-      "fr": "Ce que la loi interdit a désormais un motif pour chaque cas : la traite des êtres humains est séparée du trafic de drogues, d'armes et d'explosifs, et le terrorisme, la maltraitance animale et l'utilisation d'œuvres ou de marques d'autrui sans autorisation sont ajoutés. Ils comptaient auparavant comme « autre contenu illégal » (gravité moyenne) ; désormais, le terrorisme est critique (10 points), la maltraitance animale élevée (3) et la propriété intellectuelle faible (1).",
-      "pt-BR": "O que a lei proíbe passa a ter um motivo para cada caso: o tráfico de pessoas se separa do tráfico de drogas, armas e explosivos, e entram o terrorismo, os maus-tratos a animais e o uso de obras ou marcas alheias sem permissão. Antes contavam como «outro conteúdo ilegal» (gravidade média); agora o terrorismo é crítico (10 pontos), os maus-tratos a animais alto (3) e a propriedade intelectual baixo (1).",
-      "pt-PT": "O que a lei proíbe passa a ter um motivo para cada caso: o tráfico de pessoas separa-se do tráfico de droga, armas e explosivos, e entram o terrorismo, os maus-tratos a animais e o uso de obras ou marcas alheias sem autorização. Antes contavam como «outro conteúdo ilegal» (gravidade média); agora o terrorismo é crítico (10 pontos), os maus-tratos a animais alto (3) e a propriedade intelectual baixo (1).",
-      "de": "Was das Gesetz verbietet, hat jetzt für jeden Fall einen eigenen Grund: Menschenhandel wird vom Handel mit Drogen, Waffen und Sprengstoffen getrennt, und Terrorismus, Tierquälerei sowie die Nutzung fremder Werke oder Marken ohne Erlaubnis kommen hinzu. Bisher zählten sie als „sonstige illegale Inhalte“ (mittlere Schwere); jetzt ist Terrorismus kritisch (10 Punkte), Tierquälerei hoch (3) und geistiges Eigentum gering (1).",
-      "it": "Ciò che la legge vieta ha ora un motivo per ogni caso: la tratta di esseri umani si separa dal traffico di droghe, armi ed esplosivi, e si aggiungono il terrorismo, il maltrattamento di animali e l'uso di opere o marchi altrui senza permesso. Prima contavano come «altro contenuto illegale» (gravità media); ora il terrorismo è critico (10 punti), il maltrattamento di animali alto (3) e la proprietà intellettuale basso (1)."
-     },
-     "files": {
-      "es": {
-       "path": "guidelines/261126.html",
-       "sha256": "b6fe816a493554ce68f558ba47470b6b010b92097185b51c8b67f297f51427df"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "id": "cookies",
-   "web": "cookies",
-   "title": "Política de cookies",
-   "kind": "information",
-   "summary": "Qué guarda la web y la app en tu dispositivo, para qué y cómo decidirlo.",
-   "versions": [
-    {
-     "version": 261104,
-     "effective": "2026-11-03T23:00:00Z",
-     "material": false,
-     "changes": {},
-     "files": {
-      "es": {
-       "path": "cookies/261104.html",
-       "sha256": "390fb75af7d70466254663fe98a35dd6894acf64191ac26ab7dbcc5549608630"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "id": "legal",
-   "web": "legal",
-   "title": "Aviso legal",
-   "kind": "information",
-   "summary": "Quién presta SofIA, cómo contactar y cómo avisar de un contenido ilegal.",
-   "versions": [
-    {
-     "version": 261104,
-     "effective": "2026-11-03T23:00:00Z",
-     "material": false,
-     "changes": {},
-     "files": {
-      "es": {
-       "path": "legal/261104.html",
-       "sha256": "0245032bf7cefb10d734916a633e87c8a883da162cd9eaefbed9636ba76df219"
-      }
-     }
-    },
-    {
-     "version": 261128,
-     "effective": "2026-11-27T23:00:00Z",
-     "material": false,
-     "changes": {
-      "es": "La sección 2 añade que legal@sofia.ismx.app es también nuestro punto de contacto para las órdenes de retirada de contenido terrorista y de pruebas electrónicas, y enlaza la Guía para autoridades.",
-      "en": "Section 2 adds that legal@sofia.ismx.app is also our contact point for removal orders concerning terrorist content and for electronic evidence orders, and links to the Guide for authorities.",
-      "ca": "La secció 2 afegeix que legal@sofia.ismx.app és també el nostre punt de contacte per a les ordres de retirada de contingut terrorista i de proves electròniques, i enllaça la Guia per a les autoritats.",
-      "fr": "La section 2 précise que legal@sofia.ismx.app est aussi notre point de contact pour les injonctions de retrait de contenus à caractère terroriste et pour les injonctions relatives aux preuves électroniques, et renvoie au Guide pour les autorités.",
-      "pt-BR": "A seção 2 acrescenta que legal@sofia.ismx.app também é nosso ponto de contato para ordens de remoção de conteúdo terrorista e de provas eletrônicas, e traz o link para o Guia para autoridades.",
-      "pt-PT": "A secção 2 acrescenta que legal@sofia.ismx.app é também o nosso ponto de contacto para ordens de remoção de conteúdo terrorista e de provas eletrónicas, e inclui a ligação para o Guia para as autoridades.",
-      "de": "Abschnitt 2 ergänzt, dass legal@sofia.ismx.app auch unsere Kontaktstelle für Entfernungsanordnungen zu terroristischen Inhalten und für Anordnungen zu elektronischen Beweismitteln ist, und verlinkt den Leitfaden für Behörden.",
-      "it": "La sezione 2 aggiunge che legal@sofia.ismx.app è anche il nostro punto di contatto per gli ordini di rimozione di contenuti terroristici e per gli ordini relativi alle prove elettroniche, e rimanda alla Guida per le autorità."
-     },
-     "files": {
-      "es": {
-       "path": "legal/261128.html",
-       "sha256": "b6d57acc42711559144c6d0c42da94e9907cd284c59d455cfbcf114f2fff9260"
-      }
-     }
-    }
-   ]
-  },
-  {
    "id": "guardian",
    "web": "guardian",
-   "title": "Acompañar la cuenta de un menor",
+   "title": "Declaración del responsable legal",
    "kind": "consent",
    "summary": "Lo que aceptas al acompañar, como madre, padre o tutor legal, la cuenta de un menor.",
    "versions": [
@@ -690,6 +648,222 @@
       "it": {
        "path": "guardian/it/261126.html",
        "sha256": "db2b8368c16f1fe79eba5fcd32878a108459aab5b67f7843368a0908302077df"
+      }
+     }
+    },
+    {
+     "version": 261212,
+     "effective": "2026-12-12T21:00:00+01:00",
+     "material": false,
+     "changes": {
+      "es": "Cambian de nombre dos documentos: «Política de IA» pasa a llamarse «Consentimiento de IA» y «Acompañar la cuenta de un menor», «Declaración del responsable legal». Su contenido no cambia.",
+      "en": "Two documents are renamed: «AI Policy» is now «AI Consent» and «Accompanying a Minor's Account» is now «Legal Guardian Declaration». Their content does not change.",
+      "ca": "Dos documents canvien de nom: «Política d'IA» passa a dir-se «Consentiment d'IA» i «Acompanyar el compte d'un menor», «Declaració del responsable legal». El seu contingut no canvia.",
+      "fr": "Deux documents changent de nom : « Politique d'IA » devient « Consentement relatif à l'IA » et « Accompagner le compte d'un mineur » devient « Déclaration du représentant légal ». Leur contenu ne change pas.",
+      "pt-BR": "Dois documentos mudam de nome: «Política de IA» passa a se chamar «Consentimento de IA» e «Acompanhar a conta de um menor», «Declaração do responsável legal». O conteúdo deles não muda.",
+      "pt-PT": "Dois documentos mudam de nome: «Política de IA» passa a chamar-se «Consentimento de IA» e «Acompanhar a conta de um menor», «Declaração do responsável legal». O seu conteúdo não muda.",
+      "de": "Zwei Dokumente werden umbenannt: Aus „KI-Richtlinie“ wird „Einwilligung zur KI“ und aus „Das Konto einer minderjährigen Person begleiten“ wird „Erklärung der sorgeberechtigten Person“. Ihr Inhalt ändert sich nicht.",
+      "it": "Due documenti cambiano nome: «Politica sull'IA» diventa «Consenso per l'IA» e «Accompagnare l'account di un minore» diventa «Dichiarazione del responsabile legale». Il loro contenuto non cambia."
+     },
+     "files": {
+      "es": {
+       "path": "guardian/261212.html",
+       "sha256": "9a006c030407bf782e622e01cb76f0664c447b30624c1aa97ff963e076beb096"
+      },
+      "en": {
+       "path": "guardian/en/261212.html",
+       "sha256": "54cdfa3a20fd16cbc359dcf1bba175fee9860935565a44b835a2d94c3ea0cca2"
+      },
+      "ca": {
+       "path": "guardian/ca/261212.html",
+       "sha256": "8e97a67264dc080d62c6f5bda1cbfdf65b7dd8c8d7f5725774ca73399cac32bd"
+      },
+      "fr": {
+       "path": "guardian/fr/261212.html",
+       "sha256": "1883fdc6f67425e0d92aea54594face4bc6b3ef7dd5789ef3de9606329d54bb3"
+      },
+      "pt": {
+       "path": "guardian/pt/261212.html",
+       "sha256": "679297084cc90d1173e9309c3207bb7da7829f92772c4b5677a9e1e36642569f"
+      },
+      "de": {
+       "path": "guardian/de/261212.html",
+       "sha256": "125ded7f520bf568454b19fd0b26e949300e46575f11b2093a06c3187c00ee97"
+      },
+      "it": {
+       "path": "guardian/it/261212.html",
+       "sha256": "5050e09470e8f736146140bec708c2b663afafc9e396849a5a9e8c8ead660e76"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "subscription",
+   "web": "subscription",
+   "title": "Condiciones de la suscripción",
+   "kind": "contract",
+   "summary": "Qué incluyen SofIA Plus, Pro y Max, cómo se cobran, se renuevan y se cancelan.",
+   "versions": [
+    {
+     "version": 261104,
+     "effective": "2026-11-03T23:00:00Z",
+     "material": false,
+     "changes": {},
+     "files": {
+      "es": {
+       "path": "subscription/261104.html",
+       "sha256": "28dc09fad0a123b3d42f37c25e4101d29f623fa96dc968867e5c8a6f3190ea23"
+      },
+      "en": {
+       "path": "subscription/en/261104.html",
+       "sha256": "bb2b2a1f836a5b0402f1ef1e76f842632d7075a521586636cc5237f9476219b1"
+      },
+      "ca": {
+       "path": "subscription/ca/261104.html",
+       "sha256": "5b22238414dde724860afefcd4e37711df923ea87718b29754c86f364992e4cf"
+      },
+      "fr": {
+       "path": "subscription/fr/261104.html",
+       "sha256": "1302a03516b7ba44d4fbc8dbcaf64f719610dd69fe61f3231a51e047ebdab9a5"
+      },
+      "pt": {
+       "path": "subscription/pt/261104.html",
+       "sha256": "151861cd327e7a50d0445e8b815d9f559c1773d59d1602986058b123fd27b34f"
+      },
+      "de": {
+       "path": "subscription/de/261104.html",
+       "sha256": "258e6ab408877c3c7e82110a930bf4b201a1bf1b0295f2f859dde46474a57b07"
+      },
+      "it": {
+       "path": "subscription/it/261104.html",
+       "sha256": "0ca93684ae4ea3e985f246cafececa87fe4142fcbb4aed6d2e67bf82fa430a25"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "guidelines",
+   "web": "guidelines",
+   "title": "Normas de la comunidad",
+   "kind": "information",
+   "summary": "Qué se puede y qué no se puede publicar en SofIA.",
+   "versions": [
+    {
+     "version": 261104,
+     "effective": "2026-11-03T23:00:00Z",
+     "material": false,
+     "changes": {},
+     "files": {
+      "es": {
+       "path": "guidelines/261104.html",
+       "sha256": "e69dbd1836ac86ed32529bd735ef29da3da0503e9abc5f182386230c084fb25c"
+      }
+     }
+    },
+    {
+     "version": 261126,
+     "effective": "2026-11-25T23:00:00Z",
+     "material": false,
+     "changes": {
+      "es": "Ordena lo que prohíbe la ley con un motivo para cada caso: la trata de personas se separa del tráfico de drogas, armas y explosivos, y se añaden el terrorismo, el maltrato animal y el uso de obras o marcas ajenas sin permiso. Antes contaban como «otro contenido ilegal» (gravedad media); ahora el terrorismo es crítico (10 puntos), el maltrato animal alto (3) y la propiedad intelectual bajo (1).",
+      "en": "What the law prohibits now has one reason for each case: human trafficking is separated from trafficking in drugs, weapons and explosives, and terrorism, animal cruelty and using other people's works or trademarks without permission are added. They used to count as «other illegal content» (medium severity); now terrorism is critical (10 points), animal cruelty high (3) and intellectual property low (1).",
+      "ca": "Ordena el que prohibeix la llei amb un motiu per a cada cas: el tràfic de persones se separa del tràfic de drogues, armes i explosius, i s'hi afegeixen el terrorisme, el maltractament animal i l'ús d'obres o marques alienes sense permís. Abans comptaven com a «altre contingut il·legal» (gravetat mitjana); ara el terrorisme és crític (10 punts), el maltractament animal alt (3) i la propietat intel·lectual baix (1).",
+      "fr": "Ce que la loi interdit a désormais un motif pour chaque cas : la traite des êtres humains est séparée du trafic de drogues, d'armes et d'explosifs, et le terrorisme, la maltraitance animale et l'utilisation d'œuvres ou de marques d'autrui sans autorisation sont ajoutés. Ils comptaient auparavant comme « autre contenu illégal » (gravité moyenne) ; désormais, le terrorisme est critique (10 points), la maltraitance animale élevée (3) et la propriété intellectuelle faible (1).",
+      "pt-BR": "O que a lei proíbe passa a ter um motivo para cada caso: o tráfico de pessoas se separa do tráfico de drogas, armas e explosivos, e entram o terrorismo, os maus-tratos a animais e o uso de obras ou marcas alheias sem permissão. Antes contavam como «outro conteúdo ilegal» (gravidade média); agora o terrorismo é crítico (10 pontos), os maus-tratos a animais alto (3) e a propriedade intelectual baixo (1).",
+      "pt-PT": "O que a lei proíbe passa a ter um motivo para cada caso: o tráfico de pessoas separa-se do tráfico de droga, armas e explosivos, e entram o terrorismo, os maus-tratos a animais e o uso de obras ou marcas alheias sem autorização. Antes contavam como «outro conteúdo ilegal» (gravidade média); agora o terrorismo é crítico (10 pontos), os maus-tratos a animais alto (3) e a propriedade intelectual baixo (1).",
+      "de": "Was das Gesetz verbietet, hat jetzt für jeden Fall einen eigenen Grund: Menschenhandel wird vom Handel mit Drogen, Waffen und Sprengstoffen getrennt, und Terrorismus, Tierquälerei sowie die Nutzung fremder Werke oder Marken ohne Erlaubnis kommen hinzu. Bisher zählten sie als „sonstige illegale Inhalte“ (mittlere Schwere); jetzt ist Terrorismus kritisch (10 Punkte), Tierquälerei hoch (3) und geistiges Eigentum gering (1).",
+      "it": "Ciò che la legge vieta ha ora un motivo per ogni caso: la tratta di esseri umani si separa dal traffico di droghe, armi ed esplosivi, e si aggiungono il terrorismo, il maltrattamento di animali e l'uso di opere o marchi altrui senza permesso. Prima contavano come «altro contenuto illegale» (gravità media); ora il terrorismo è critico (10 punti), il maltrattamento di animali alto (3) e la proprietà intellettuale basso (1)."
+     },
+     "files": {
+      "es": {
+       "path": "guidelines/261126.html",
+       "sha256": "b6fe816a493554ce68f558ba47470b6b010b92097185b51c8b67f297f51427df"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "cookies",
+   "web": "cookies",
+   "title": "Política de cookies",
+   "kind": "information",
+   "summary": "Qué guarda la web y la app en tu dispositivo, para qué y cómo decidirlo.",
+   "versions": [
+    {
+     "version": 261104,
+     "effective": "2026-11-03T23:00:00Z",
+     "material": false,
+     "changes": {},
+     "files": {
+      "es": {
+       "path": "cookies/261104.html",
+       "sha256": "390fb75af7d70466254663fe98a35dd6894acf64191ac26ab7dbcc5549608630"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "legal",
+   "web": "legal",
+   "title": "Aviso legal",
+   "kind": "information",
+   "summary": "Quién presta SofIA, cómo contactar y cómo avisar de un contenido ilegal.",
+   "versions": [
+    {
+     "version": 261104,
+     "effective": "2026-11-03T23:00:00Z",
+     "material": false,
+     "changes": {},
+     "files": {
+      "es": {
+       "path": "legal/261104.html",
+       "sha256": "0245032bf7cefb10d734916a633e87c8a883da162cd9eaefbed9636ba76df219"
+      }
+     }
+    },
+    {
+     "version": 261128,
+     "effective": "2026-11-27T23:00:00Z",
+     "material": false,
+     "changes": {
+      "es": "La sección 2 añade que legal@sofia.ismx.app es también nuestro punto de contacto para las órdenes de retirada de contenido terrorista y de pruebas electrónicas, y enlaza la Guía para autoridades.",
+      "en": "Section 2 adds that legal@sofia.ismx.app is also our contact point for removal orders concerning terrorist content and for electronic evidence orders, and links to the Guide for authorities.",
+      "ca": "La secció 2 afegeix que legal@sofia.ismx.app és també el nostre punt de contacte per a les ordres de retirada de contingut terrorista i de proves electròniques, i enllaça la Guia per a les autoritats.",
+      "fr": "La section 2 précise que legal@sofia.ismx.app est aussi notre point de contact pour les injonctions de retrait de contenus à caractère terroriste et pour les injonctions relatives aux preuves électroniques, et renvoie au Guide pour les autorités.",
+      "pt-BR": "A seção 2 acrescenta que legal@sofia.ismx.app também é nosso ponto de contato para ordens de remoção de conteúdo terrorista e de provas eletrônicas, e traz o link para o Guia para autoridades.",
+      "pt-PT": "A secção 2 acrescenta que legal@sofia.ismx.app é também o nosso ponto de contacto para ordens de remoção de conteúdo terrorista e de provas eletrónicas, e inclui a ligação para o Guia para as autoridades.",
+      "de": "Abschnitt 2 ergänzt, dass legal@sofia.ismx.app auch unsere Kontaktstelle für Entfernungsanordnungen zu terroristischen Inhalten und für Anordnungen zu elektronischen Beweismitteln ist, und verlinkt den Leitfaden für Behörden.",
+      "it": "La sezione 2 aggiunge che legal@sofia.ismx.app è anche il nostro punto di contatto per gli ordini di rimozione di contenuti terroristici e per gli ordini relativi alle prove elettroniche, e rimanda alla Guida per le autorità."
+     },
+     "files": {
+      "es": {
+       "path": "legal/261128.html",
+       "sha256": "b6d57acc42711559144c6d0c42da94e9907cd284c59d455cfbcf114f2fff9260"
+      }
+     }
+    },
+    {
+     "version": 261212,
+     "effective": "2026-12-12T21:00:00+01:00",
+     "material": false,
+     "changes": {
+      "es": "Cambian de nombre dos documentos: «Política de IA» pasa a llamarse «Consentimiento de IA» y «Acompañar la cuenta de un menor», «Declaración del responsable legal». Su contenido no cambia.",
+      "en": "Two documents are renamed: «AI Policy» is now «AI Consent» and «Accompanying a Minor's Account» is now «Legal Guardian Declaration». Their content does not change.",
+      "ca": "Dos documents canvien de nom: «Política d'IA» passa a dir-se «Consentiment d'IA» i «Acompanyar el compte d'un menor», «Declaració del responsable legal». El seu contingut no canvia.",
+      "fr": "Deux documents changent de nom : « Politique d'IA » devient « Consentement relatif à l'IA » et « Accompagner le compte d'un mineur » devient « Déclaration du représentant légal ». Leur contenu ne change pas.",
+      "pt-BR": "Dois documentos mudam de nome: «Política de IA» passa a se chamar «Consentimento de IA» e «Acompanhar a conta de um menor», «Declaração do responsável legal». O conteúdo deles não muda.",
+      "pt-PT": "Dois documentos mudam de nome: «Política de IA» passa a chamar-se «Consentimento de IA» e «Acompanhar a conta de um menor», «Declaração do responsável legal». O seu conteúdo não muda.",
+      "de": "Zwei Dokumente werden umbenannt: Aus „KI-Richtlinie“ wird „Einwilligung zur KI“ und aus „Das Konto einer minderjährigen Person begleiten“ wird „Erklärung der sorgeberechtigten Person“. Ihr Inhalt ändert sich nicht.",
+      "it": "Due documenti cambiano nome: «Politica sull'IA» diventa «Consenso per l'IA» e «Accompagnare l'account di un minore» diventa «Dichiarazione del responsabile legale». Il loro contenuto non cambia."
+     },
+     "files": {
+      "es": {
+       "path": "legal/261212.html",
+       "sha256": "5ef8b706f2fbc8f127bd6a8bf39dd27ca04accd811040690152bea9efe1ef2f2"
       }
      }
     }
