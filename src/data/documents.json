@@ -1,6 +1,6 @@
 {
  "_doc": "Registry of the published versions of the legal documents (plan 261022-documentos-legales). One entry per version: `id` is the document in user_legal_document_type, `web` its URL slug, `version` YYMMDD of its effective date in Europe/Madrid, `material` → requires_acceptance, `changes` the «what changes» per i18n file (none on a first version), `files` the frozen bytes per web language with their sha256 and, for the versions published before /documents, the old URL they keep serving (`legacy`). A frozen file never changes: the build refuses one whose bytes no longer match. `serial` grows with every change of what the manifest says (core refuses a lower one, or the same one with other bytes). A document may list `withdrawn` versions (out of `versions`); a version that comes before others already published lists in theirs `includes`. `removed` lists the documents taken out of the history on purpose, deleted from core in the same window by its script (plan 261123 D18: the permission for Explorar became part of «Acompañar la cuenta de un menor»): signing does not ask them to stay. `reset` is the serial at which the history restarted (Israel, 04-11-2026, before launch: one version per document, the previous ones and their acceptances deleted): against a published manifest of a lower serial, signing it does not ask the old versions to stay.",
- "serial": 15,
+ "serial": 16,
  "documents": [
   {
    "id": "terms",
@@ -102,6 +102,27 @@
       "es": {
        "path": "terms/261212.html",
        "sha256": "17b1c7f75818f7581035742690637fcb9a888213b3ba8b3685063e231b50e76e"
+      }
+     }
+    },
+    {
+     "version": 261214,
+     "effective": "2026-12-14T14:30:00+01:00",
+     "material": false,
+     "changes": {
+      "es": "Las Condiciones explican que, por debajo de la edad a la que la ley de tu país pide el permiso de tu madre, tu padre o tu tutor legal para darte de alta (en España, 14 años), estas Condiciones las acepta esa persona en tu nombre, y que hasta entonces no puedes usar SofIA.",
+      "en": "The Terms explain that, below the age at which the law of your country requires your mother's, father's or legal guardian's permission to sign up (14 in Spain), that person accepts these Terms on your behalf, and that until then you cannot use SofIA.",
+      "ca": "Els Termes expliquen que, per sota de l'edat a la qual la llei del teu país demana el permís de la teva mare, el teu pare o el teu tutor legal per donar-te d'alta (a Espanya, 14 anys), aquests Termes els accepta aquesta persona en nom teu, i que fins aleshores no pots fer servir SofIA.",
+      "fr": "Les Conditions précisent qu'en dessous de l'âge auquel la loi de ton pays exige l'autorisation de ta mère, de ton père ou de ton tuteur légal pour t'inscrire (14 ans en Espagne), c'est cette personne qui accepte ces Conditions en ton nom, et que d'ici là tu ne peux pas utiliser SofIA.",
+      "pt-BR": "Os Termos explicam que, abaixo da idade em que a lei do seu país exige a permissão da sua mãe, do seu pai ou do seu tutor legal para se cadastrar (14 anos na Espanha), é essa pessoa que aceita estes Termos em seu nome, e que até lá você não pode usar o SofIA.",
+      "pt-PT": "Os Termos explicam que, abaixo da idade a partir da qual a lei do teu país exige a autorização da tua mãe, do teu pai ou do teu tutor legal para te registares (14 anos em Espanha), é essa pessoa que aceita estes Termos em teu nome, e que até lá não podes usar o SofIA.",
+      "de": "Die Bedingungen stellen klar, dass unterhalb des Alters, ab dem das Recht deines Landes für die Anmeldung die Erlaubnis deiner Mutter, deines Vaters oder deiner sorgeberechtigten Person verlangt (in Spanien 14 Jahre), diese Person die Bedingungen in deinem Namen akzeptiert und du SofIA bis dahin nicht nutzen kannst.",
+      "it": "I Termini chiariscono che, al di sotto dell'età in cui la legge del tuo paese richiede il permesso di tua madre, di tuo padre o del tuo tutore legale per iscriverti (14 anni in Spagna), è questa persona ad accettare i Termini a nome tuo, e che fino ad allora non puoi usare SofIA."
+     },
+     "files": {
+      "es": {
+       "path": "terms/261214.html",
+       "sha256": "4ea705333bc0f0b2810314528e46b4f6b0e4dc6de03a944345e59a405fe81041"
       }
      }
     }
@@ -738,6 +759,51 @@
       "it": {
        "path": "subscription/it/261104.html",
        "sha256": "0ca93684ae4ea3e985f246cafececa87fe4142fcbb4aed6d2e67bf82fa430a25"
+      }
+     }
+    },
+    {
+     "version": 261214,
+     "effective": "2026-12-14T14:30:00+01:00",
+     "material": false,
+     "changes": {
+      "es": "Añadimos que, si eres menor de edad, solo puedes suscribirte con la aprobación de tu madre, tu padre o tu tutor legal en la tienda (en el iPhone, «Pedir permiso para comprar»; en Android, Family Link).",
+      "en": "We add that, if you are a minor, you can only subscribe with your mother's, father's or legal guardian's approval in the store (\"Ask to Buy\" on iPhone, Family Link on Android).",
+      "ca": "Afegim que, si ets menor d'edat, només et pots subscriure amb l'aprovació de la teva mare, el teu pare o el teu tutor legal a la botiga (a l'iPhone, «Demana per comprar»; a l'Android, Family Link).",
+      "fr": "Nous ajoutons que, si tu es mineur, tu ne peux t'abonner qu'avec l'accord de ta mère, de ton père ou de ton tuteur légal dans la boutique (« Demander l'autorisation d'acheter » sur iPhone, Family Link sur Android).",
+      "pt-BR": "Acrescentamos que, se você é menor de idade, só pode assinar com a aprovação da sua mãe, do seu pai ou do seu tutor legal na loja (\"Pedir para Comprar\" no iPhone, Family Link no Android).",
+      "pt-PT": "Acrescentamos que, se és menor de idade, só podes subscrever com a aprovação da tua mãe, do teu pai ou do teu tutor legal na loja (\"Pedir para comprar\" no iPhone, Family Link no Android).",
+      "de": "Wir ergänzen, dass du als minderjährige Person ein Abo nur mit der Zustimmung deiner Mutter, deines Vaters oder deiner sorgeberechtigten Person im Store abschließen kannst („Kaufanfrage“ auf dem iPhone, Family Link auf Android).",
+      "it": "Aggiungiamo che, se sei minorenne, puoi abbonarti solo con l'approvazione di tua madre, di tuo padre o del tuo tutore legale nello store (\"Chiedi di acquistare\" su iPhone, Family Link su Android)."
+     },
+     "files": {
+      "es": {
+       "path": "subscription/261214.html",
+       "sha256": "9cb2ac37fd9f9ad197dc63a329a541c8c33e00f41896be4c940f7a5d070832f5"
+      },
+      "en": {
+       "path": "subscription/en/261214.html",
+       "sha256": "75198a099e7980efbd8d7edc56110ef5bdc6c13e0fbb7c82ddf08b1cb75d8380"
+      },
+      "ca": {
+       "path": "subscription/ca/261214.html",
+       "sha256": "bad82dce14c4688de501606074ee76489f0d0ff5e6ea3dcae6383a555057ec3a"
+      },
+      "fr": {
+       "path": "subscription/fr/261214.html",
+       "sha256": "7062568e9c81e60f1efeb9f2d35e808348e72eca96f765ec06ffeb9e2d4873fc"
+      },
+      "pt": {
+       "path": "subscription/pt/261214.html",
+       "sha256": "7772474b6d0c8c47663ba3a86eb3b79b59f59a2f433f6389fec7f16f8d2b4fe5"
+      },
+      "de": {
+       "path": "subscription/de/261214.html",
+       "sha256": "be4957ef74c896da3e25b2d12b9bb2f68895d9e0b98ee2b4d8658b5f9da6bd14"
+      },
+      "it": {
+       "path": "subscription/it/261214.html",
+       "sha256": "c1dd67602051b6b77602df2db9e614d0c4183678641fc5f6f0ba25f693832dcd"
       }
      }
     }
