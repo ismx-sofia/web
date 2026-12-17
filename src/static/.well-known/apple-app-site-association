@@ -72,6 +72,10 @@
                             "code": "*"
                         },
                         "comment": "The link of a friend's code («La red del destino»): the program, or the signup keeps the code"
+                    },
+                    {
+                        "/": "/age/return",
+                        "comment": "The return of a wallet opened by its link (?code=, ?error=): only the app collects it"
                     }
                 ]
             }
