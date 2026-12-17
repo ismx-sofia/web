@@ -670,9 +670,11 @@ class BuildTest(unittest.TestCase):
                 self.assertIn('href="/privacy" hreflang="es"', summary, f"{c}: the summary leads to the binding text")
                 self.assertIn("legal@sofia.ismx.app", summary, f"{c}: privacy contact")
                 self.assertIn("B40623829", summary, f"{c}: controller")
-                self.assertIn("dpo@sofia.ismx.app", summary, f"{c}: data protection officer")
-        for page in ("privacy", "legal", "consent-journal", "consent-health"):
-            self.assertIn("dpo@sofia.ismx.app", self.pages[f"{page}.html"], f"{page}: data protection officer")
+                # No data protection officer is designated (02-running/audit/261217-dpo-no-designacion.md): no text names one.
+                self.assertNotIn("dpo@", summary, f"{c}: a data protection officer that does not exist")
+        # The drafts of every legal text, in every language: the published versions follow when they come into force.
+        for draft in sorted((build.SRC / "legal").rglob("*.html")):
+            self.assertNotIn("dpo@", draft.read_text(encoding="utf-8"), f"{draft}: a data protection officer that does not exist")
 
     # 14b. the Spanish policy and its summaries point at each other, and legal tables read on a phone
     def test_privacy_summaries_and_legal_tables(self):

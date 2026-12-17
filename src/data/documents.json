@@ -1,6 +1,6 @@
 {
  "_doc": "Registry of the published versions of the legal documents (plan 261022-documentos-legales). One entry per version: `id` is the document in user_legal_document_type, `web` its URL slug, `version` YYMMDD of its effective date in Europe/Madrid, `material` → requires_acceptance, `changes` the «what changes» per i18n file (none on a first version), `files` the frozen bytes per web language with their sha256 and, for the versions published before /documents, the old URL they keep serving (`legacy`). A frozen file never changes: the build refuses one whose bytes no longer match. `serial` grows with every change of what the manifest says (core refuses a lower one, or the same one with other bytes). A document may list `withdrawn` versions (out of `versions`); a version that comes before others already published lists in theirs `includes`. `removed` lists the documents taken out of the history on purpose, deleted from core in the same window by its script (plan 261123 D18: the permission for Explorar became part of «Acompañar la cuenta de un menor»): signing does not ask them to stay. `reset` is the serial at which the history restarted (Israel, 04-11-2026, before launch: one version per document, the previous ones and their acceptances deleted): against a published manifest of a lower serial, signing it does not ask the old versions to stay.",
- "serial": 17,
+ "serial": 18,
  "documents": [
   {
    "id": "terms",
@@ -209,6 +209,27 @@
        "sha256": "42dd4b36392e2929afd1986474c2668e6fe8c02b431a144644e7f30ee6399b90"
       }
      }
+    },
+    {
+     "version": 261218,
+     "effective": "2026-12-18T00:00:00+01:00",
+     "material": false,
+     "changes": {
+      "es": "Ya no figura un contacto aparte para la protección de datos: para cualquier cuestión sobre tus datos, escribe a legal@sofia.ismx.app. Lo demás no cambia.",
+      "en": "There is no longer a separate data protection contact: for anything about your data, write to legal@sofia.ismx.app. Nothing else changes.",
+      "ca": "Ja no hi figura un contacte a part per a la protecció de dades: per a qualsevol qüestió sobre les teves dades, escriu a legal@sofia.ismx.app. La resta no canvia.",
+      "fr": "Il n'y a plus de contact distinct pour la protection des données : pour toute question sur tes données, écris à legal@sofia.ismx.app. Le reste ne change pas.",
+      "pt-BR": "Não há mais um contato separado para a proteção de dados: para qualquer questão sobre seus dados, escreva para legal@sofia.ismx.app. O restante não muda.",
+      "pt-PT": "Deixa de haver um contacto à parte para a proteção de dados: para qualquer questão sobre os teus dados, escreve para legal@sofia.ismx.app. O resto não muda.",
+      "de": "Es gibt keinen gesonderten Kontakt für den Datenschutz mehr: Bei Fragen zu deinen Daten schreib an legal@sofia.ismx.app. Sonst ändert sich nichts.",
+      "it": "Non c'è più un contatto separato per la protezione dei dati: per qualsiasi questione sui tuoi dati, scrivi a legal@sofia.ismx.app. Il resto non cambia."
+     },
+     "files": {
+      "es": {
+       "path": "privacy/261218.html",
+       "sha256": "f7e7de97441579ed974e3f8b7165e9c512a9b81306be4b2fef069d6a330f4b04"
+      }
+     }
     }
    ]
   },
@@ -342,6 +363,51 @@
       "it": {
        "path": "consent-journal/it/261217.html",
        "sha256": "1030c077a2c2679777a6c67222c9752d487241dbba67ba0be59c091ec51a1a58"
+      }
+     }
+    },
+    {
+     "version": 261218,
+     "effective": "2026-12-18T00:00:00+01:00",
+     "material": false,
+     "changes": {
+      "es": "Ya no figura un contacto aparte para la protección de datos: para cualquier cuestión sobre tus datos, escribe a legal@sofia.ismx.app. Lo demás no cambia.",
+      "en": "There is no longer a separate data protection contact: for anything about your data, write to legal@sofia.ismx.app. Nothing else changes.",
+      "ca": "Ja no hi figura un contacte a part per a la protecció de dades: per a qualsevol qüestió sobre les teves dades, escriu a legal@sofia.ismx.app. La resta no canvia.",
+      "fr": "Il n'y a plus de contact distinct pour la protection des données : pour toute question sur tes données, écris à legal@sofia.ismx.app. Le reste ne change pas.",
+      "pt-BR": "Não há mais um contato separado para a proteção de dados: para qualquer questão sobre seus dados, escreva para legal@sofia.ismx.app. O restante não muda.",
+      "pt-PT": "Deixa de haver um contacto à parte para a proteção de dados: para qualquer questão sobre os teus dados, escreve para legal@sofia.ismx.app. O resto não muda.",
+      "de": "Es gibt keinen gesonderten Kontakt für den Datenschutz mehr: Bei Fragen zu deinen Daten schreib an legal@sofia.ismx.app. Sonst ändert sich nichts.",
+      "it": "Non c'è più un contatto separato per la protezione dei dati: per qualsiasi questione sui tuoi dati, scrivi a legal@sofia.ismx.app. Il resto non cambia."
+     },
+     "files": {
+      "es": {
+       "path": "consent-journal/261218.html",
+       "sha256": "a98a5b8c5379eeb3ce1ee2ba6b1125329d39570f527a6427f2260cd7bda473c7"
+      },
+      "en": {
+       "path": "consent-journal/en/261218.html",
+       "sha256": "71e22dc17580b871c64858b634b96a190678f6ae034f8f064f04da96d7d4bde0"
+      },
+      "ca": {
+       "path": "consent-journal/ca/261218.html",
+       "sha256": "f9ad61a37d82121b0fbda0126a0ee8cd540ecd93b8fe530abf46341bfcfae99c"
+      },
+      "fr": {
+       "path": "consent-journal/fr/261218.html",
+       "sha256": "9658b6483fa508cc2540b4d35b8ddc69e4a11bdd1519106fbfae331c3d35d93d"
+      },
+      "pt": {
+       "path": "consent-journal/pt/261218.html",
+       "sha256": "f8942558e2d77186362320318a553aec83b2bf83eca58e4c5043c109a7828489"
+      },
+      "de": {
+       "path": "consent-journal/de/261218.html",
+       "sha256": "6bd815d739706cffa279338dc34b4aae0581b662fa09d40cc0a92459fe364743"
+      },
+      "it": {
+       "path": "consent-journal/it/261218.html",
+       "sha256": "ea9bfbd9c590349b60a81927324a1bb6cc3d9bcbddaf4959088e4c972017d496"
       }
      }
     }
@@ -581,6 +647,51 @@
        "sha256": "d48ea36e9f9ce6396a4b368afbe93407c58a119c690a32f0d44ff26cb7b93d18"
       }
      }
+    },
+    {
+     "version": 261218,
+     "effective": "2026-12-18T00:00:00+01:00",
+     "material": false,
+     "changes": {
+      "es": "Ya no figura un contacto aparte para la protección de datos: para cualquier cuestión sobre tus datos, escribe a legal@sofia.ismx.app. Lo demás no cambia.",
+      "en": "There is no longer a separate data protection contact: for anything about your data, write to legal@sofia.ismx.app. Nothing else changes.",
+      "ca": "Ja no hi figura un contacte a part per a la protecció de dades: per a qualsevol qüestió sobre les teves dades, escriu a legal@sofia.ismx.app. La resta no canvia.",
+      "fr": "Il n'y a plus de contact distinct pour la protection des données : pour toute question sur tes données, écris à legal@sofia.ismx.app. Le reste ne change pas.",
+      "pt-BR": "Não há mais um contato separado para a proteção de dados: para qualquer questão sobre seus dados, escreva para legal@sofia.ismx.app. O restante não muda.",
+      "pt-PT": "Deixa de haver um contacto à parte para a proteção de dados: para qualquer questão sobre os teus dados, escreve para legal@sofia.ismx.app. O resto não muda.",
+      "de": "Es gibt keinen gesonderten Kontakt für den Datenschutz mehr: Bei Fragen zu deinen Daten schreib an legal@sofia.ismx.app. Sonst ändert sich nichts.",
+      "it": "Non c'è più un contatto separato per la protezione dei dati: per qualsiasi questione sui tuoi dati, scrivi a legal@sofia.ismx.app. Il resto non cambia."
+     },
+     "files": {
+      "es": {
+       "path": "consent-health/261218.html",
+       "sha256": "a057d022d588713339d014c9dd51ca6bfeb0eddb72a9f54cbb7984d105dfeafe"
+      },
+      "en": {
+       "path": "consent-health/en/261218.html",
+       "sha256": "775c2dc08dff2709f60908684f01f0094daa3206dfc6851ff39aa20fd94e15a2"
+      },
+      "ca": {
+       "path": "consent-health/ca/261218.html",
+       "sha256": "62118b5e69409c9492c7537ae7e69d5be8c42a6d4b55faa3bbba75b5bd94b1f1"
+      },
+      "fr": {
+       "path": "consent-health/fr/261218.html",
+       "sha256": "4b7229d822960250b0acae1d4d78c1b109cd616a3f124b37ddc08719bdff41ee"
+      },
+      "pt": {
+       "path": "consent-health/pt/261218.html",
+       "sha256": "ac50d8e65e746fdf9d1d2338f5d57738b7ad4154efc4ef15e21d91fcb55a4965"
+      },
+      "de": {
+       "path": "consent-health/de/261218.html",
+       "sha256": "596e4e2d6819cb2a733114e61698d5a15adfc48b1adf08c0759e164933fa565d"
+      },
+      "it": {
+       "path": "consent-health/it/261218.html",
+       "sha256": "c5917f9b671a14d4397ad01ad5b80b458b4f190b7b2c3c7a906992cc6eab786a"
+      }
+     }
     }
    ]
   },
@@ -806,6 +917,51 @@
        "sha256": "5050e09470e8f736146140bec708c2b663afafc9e396849a5a9e8c8ead660e76"
       }
      }
+    },
+    {
+     "version": 261218,
+     "effective": "2026-12-18T00:00:00+01:00",
+     "material": false,
+     "changes": {
+      "es": "Ya no figura un contacto aparte para la protección de datos: para cualquier cuestión sobre tus datos, escribe a legal@sofia.ismx.app. Lo demás no cambia.",
+      "en": "There is no longer a separate data protection contact: for anything about your data, write to legal@sofia.ismx.app. Nothing else changes.",
+      "ca": "Ja no hi figura un contacte a part per a la protecció de dades: per a qualsevol qüestió sobre les teves dades, escriu a legal@sofia.ismx.app. La resta no canvia.",
+      "fr": "Il n'y a plus de contact distinct pour la protection des données : pour toute question sur tes données, écris à legal@sofia.ismx.app. Le reste ne change pas.",
+      "pt-BR": "Não há mais um contato separado para a proteção de dados: para qualquer questão sobre seus dados, escreva para legal@sofia.ismx.app. O restante não muda.",
+      "pt-PT": "Deixa de haver um contacto à parte para a proteção de dados: para qualquer questão sobre os teus dados, escreve para legal@sofia.ismx.app. O resto não muda.",
+      "de": "Es gibt keinen gesonderten Kontakt für den Datenschutz mehr: Bei Fragen zu deinen Daten schreib an legal@sofia.ismx.app. Sonst ändert sich nichts.",
+      "it": "Non c'è più un contatto separato per la protezione dei dati: per qualsiasi questione sui tuoi dati, scrivi a legal@sofia.ismx.app. Il resto non cambia."
+     },
+     "files": {
+      "es": {
+       "path": "guardian/261218.html",
+       "sha256": "6ab68c7d09ca3d038b67b22fc95e905086fe5873f82b9339010d6aa794496d6b"
+      },
+      "en": {
+       "path": "guardian/en/261218.html",
+       "sha256": "8b1fefee3b8225c2de1fc59a6b6dab0823e293399870bc7f8da3e4143eee459d"
+      },
+      "ca": {
+       "path": "guardian/ca/261218.html",
+       "sha256": "accaeba58e44f19b4f325c6063a8462109dae452b55b4b3e84e5ae690a008dfc"
+      },
+      "fr": {
+       "path": "guardian/fr/261218.html",
+       "sha256": "4ac91a468f1e0f660e930c825d5345fe89d3631b14d82d136d83cf6a1c714618"
+      },
+      "pt": {
+       "path": "guardian/pt/261218.html",
+       "sha256": "9d9ca9ce472a214a5a98d4d1e1600fd6931ccf45250778299adf903970242c31"
+      },
+      "de": {
+       "path": "guardian/de/261218.html",
+       "sha256": "644a9b49d347dab4130eb25c70bc97bf655ff97394273df93321f8d1326b1c24"
+      },
+      "it": {
+       "path": "guardian/it/261218.html",
+       "sha256": "a78257775e9685ca140d8084249889059ae21ff448ed7eaa37160fc6a5e0eb97"
+      }
+     }
     }
    ]
   },
@@ -1020,6 +1176,27 @@
       "es": {
        "path": "legal/261212.html",
        "sha256": "5ef8b706f2fbc8f127bd6a8bf39dd27ca04accd811040690152bea9efe1ef2f2"
+      }
+     }
+    },
+    {
+     "version": 261218,
+     "effective": "2026-12-18T00:00:00+01:00",
+     "material": false,
+     "changes": {
+      "es": "Ya no figura un contacto aparte para la protección de datos: para cualquier cuestión sobre tus datos, escribe a legal@sofia.ismx.app. Lo demás no cambia.",
+      "en": "There is no longer a separate data protection contact: for anything about your data, write to legal@sofia.ismx.app. Nothing else changes.",
+      "ca": "Ja no hi figura un contacte a part per a la protecció de dades: per a qualsevol qüestió sobre les teves dades, escriu a legal@sofia.ismx.app. La resta no canvia.",
+      "fr": "Il n'y a plus de contact distinct pour la protection des données : pour toute question sur tes données, écris à legal@sofia.ismx.app. Le reste ne change pas.",
+      "pt-BR": "Não há mais um contato separado para a proteção de dados: para qualquer questão sobre seus dados, escreva para legal@sofia.ismx.app. O restante não muda.",
+      "pt-PT": "Deixa de haver um contacto à parte para a proteção de dados: para qualquer questão sobre os teus dados, escreve para legal@sofia.ismx.app. O resto não muda.",
+      "de": "Es gibt keinen gesonderten Kontakt für den Datenschutz mehr: Bei Fragen zu deinen Daten schreib an legal@sofia.ismx.app. Sonst ändert sich nichts.",
+      "it": "Non c'è più un contatto separato per la protezione dei dati: per qualsiasi questione sui tuoi dati, scrivi a legal@sofia.ismx.app. Il resto non cambia."
+     },
+     "files": {
+      "es": {
+       "path": "legal/261218.html",
+       "sha256": "72d503173032614eab240a593f6722bed323d63e9b0e1f6637d1d101c1137784"
       }
      }
     }

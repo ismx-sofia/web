@@ -238,7 +238,7 @@
  "pb.security.t": "Come proteggiamo il tuo diario",
  "pb.security": "Il tuo diario è salvato cifrato con una chiave propria del tuo account, custodita fuori dal server dei dati. Viene decifrato per te, per chi autorizzi o per le funzioni che hai attivato, e ogni altro accesso viene annotato in un registro che puoi consultare nella copia dei tuoi dati, che puoi richiedere nell'app. Il registro è iniziato il 23 novembre 2026 e non copre nulla di precedente.",
  "pb.where.t": "Dove si trovano",
- "pb.who": "SofIA è un marchio di PROGRAMSAN, S.L. (NIF B40623829, Valencia, Spagna), titolare del trattamento. Per qualsiasi questione sui tuoi dati, scrivi a <b>legal@sofia.ismx.app</b>, o al nostro responsabile della protezione dei dati a <b>dpo@sofia.ismx.app</b>.",
+ "pb.who": "SofIA è un marchio di PROGRAMSAN, S.L. (NIF B40623829, Valencia, Spagna), titolare del trattamento. Per qualsiasi questione sui tuoi dati, scrivi a <b>legal@sofia.ismx.app</b>.",
  "pb.who.t": "Chi tratta i tuoi dati",
  "pb.why": "Per fornirti il servizio a cui ti sei iscritto; per mantenerlo sicuro, moderarlo e consigliarti pagine, sulla base del nostro legittimo interesse, a cui puoi opporti; per rispettare la legge; e, con il tuo consenso, per gli annunci personalizzati e i dati di salute.",
  "pb.why.t": "Su quale base",

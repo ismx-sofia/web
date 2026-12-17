@@ -238,7 +238,7 @@
  "pb.security.t": "Wie wir dein Tagebuch schützen",
  "pb.security": "Dein Tagebuch wird verschlüsselt gespeichert, mit einem eigenen Schlüssel deines Kontos, der außerhalb des Datenservers aufbewahrt wird. Es wird für dich, für die Menschen, die du berechtigst, oder für die Funktionen, die du aktiviert hast, entschlüsselt, und jeder andere Zugriff wird in einem Protokoll festgehalten, das du in der Kopie deiner Daten einsehen kannst, die du in der App anfordern kannst. Das Protokoll begann am 23. November 2026 und erfasst nichts davor.",
  "pb.where.t": "Wo sie liegen",
- "pb.who": "SofIA ist eine Marke der PROGRAMSAN, S.L. (Steuernummer B40623829, Valencia, Spanien), die Verantwortliche für die Verarbeitung. Bei Fragen zu deinen Daten schreib an <b>legal@sofia.ismx.app</b> oder an unseren Datenschutzbeauftragten unter <b>dpo@sofia.ismx.app</b>.",
+ "pb.who": "SofIA ist eine Marke der PROGRAMSAN, S.L. (Steuernummer B40623829, Valencia, Spanien), die Verantwortliche für die Verarbeitung. Bei Fragen zu deinen Daten schreib an <b>legal@sofia.ismx.app</b>.",
  "pb.who.t": "Wer deine Daten verarbeitet",
  "pb.why": "Um dir den Dienst zu erbringen, für den du dich angemeldet hast; um ihn sicher zu halten, zu moderieren und dir Einträge zu empfehlen, auf Grundlage unseres berechtigten Interesses, dem du widersprechen kannst; um gesetzliche Pflichten zu erfüllen; und mit deiner Einwilligung für personalisierte Werbung und Gesundheitsdaten.",
  "pb.why.t": "Auf welcher Grundlage",

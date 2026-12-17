@@ -238,7 +238,7 @@
  "pb.security.t": "Com protegim el teu diari",
  "pb.security": "El teu diari es desa xifrat amb una clau pròpia del teu compte, guardada fora del servidor de dades. Es desxifra per a tu, per a qui autoritzes o per a les funcions que has activat, i qualsevol altre accés queda anotat en un registre que pots consultar a la còpia de les teves dades que pots demanar a l'app. El registre va començar el 23 de novembre de 2026 i no recull res d'abans.",
  "pb.where.t": "On són",
- "pb.who": "SofIA és una marca de PROGRAMSAN, S.L. (NIF B40623829, València, Espanya), que és la responsable del tractament. Per a qualsevol qüestió sobre les teves dades, escriu a <b>legal@sofia.ismx.app</b>, o al nostre delegat de protecció de dades a <b>dpo@sofia.ismx.app</b>.",
+ "pb.who": "SofIA és una marca de PROGRAMSAN, S.L. (NIF B40623829, València, Espanya), que és la responsable del tractament. Per a qualsevol qüestió sobre les teves dades, escriu a <b>legal@sofia.ismx.app</b>.",
  "pb.who.t": "Qui tracta les teves dades",
  "pb.why": "Per donar-te el servei que has contractat; per mantenir-lo segur, moderar-lo i recomanar-te entrades, pel nostre interès legítim, al qual et pots oposar; per complir la llei; i, amb el teu consentiment, per als anuncis personalitzats i les dades de salut.",
  "pb.why.t": "Per què les podem tractar",

@@ -238,7 +238,7 @@
  "pb.security.t": "Como protegemos o seu diário",
  "pb.security": "Seu diário é guardado criptografado com uma chave própria da sua conta, guardada fora do servidor de dados. Ele é descriptografado para você, para quem você autoriza ou para as funções que você ativou, e qualquer outro acesso fica anotado em um registro que você pode consultar na cópia dos seus dados, que pode pedir no app. O registro começou em 23 de novembro de 2026 e não inclui nada anterior.",
  "pb.where.t": "Onde ficam",
- "pb.who": "A SofIA é uma marca da PROGRAMSAN, S.L. (NIF B40623829, Valência, Espanha), controladora dos dados. Para qualquer questão sobre seus dados, escreva para <b>legal@sofia.ismx.app</b> ou para o nosso encarregado de proteção de dados em <b>dpo@sofia.ismx.app</b>.",
+ "pb.who": "A SofIA é uma marca da PROGRAMSAN, S.L. (NIF B40623829, Valência, Espanha), controladora dos dados. Para qualquer questão sobre seus dados, escreva para <b>legal@sofia.ismx.app</b>.",
  "pb.who.t": "Quem trata seus dados",
  "pb.why": "Para prestar o serviço que você contratou; para mantê-lo seguro, moderá-lo e recomendar registros, por nosso interesse legítimo, ao qual você pode se opor; para cumprir a lei; e, com o seu consentimento, para os anúncios personalizados e os dados de saúde.",
  "pb.why.t": "Por que podemos tratá-los",
