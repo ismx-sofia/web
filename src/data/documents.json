@@ -1,6 +1,6 @@
 {
  "_doc": "Registry of the published versions of the legal documents (plan 261022-documentos-legales). One entry per version: `id` is the document in user_legal_document_type, `web` its URL slug, `version` YYMMDD of its effective date in Europe/Madrid, `material` → requires_acceptance, `changes` the «what changes» per i18n file (none on a first version), `files` the frozen bytes per web language with their sha256 and, for the versions published before /documents, the old URL they keep serving (`legacy`). A frozen file never changes: the build refuses one whose bytes no longer match. `serial` grows with every change of what the manifest says (core refuses a lower one, or the same one with other bytes). A document may list `withdrawn` versions (out of `versions`); a version that comes before others already published lists in theirs `includes`. `removed` lists the documents taken out of the history on purpose, deleted from core in the same window by its script (plan 261123 D18: the permission for Explorar became part of «Acompañar la cuenta de un menor»): signing does not ask them to stay. `reset` is the serial at which the history restarted (Israel, 04-11-2026, before launch: one version per document, the previous ones and their acceptances deleted): against a published manifest of a lower serial, signing it does not ask the old versions to stay.",
- "serial": 16,
+ "serial": 17,
  "documents": [
   {
    "id": "terms",
@@ -299,6 +299,51 @@
        "sha256": "8e75c414bba1c34ef30c919a9df1d220af1291a36962393eec6621fdbc85036a"
       }
      }
+    },
+    {
+     "version": 261217,
+     "effective": "2026-12-17T15:00:00+01:00",
+     "material": false,
+     "changes": {
+      "es": "El apartado «Edad» ya no dice «14 años o más»: la edad mínima para usar SofIA, y hasta qué edad hace falta el permiso de tu madre, tu padre o tu tutor legal, dependen de la ley de tu país, como explica la Política de privacidad. Lo demás no cambia.",
+      "en": "The «Age» item no longer says «14 or over»: the minimum age to use SofIA, and the age up to which you need permission from your mother, father or legal guardian, depend on the law of your country, as the Privacy Policy explains. Nothing else changes.",
+      "ca": "L'apartat «Edat» ja no diu «14 anys o més»: l'edat mínima per fer servir SofIA, i fins a quina edat cal el permís de la teva mare, el teu pare o el teu tutor legal, depenen de la llei del teu país, com explica la Política de privadesa. La resta no canvia.",
+      "fr": "La rubrique « Âge » ne dit plus « 14 ans ou plus » : l'âge minimum pour utiliser SofIA, et l'âge jusqu'auquel il te faut l'autorisation de ta mère, de ton père ou de ton représentant légal, dépendent de la loi de ton pays, comme l'explique la Politique de confidentialité. Le reste ne change pas.",
+      "pt-BR": "O item «Idade» não diz mais «14 anos ou mais»: a idade mínima para usar a SofIA, e até que idade é necessária a permissão da sua mãe, do seu pai ou do seu responsável legal, dependem da lei do seu país, como explica a Política de Privacidade. O restante não muda.",
+      "pt-PT": "O ponto «Idade» já não diz «14 anos ou mais»: a idade mínima para usar a SofIA, e até que idade é necessária a autorização da tua mãe, do teu pai ou do teu tutor legal, dependem da lei do teu país, como explica a Política de Privacidade. O resto não muda.",
+      "de": "Der Punkt „Alter“ sagt nicht mehr „ab 14 Jahren“: Das Mindestalter für die Nutzung von SofIA und das Alter, bis zu dem du die Erlaubnis deiner Mutter, deines Vaters oder deiner sorgeberechtigten Person brauchst, richten sich nach dem Recht deines Landes, wie die Datenschutzerklärung erläutert. Sonst ändert sich nichts.",
+      "it": "La voce «Età» non dice più «dai 14 anni in su»: l'età minima per usare SofIA, e fino a che età serve il permesso di tua madre, di tuo padre o del tuo tutore legale, dipendono dalla legge del tuo paese, come spiega l'Informativa sulla privacy. Il resto non cambia."
+     },
+     "files": {
+      "es": {
+       "path": "consent-journal/261217.html",
+       "sha256": "df6efdbb6a2930c5462b73d4c5653b08eab111b2d3251eb7b7aaca3671e7df32"
+      },
+      "en": {
+       "path": "consent-journal/en/261217.html",
+       "sha256": "2f74a5937138fdf1e51ec70e59d40c2fd8eebb181b85699f85806ac921b8221d"
+      },
+      "ca": {
+       "path": "consent-journal/ca/261217.html",
+       "sha256": "1d86482b1aae90082a76f1883bbfda5daaf03dca7a06eceb999a367aa2526bf1"
+      },
+      "fr": {
+       "path": "consent-journal/fr/261217.html",
+       "sha256": "da5fab5d2408e81d63ab0abaab3199d6bdacf5d58f6ed118d2c8a18269b13e57"
+      },
+      "pt": {
+       "path": "consent-journal/pt/261217.html",
+       "sha256": "942297a318cc179c41ede40031e364876f61a3428930c4d773440efc79617864"
+      },
+      "de": {
+       "path": "consent-journal/de/261217.html",
+       "sha256": "e2ccaa2ed4015e62dfadf70e63d1a12fdd93e7b886d08a9c6006fb956dcbdb26"
+      },
+      "it": {
+       "path": "consent-journal/it/261217.html",
+       "sha256": "1030c077a2c2679777a6c67222c9752d487241dbba67ba0be59c091ec51a1a58"
+      }
+     }
     }
    ]
   },
@@ -489,6 +534,51 @@
       "it": {
        "path": "consent-health/it/261104.html",
        "sha256": "3460d4692d2ef9116629cd78c044b122deccff716a6e995cc3db6bb75b8e4153"
+      }
+     }
+    },
+    {
+     "version": 261217,
+     "effective": "2026-12-17T15:00:00+01:00",
+     "material": false,
+     "changes": {
+      "es": "El apartado «Edad» ya no dice «14 años o más»: la edad mínima para usar SofIA, y hasta qué edad hace falta el permiso de tu madre, tu padre o tu tutor legal, dependen de la ley de tu país, como explica la Política de privacidad. Lo demás no cambia.",
+      "en": "The «Age» item no longer says «14 or over»: the minimum age to use SofIA, and the age up to which you need permission from your mother, father or legal guardian, depend on the law of your country, as the Privacy Policy explains. Nothing else changes.",
+      "ca": "L'apartat «Edat» ja no diu «14 anys o més»: l'edat mínima per fer servir SofIA, i fins a quina edat cal el permís de la teva mare, el teu pare o el teu tutor legal, depenen de la llei del teu país, com explica la Política de privadesa. La resta no canvia.",
+      "fr": "La rubrique « Âge » ne dit plus « 14 ans ou plus » : l'âge minimum pour utiliser SofIA, et l'âge jusqu'auquel il te faut l'autorisation de ta mère, de ton père ou de ton représentant légal, dépendent de la loi de ton pays, comme l'explique la Politique de confidentialité. Le reste ne change pas.",
+      "pt-BR": "O item «Idade» não diz mais «14 anos ou mais»: a idade mínima para usar a SofIA, e até que idade é necessária a permissão da sua mãe, do seu pai ou do seu responsável legal, dependem da lei do seu país, como explica a Política de Privacidade. O restante não muda.",
+      "pt-PT": "O ponto «Idade» já não diz «14 anos ou mais»: a idade mínima para usar a SofIA, e até que idade é necessária a autorização da tua mãe, do teu pai ou do teu tutor legal, dependem da lei do teu país, como explica a Política de Privacidade. O resto não muda.",
+      "de": "Der Punkt „Alter“ sagt nicht mehr „ab 14 Jahren“: Das Mindestalter für die Nutzung von SofIA und das Alter, bis zu dem du die Erlaubnis deiner Mutter, deines Vaters oder deiner sorgeberechtigten Person brauchst, richten sich nach dem Recht deines Landes, wie die Datenschutzerklärung erläutert. Sonst ändert sich nichts.",
+      "it": "La voce «Età» non dice più «dai 14 anni in su»: l'età minima per usare SofIA, e fino a che età serve il permesso di tua madre, di tuo padre o del tuo tutore legale, dipendono dalla legge del tuo paese, come spiega l'Informativa sulla privacy. Il resto non cambia."
+     },
+     "files": {
+      "es": {
+       "path": "consent-health/261217.html",
+       "sha256": "789a90a1a642621f5c33a32469e4b49d9bad866118063e82960cce5c4499f56f"
+      },
+      "en": {
+       "path": "consent-health/en/261217.html",
+       "sha256": "87e4038e83780ad17fa9db153953192854fab258999cefcf32aa9d81533a1dbb"
+      },
+      "ca": {
+       "path": "consent-health/ca/261217.html",
+       "sha256": "f70e18dc4bef17d79565efe98c9863d03932bde70e58ee91490238d6aa52b563"
+      },
+      "fr": {
+       "path": "consent-health/fr/261217.html",
+       "sha256": "194a7edd9d319f2959bc11abbf509bbc0294351e4938eeccf4acf2b08ce247d5"
+      },
+      "pt": {
+       "path": "consent-health/pt/261217.html",
+       "sha256": "ffcb4982a02c073fb051af3d6a9b745f96f35c23b9721486501243d4cd845098"
+      },
+      "de": {
+       "path": "consent-health/de/261217.html",
+       "sha256": "2b4f0cbc1bd6b52624f295c2fb7382c2e2ef8231040f39eb1f530feb0d2fdfdb"
+      },
+      "it": {
+       "path": "consent-health/it/261217.html",
+       "sha256": "d48ea36e9f9ce6396a4b368afbe93407c58a119c690a32f0d44ff26cb7b93d18"
       }
      }
     }
