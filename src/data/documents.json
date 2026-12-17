@@ -1,6 +1,6 @@
 {
  "_doc": "Registry of the published versions of the legal documents (plan 261022-documentos-legales). One entry per version: `id` is the document in user_legal_document_type, `web` its URL slug, `version` YYMMDD of its effective date in Europe/Madrid, `material` → requires_acceptance, `changes` the «what changes» per i18n file (none on a first version), `files` the frozen bytes per web language with their sha256 and, for the versions published before /documents, the old URL they keep serving (`legacy`). A frozen file never changes: the build refuses one whose bytes no longer match. `serial` grows with every change of what the manifest says (core refuses a lower one, or the same one with other bytes). A document may list `withdrawn` versions (out of `versions`); a version that comes before others already published lists in theirs `includes`. `removed` lists the documents taken out of the history on purpose, deleted from core in the same window by its script (plan 261123 D18: the permission for Explorar became part of «Acompañar la cuenta de un menor»): signing does not ask them to stay. `reset` is the serial at which the history restarted (Israel, 04-11-2026, before launch: one version per document, the previous ones and their acceptances deleted): against a published manifest of a lower serial, signing it does not ask the old versions to stay.",
- "serial": 18,
+ "serial": 19,
  "documents": [
   {
    "id": "terms",
@@ -228,6 +228,27 @@
       "es": {
        "path": "privacy/261218.html",
        "sha256": "f7e7de97441579ed974e3f8b7165e9c512a9b81306be4b2fef069d6a330f4b04"
+      }
+     }
+    },
+    {
+     "version": 261219,
+     "effective": "2026-12-19T00:00:00+01:00",
+     "material": false,
+     "changes": {
+      "es": "KLIPY, el proveedor de los GIF, deja de figurar entre quienes reciben datos tuyos: los GIF te llegan a través de nuestros servidores, y KLIPY ya no recibe tu dirección IP ni ningún dato tuyo. Lo demás no cambia.",
+      "en": "KLIPY, the GIF provider, is no longer among those who receive your data: GIFs reach you through our servers, and KLIPY no longer receives your IP address or any of your data. Nothing else changes.",
+      "ca": "KLIPY, el proveïdor dels GIF, deixa de figurar entre els qui reben dades teves: els GIF t'arriben a través dels nostres servidors, i KLIPY ja no rep la teva adreça IP ni cap dada teva. La resta no canvia.",
+      "fr": "KLIPY, le fournisseur des GIF, ne figure plus parmi ceux qui reçoivent tes données : les GIF te parviennent par nos serveurs, et KLIPY ne reçoit plus ton adresse IP ni aucune de tes données. Le reste ne change pas.",
+      "pt-BR": "A KLIPY, fornecedora dos GIFs, deixa de constar entre quem recebe seus dados: os GIFs chegam a você pelos nossos servidores, e a KLIPY não recebe mais seu endereço IP nem nenhum dado seu. O restante não muda.",
+      "pt-PT": "A KLIPY, fornecedora dos GIF, deixa de constar entre quem recebe dados teus: os GIF chegam-te através dos nossos servidores, e a KLIPY já não recebe o teu endereço IP nem nenhum dado teu. O resto não muda.",
+      "de": "KLIPY, der Anbieter der GIFs, gehört nicht mehr zu denen, die deine Daten erhalten: GIFs erreichen dich über unsere Server, und KLIPY erhält weder deine IP-Adresse noch andere Daten von dir. Sonst ändert sich nichts.",
+      "it": "KLIPY, il fornitore delle GIF, non figura più tra chi riceve i tuoi dati: le GIF ti arrivano attraverso i nostri server, e KLIPY non riceve più il tuo indirizzo IP né alcun tuo dato. Il resto non cambia."
+     },
+     "files": {
+      "es": {
+       "path": "privacy/261219.html",
+       "sha256": "fde54a7c79368f05f923ddb2006073ee70020796e4fc145d1c1ff72b5199fc3c"
       }
      }
     }
@@ -1197,6 +1218,27 @@
       "es": {
        "path": "legal/261218.html",
        "sha256": "72d503173032614eab240a593f6722bed323d63e9b0e1f6637d1d101c1137784"
+      }
+     }
+    },
+    {
+     "version": 261219,
+     "effective": "2026-12-19T00:00:00+01:00",
+     "material": false,
+     "changes": {
+      "es": "Se corrige el número de hoja del Registro Mercantil: V-191053. Lo demás no cambia.",
+      "en": "The sheet number in the Commercial Register is corrected: V-191053. Nothing else changes.",
+      "ca": "Es corregeix el número de full del Registre Mercantil: V-191053. La resta no canvia.",
+      "fr": "Le numéro de feuille au Registre du commerce est corrigé : V-191053. Le reste ne change pas.",
+      "pt-BR": "Corrige-se o número da folha no Registro Mercantil: V-191053. O restante não muda.",
+      "pt-PT": "Corrige-se o número da folha no Registo Comercial: V-191053. O resto não muda.",
+      "de": "Die Blattnummer im Handelsregister wird berichtigt: V-191053. Sonst ändert sich nichts.",
+      "it": "Si corregge il numero di foglio nel Registro delle imprese: V-191053. Il resto non cambia."
+     },
+     "files": {
+      "es": {
+       "path": "legal/261219.html",
+       "sha256": "3a87062cba4e40d401419e740167e16452a432b33734f463ab6a41fbcb3965a3"
       }
      }
     }
