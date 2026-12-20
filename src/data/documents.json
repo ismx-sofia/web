@@ -1,6 +1,6 @@
 {
  "_doc": "Registry of the published versions of the legal documents (plan 261022-documentos-legales). One entry per version: `id` is the document in user_legal_document_type, `web` its URL slug, `version` YYMMDD of its effective date in Europe/Madrid, `material` → requires_acceptance, `changes` the «what changes» per i18n file (none on a first version), `files` the frozen bytes per web language with their sha256 and, for the versions published before /documents, the old URL they keep serving (`legacy`). A frozen file never changes: the build refuses one whose bytes no longer match. `serial` grows with every change of what the manifest says (core refuses a lower one, or the same one with other bytes). A document may list `withdrawn` versions (out of `versions`); a version that comes before others already published lists in theirs `includes`. `removed` lists the documents taken out of the history on purpose, deleted from core in the same window by its script (plan 261123 D18: the permission for Explorar became part of «Acompañar la cuenta de un menor»): signing does not ask them to stay. `reset` is the serial at which the history restarted (Israel, 04-11-2026, before launch: one version per document, the previous ones and their acceptances deleted): against a published manifest of a lower serial, signing it does not ask the old versions to stay.",
- "serial": 20,
+ "serial": 21,
  "documents": [
   {
    "id": "terms",
@@ -1134,6 +1134,27 @@
       "es": {
        "path": "guidelines/261126.html",
        "sha256": "b6fe816a493554ce68f558ba47470b6b010b92097185b51c8b67f297f51427df"
+      }
+     }
+    },
+    {
+     "version": 261220,
+     "effective": "2026-12-20T12:00:00+01:00",
+     "material": false,
+     "changes": {
+      "es": "Añade la norma de las ideas de la comunidad: se retira una idea que no propone nada que SofIA pueda hacer (contenido sexual o vulgar, bromas, provocaciones, insultos o anuncios). Cada idea se revisa antes de publicarse, y una idea retirada suma 1 punto y deja a su autor 90 días sin proponer otra.",
+      "en": "Adds the rule for community ideas: an idea that proposes nothing SofIA could do (sexual or vulgar content, jokes, provocations, insults or adverts) is removed. Every idea is reviewed before it is published, and a removed idea adds 1 point and leaves its author 90 days without proposing another.",
+      "ca": "Afegeix la norma de les idees de la comunitat: es retira una idea que no proposa res que SofIA pugui fer (contingut sexual o vulgar, bromes, provocacions, insults o anuncis). Cada idea es revisa abans de publicar-se, i una idea retirada suma 1 punt i deixa el seu autor 90 dies sense proposar-ne cap altra.",
+      "fr": "Ajoute la règle des idées de la communauté : une idée qui ne propose rien que SofIA puisse faire (contenu sexuel ou vulgaire, blagues, provocations, insultes ou publicités) est retirée. Chaque idée est examinée avant d'être publiée, et une idée retirée compte 1 point et empêche son auteur d'en proposer une autre pendant 90 jours.",
+      "pt-BR": "Adiciona a regra das ideias da comunidade: é retirada uma ideia que não propõe nada que a SofIA possa fazer (conteúdo sexual ou vulgar, piadas, provocações, insultos ou anúncios). Cada ideia é revisada antes de ser publicada, e uma ideia retirada soma 1 ponto e deixa quem a escreveu 90 dias sem propor outra.",
+      "pt-PT": "Acrescenta a regra das ideias da comunidade: é retirada uma ideia que não propõe nada que a SofIA possa fazer (conteúdo sexual ou vulgar, piadas, provocações, insultos ou anúncios). Cada ideia é revista antes de ser publicada, e uma ideia retirada soma 1 ponto e deixa quem a escreveu 90 dias sem propor outra.",
+      "de": "Ergänzt die Regel für Ideen der Community: Eine Idee, die nichts vorschlägt, was SofIA tun könnte (sexuelle oder vulgäre Inhalte, Witze, Provokationen, Beleidigungen oder Werbung), wird entfernt. Jede Idee wird vor der Veröffentlichung geprüft, und eine entfernte Idee zählt 1 Punkt und sperrt ihre Verfasserin oder ihren Verfasser 90 Tage lang für neue Vorschläge.",
+      "it": "Aggiunge la regola delle idee della community: viene rimossa un'idea che non propone nulla che SofIA possa fare (contenuti sessuali o volgari, battute, provocazioni, insulti o pubblicità). Ogni idea viene esaminata prima di essere pubblicata, e un'idea rimossa conta 1 punto e impedisce a chi l'ha scritta di proporne un'altra per 90 giorni."
+     },
+     "files": {
+      "es": {
+       "path": "guidelines/261220.html",
+       "sha256": "7df468f8960969a9e3b58387b93b4c778133c84120dc309016648439d5a8899d"
       }
      }
     }
