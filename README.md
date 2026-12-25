@@ -79,7 +79,7 @@ renamed in a new version keeps its old id in `data-was` (`<section id="law" data
 `<h3 id="harassment" data-was="acoso">`), and `site.js` lands a link to the old name on it.
 
 Which version is in force depends on the date, so `.github/workflows/rebuild.yml` rebuilds once a day (23:17 UTC,
-after 00:00 in Madrid) and commits `docs/` when a root page changed. It never signs: a build without `--sign` keeps
+after 00:00 in Madrid) and commits `docs/` when a root page or the index of documents changed. It never signs: a build without `--sign` keeps
 the published signature when the manifest is byte for byte the same, and the job refuses a manifest that changed.
 `SOFIA_NOW=2026-11-26T00:00:00+01:00 python3 tools/build.py --out /tmp/x` builds the site as it will be then.
 

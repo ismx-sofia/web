@@ -32,7 +32,7 @@ jobs:
         run: python3 tools/build.py
       - name: The manifest and its signature are the published ones
         run: git diff --quiet -- docs/documents.json docs/documents.json.sig
-      - name: Only legal root pages changed (anything else is a person's commit that forgot to build)
+      - name: Only legal root pages and the index of documents changed (anything else is a person's commit that forgot to build)
         run: |
           python3 - <<'EOF'
           import subprocess, sys
@@ -41,11 +41,12 @@ jobs:
           site = build.Site(release=False)
           allowed = {f"docs/{p}.html" for p in build.LEGAL_PAGES}
           allowed |= {f"docs/{site.locales[c]['dir']}/{p}.html" for p, codes in build.TRANSLATED_LEGAL.items() for c in codes}
+          allowed.add("docs/documents/index.html")  # it links each document's version in force
           out = subprocess.run(["git", "status", "--porcelain", "--", "docs"], capture_output=True, text=True, check=True).stdout
           changed = [line[3:] for line in out.splitlines()]
           other = [f for f in changed if f not in allowed]
           if other:
-              sys.exit("refusing to publish what is not a legal root page: " + ", ".join(other))
+              sys.exit("refusing to publish what no version in force changes: " + ", ".join(other))
           print("changed:", ", ".join(changed) or "nothing")
           EOF
       - name: Test
