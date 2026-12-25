@@ -79,8 +79,8 @@ INFO_WORDS = {
     "es": {"eyebrow": "Autoridades", "since": "Actualizada el", "toc": "En esta página", "anchor": "Enlace a esta sección"},
     "en": {"eyebrow": "Authorities", "since": "Updated on", "toc": "On this page", "anchor": "Link to this section"},
 }
-# The open-source notices of the apps, one list per platform, written by apps/mobile/tools/licenses/build.mjs.
-LICENSE_LISTS = (("ios", "App para iPhone"), ("android", "App para Android"))
+# Where the notices of the open-source components are (each app carries its own list) and the credits of the data
+# SofIA uses. The address is fixed: the footer of every frozen legal document links it.
 LICENSES_PAGE = "licenses"
 # Notes left in a source for whoever publishes it (⟨chat⟩, ⟨PENDIENTE…⟩): an HTML comment the draft
 # keeps and the release build refuses, so nothing ships before each one is resolved.
@@ -514,69 +514,23 @@ class Site:
         return self.document(code=code, head=head, body=f"{header}\n<main>\n{main}\n</main>\n{footer}",
                              data={"words": {"carousel": cfg["carousel"], "card": cfg["card"]}})
 
-    @staticmethod
-    def text_anchor(key: str) -> str:
-        return "t-" + re.sub(r"[^a-z0-9]+", "-", key.lower()).strip("-")
-
     def build_licenses(self) -> str:
-        """/licenses: the open-source notices of both apps, from src/data/licenses/<platform>.json. Only the
-        list in force: the app carries its own, so the website does not keep older ones. A list built
-        without one of its inputs is a pending field, and the release build refuses it."""
-        lists = {}
-        for platform, _ in LICENSE_LISTS:
-            path = SRC / "data" / "licenses" / f"{platform}.json"
-            if not path.exists():
-                raise BuildError(f"missing {path.relative_to(ROOT)}: run apps/mobile/tools/licenses/build.mjs")
-            lists[platform] = load_json(path)
-            if lists[platform].get("incomplete"):
-                missing = ", ".join(lists[platform]["incomplete"])
-                if self.release:
-                    raise BuildError(f"{platform} notices built without {missing}: rebuild them complete")
-                self.pending.append(f"licencias {platform} sin {missing}")
-        e = html.escape
-        texts = {}
-        for data in lists.values():
-            texts.update(data["texts"])
-        links = lists["ios"]["links"]
-
-        def notice(n: dict) -> str:
-            refs = [r for r in [n.get("text"), *n.get("also", [])] if r]
-            license = e(n["license"])
-            if refs:
-                license = " · ".join(f'<a href="#{self.text_anchor(r)}">{e(n["license"]) if i == 0 else "texto adicional"}</a>'
-                                     for i, r in enumerate(refs))
-            elif n.get("url"):
-                license = f'<a href="{e(n["url"], quote=True)}" rel="noopener">{license}</a>'
-            version = f' <span class="v">{e(n["version"])}</span>' if n.get("version") else ""
-            holder = f'<br><small>{e(n["copyright"]).replace(chr(10), "<br>")}</small>' if n.get("copyright") else ""
-            source = (" · código fuente: " + ", ".join(f'<a href="{e(s["url"], quote=True)}" rel="noopener">{e(s["name"])}</a>' for s in n["sources"])
-                      if n.get("sources") else "")
-            return f"<li><b>{e(n['name'])}</b>{version} — {license}{source}{holder}</li>"
-
+        """/licenses: where to read the open-source notices (inside each app, which is what ships the components) and
+        the credits that the licenses of the data ask for: OpenStreetMap (ODbL) and DB-IP (CC BY 4.0)."""
         sections = [
-            ("licenses-about", "Qué es esta página",
-             "<p>Las apps de SofIA llevan componentes de terceros. Esta página reproduce, para cada uno, su aviso de "
-             "copyright y la licencia con la que se usa. Las apps llevan la misma lista dentro, en "
+            ("licenses-app", "Componentes de la aplicación",
+             "<p>La aplicación de SofIA lleva dentro la lista de sus componentes de código abierto, con el aviso de "
+             "copyright y el texto de la licencia de cada uno. Está en "
              + self.inline("{path:settingsTitle,settingsOptionLegal,settingsLegalSources}", "es", "es_es")
-             + ", donde se puede leer sin conexión. Cuando la licencia de un componente pide ofrecer su código fuente, "
-             "su entrada enlaza dónde está. Para cualquier duda: <a href=\"mailto:legal@sofia.ismx.app\">legal@sofia.ismx.app</a>.</p>"),
+             + " y se puede leer sin conexión. Cuando una licencia pide ofrecer el código fuente, la entrada del "
+             "componente enlaza dónde está. Para cualquier duda: "
+             "<a href=\"mailto:legal@sofia.ismx.app\">legal@sofia.ismx.app</a>.</p>"),
             ("licenses-places", "Datos de lugares",
-             f'<p>Los lugares que se buscan al añadir una ubicación a una entrada vienen de OpenStreetMap: © colaboradores de '
-             f'OpenStreetMap, disponibles con la <a href="{e(links["openStreetMap"], quote=True)}" rel="noopener">Open Database License</a>.</p>'
-             f'<p>La ubicación aproximada a partir de la dirección IP: IP Geolocation by <a href="https://db-ip.com" rel="noopener">DB-IP</a>, '
-             f'con la licencia <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">Creative Commons Reconocimiento 4.0</a>.</p>'),
+             '<p>Los lugares que se buscan al añadir una ubicación a una entrada vienen de OpenStreetMap: © colaboradores de '
+             'OpenStreetMap, disponibles con la <a href="https://www.openstreetmap.org/copyright" rel="noopener">Open Database License</a>.</p>'
+             '<p>La ubicación aproximada a partir de la dirección IP: IP Geolocation by <a href="https://db-ip.com" rel="noopener">DB-IP</a>, '
+             'con la licencia <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">Creative Commons Reconocimiento 4.0</a>.</p>'),
         ]
-        for platform, title in LICENSE_LISTS:
-            items = "\n".join(notice(n) for n in lists[platform]["notices"])
-            sections.append((f"licenses-{platform}", title,
-                             f'<p>{len(lists[platform]["notices"])} componentes.</p>\n<ul class="notices">\n{items}\n</ul>'))
-        # A license text is data, never a template: it is escaped and nothing in it is expanded.
-        bodies = "\n".join(
-            f'<details id="{self.text_anchor(k)}"><summary>{e(k.split(":", 1)[-1] if k.startswith(("custom:", "file:", "notice:")) else k)}</summary>'
-            f"<pre>{e(v)}</pre></details>"
-            for k, v in sorted(texts.items()))
-        sections.append(("licenses-texts", "Textos de las licencias", f'<div class="license-texts">\n{bodies}\n</div>'))
-
         toc = "".join(f'<li><a href="#{i}">{t}</a></li>' for i, t, _ in sections)
         body = "\n".join(f'<section id="{i}">\n<h2><span class="n grad-text">{n}</span>{t}'
                           f'<a class="anchor" href="#{i}" aria-label="Enlace a esta sección">#</a></h2>\n{c}\n</section>'
@@ -584,13 +538,13 @@ class Site:
         title = "Licencias de código abierto"
         main = (f'<section class="page-hero" id="licenses">\n<div aria-hidden="true" class="mesh"><i></i><i></i><i></i></div>\n'
                 f'<div class="wrap">\n<span class="eyebrow">Legal</span>\n<h1><span class="grad-text">{title}</span></h1>\n'
-                f'<p class="lede">Los componentes de terceros que llevan las apps de SofIA y sus licencias.</p>\n</div>\n</section>\n'
+                f'<p class="lede">Dónde leer las licencias de los componentes de la aplicación y de quién son los datos de lugares.</p>\n</div>\n</section>\n'
                 f'<div class="wrap doc-layout">\n<nav aria-label="En esta página" class="toc">\n<h2>En esta página</h2>\n<ol>{toc}</ol>\n</nav>\n'
-                f'<article class="prose licenses">\n{body}\n</article>\n</div>\n')
+                f'<article class="prose">\n{body}\n</article>\n</div>\n')
         header = self.chrome("header", LICENSES_PAGE, "es", "es", "es_es")
         footer = self.chrome("footer", LICENSES_PAGE, "es", "es", "es_es")
         head = self.head(code="es", title=f"{title} · SofIA",
-                         description="Los componentes de código abierto que llevan las apps de SofIA y sus licencias.",
+                         description="Dónde leer las licencias de código abierto de la aplicación de SofIA y los créditos de los datos de lugares.",
                          canonical="/licenses", alternates=[])
         return self.document(code="es", head=head, body=f"{header}\n<main>\n{main}\n</main>\n{footer}",
                              data={"words": {"carousel": "carrusel", "card": "Ir a la tarjeta"}})

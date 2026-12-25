@@ -226,7 +226,7 @@
     });
   });
 
-  /* ---------- a link to a closed <details> opens it (/licenses: the license texts) ---------- */
+  /* ---------- a link to a closed <details> opens it ---------- */
   var openTarget = function () {
     var id = decodeURIComponent(location.hash.slice(1)), el = id && document.getElementById(id);
     if (el && el.tagName === 'DETAILS' && !el.open) { el.open = true; el.scrollIntoView(); }
