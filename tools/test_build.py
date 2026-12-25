@@ -703,7 +703,7 @@ class BuildTest(unittest.TestCase):
                 self.assertRegex(meta.get("since", ""), r"^\d{1,2} de [a-z]+ de \d{4}$", f"{page}: since")
         legal = self.pages["legal.html"]
         for fact in ("B40623829", "Monte Carmelo, 6, BO", "46019 Valencia", "tomo 10772", "libro 8051",
-                     "folio 14", "hoja 191053", "hello@sofia.ismx.app"):
+                     "folio 14", "hoja V-191053", "hello@sofia.ismx.app"):
             self.assertIn(fact, legal)
 
     # 14d. a translated legal text: same sections, tables and figures as the Spanish one, its own
