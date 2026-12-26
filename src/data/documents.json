@@ -1,6 +1,6 @@
 {
  "_doc": "Registry of the published versions of the legal documents (plan 261022-documentos-legales). One entry per version: `id` is the document in user_legal_document_type, `web` its URL slug, `version` YYMMDD of its effective date in Europe/Madrid, `material` → requires_acceptance, `changes` the «what changes» per i18n file (none on a first version), `files` the frozen bytes per web language with their sha256 and, for the versions published before /documents, the old URL they keep serving (`legacy`). A frozen file never changes: the build refuses one whose bytes no longer match. `serial` grows with every change of what the manifest says (core refuses a lower one, or the same one with other bytes). A document may list `withdrawn` versions (out of `versions`); a version that comes before others already published lists in theirs `includes`. `removed` lists the documents taken out of the history on purpose, deleted from core in the same window by its script (plan 261123 D18: the permission for Explorar became part of «Acompañar la cuenta de un menor»): signing does not ask them to stay. `reset` is the serial at which the history restarted (Israel, 04-11-2026, before launch: one version per document, the previous ones and their acceptances deleted): against a published manifest of a lower serial, signing it does not ask the old versions to stay.",
- "serial": 22,
+ "serial": 23,
  "documents": [
   {
    "id": "terms",
@@ -249,6 +249,27 @@
       "es": {
        "path": "privacy/261219.html",
        "sha256": "fde54a7c79368f05f923ddb2006073ee70020796e4fc145d1c1ff72b5199fc3c"
+      }
+     }
+    },
+    {
+     "version": 261226,
+     "effective": "2026-12-26T22:00:00+01:00",
+     "material": false,
+     "changes": {
+      "es": "Se añade que, en los móviles que no pueden pasar la voz a texto, nuestros servidores transcriben también mientras preparas la entrada, sin guardar nada.",
+      "en": "It adds that, on phones that cannot turn voice into text, our servers also transcribe while you prepare the entry, without keeping anything.",
+      "ca": "S’afegeix que, en els mòbils que no poden passar la veu a text, els nostres servidors també transcriuen mentre prepares l’entrada, sense desar res.",
+      "fr": "Il est ajouté que, sur les téléphones qui ne peuvent pas convertir la voix en texte, nos serveurs transcrivent aussi pendant que tu prépares l’entrée, sans rien conserver.",
+      "pt-BR": "Acrescenta-se que, nos celulares que não conseguem passar a voz para texto, nossos servidores também transcrevem enquanto você prepara a entrada, sem guardar nada.",
+      "pt-PT": "Acrescenta-se que, nos telemóveis que não conseguem passar a voz a texto, os nossos servidores também transcrevem enquanto preparas a entrada, sem guardar nada.",
+      "de": "Neu ist der Hinweis, dass unsere Server auf Handys, die Sprache nicht in Text umwandeln können, auch schon beim Vorbereiten des Eintrags transkribieren, ohne etwas zu speichern.",
+      "it": "Si aggiunge che, sui telefoni che non possono trasformare la voce in testo, i nostri server trascrivono anche mentre prepari la pagina, senza conservare nulla."
+     },
+     "files": {
+      "es": {
+       "path": "privacy/261226.html",
+       "sha256": "04cbeb95511baed28352f669d4d0e7408cf385089d39f74dee1ad3474537dac5"
       }
      }
     }
@@ -618,6 +639,27 @@
       "es": {
        "path": "ai/261221.html",
        "sha256": "2781e7654801957aba8ee9476ec4be489b87569d4fe09d85832538d9b93e8fbc"
+      }
+     }
+    },
+    {
+     "version": 261226,
+     "effective": "2026-12-26T22:00:00+01:00",
+     "material": false,
+     "changes": {
+      "es": "Se añade que, en los móviles que no pueden pasar la voz a texto, nuestros servidores transcriben también mientras preparas la entrada, sin guardar nada.",
+      "en": "It adds that, on phones that cannot turn voice into text, our servers also transcribe while you prepare the entry, without keeping anything.",
+      "ca": "S’afegeix que, en els mòbils que no poden passar la veu a text, els nostres servidors també transcriuen mentre prepares l’entrada, sense desar res.",
+      "fr": "Il est ajouté que, sur les téléphones qui ne peuvent pas convertir la voix en texte, nos serveurs transcrivent aussi pendant que tu prépares l’entrée, sans rien conserver.",
+      "pt-BR": "Acrescenta-se que, nos celulares que não conseguem passar a voz para texto, nossos servidores também transcrevem enquanto você prepara a entrada, sem guardar nada.",
+      "pt-PT": "Acrescenta-se que, nos telemóveis que não conseguem passar a voz a texto, os nossos servidores também transcrevem enquanto preparas a entrada, sem guardar nada.",
+      "de": "Neu ist der Hinweis, dass unsere Server auf Handys, die Sprache nicht in Text umwandeln können, auch schon beim Vorbereiten des Eintrags transkribieren, ohne etwas zu speichern.",
+      "it": "Si aggiunge che, sui telefoni che non possono trasformare la voce in testo, i nostri server trascrivono anche mentre prepari la pagina, senza conservare nulla."
+     },
+     "files": {
+      "es": {
+       "path": "ai/261226.html",
+       "sha256": "0d4d70834a0bc22a202386c46354bd4f6729a88c64acc8c669292e2f235f4925"
       }
      }
     }
