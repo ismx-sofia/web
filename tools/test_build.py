@@ -858,6 +858,27 @@ class BuildTest(unittest.TestCase):
         css = (self.out / "assets" / "site.css").read_text(encoding="utf-8")
         self.assertRegex(css, r"(?m)^\[hidden\]\s*\{\s*display:\s*none\s*!important;?\s*\}")
 
+    # 16c. a frozen original is drawn by today's stylesheet and script, which it loads: every class it uses has a
+    #      rule, what its layout and its Portuguese variant hang from is still there, and every asset it names exists.
+    def test_frozen_originals_are_still_drawn(self):
+        css = (self.out / "assets" / "site.css").read_text(encoding="utf-8")
+        js = (self.out / "assets" / "site.js").read_text(encoding="utf-8")
+        classes, assets = set(), set()
+        for path in (SRC / "documents").rglob("*.html"):
+            text = path.read_text(encoding="utf-8")
+            classes |= {c for m in re.findall(r'class="([^"]+)"', text) for c in m.split()}
+            assets |= set(re.findall(r'="(?:%s)?(/assets/[^"?#]+)' % re.escape(HOST), text))
+        self.assertGreater(len(classes), 30); self.assertGreater(len(assets), 5)
+        for c in sorted(classes):
+            self.assertTrue(re.search(r"\.%s(?![\w-])" % re.escape(c), css), f"no rule for .{c}")
+        for needle in ("td[data-label]::before", "html.pt-swap body", "scroll-margin-top: 110px", "[hidden] { display: none !important; }"):
+            self.assertTrue(needle in css, f"site.css lost {needle}")
+        for needle in ("[data-v]", "[data-was~=", "pt-swap", "[data-i18n]"):
+            self.assertTrue(needle in js, f"site.js lost {needle}")
+        # The preview image of the versions frozen before each language had its own card: its file left the site.
+        for a in sorted(assets - {"/assets/img/og.jpg"}):
+            self.assertTrue((self.out / a.lstrip("/")).is_file(), f"{a} is gone")
+
     # 13b. same output under another hash seed, in another process
     def test_deterministic_across_processes(self):
         import subprocess
@@ -1103,6 +1124,15 @@ class BrowserTest(unittest.TestCase):
     def test_help_contact_icon_keeps_its_size(self):
         p, err = self.page("/help")
         self.assertLessEqual(p.evaluate("document.querySelector('.contact .ic').getBoundingClientRect().width"), 64)
+        self.assertEqual(err, [])
+
+    def test_contents_mark_the_section_being_read(self):
+        p, err = self.page("/documents/subscription/original/261214")
+        self.assertEqual(p.get_attribute('.toc a[aria-current]', "href"), p.get_attribute(".toc li:first-child a", "href"))
+        target = p.get_attribute(".toc li:nth-child(5) a", "href")
+        p.evaluate("id => document.getElementById(id).scrollIntoView()", target[1:])
+        p.wait_for_function("href => document.querySelector('.toc a[aria-current]').getAttribute('href') === href", arg=target, timeout=3000)
+        self.assertEqual(p.locator(".toc a[aria-current]").count(), 1)
         self.assertEqual(err, [])
 
     def test_router(self):

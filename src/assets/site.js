@@ -252,6 +252,22 @@
   document.querySelectorAll('details.menu a, details.lang a').forEach(function (a) {
     a.addEventListener('click', function () { var d = a.closest('details'); if (d) d.open = false; });
   });
+  /* ---------- contents of a document: the section being read ---------- */
+  var toc = [].slice.call(document.querySelectorAll('.toc a[href^="#"]')).map(function (a) {
+    return { a: a, el: document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1))) };
+  }).filter(function (t) { return t.el; });
+  if (toc.length) {
+    var spying = false;
+    var spy = function () {
+      spying = false;
+      var now = toc[0];
+      toc.forEach(function (t) { if (t.el.getBoundingClientRect().top <= 140) now = t; });
+      toc.forEach(function (t) { if (t === now) t.a.setAttribute('aria-current', 'location'); else t.a.removeAttribute('aria-current'); });
+    };
+    window.addEventListener('scroll', function () { if (!spying) { spying = true; requestAnimationFrame(spy); } }, { passive: true });
+    spy();
+  }
+
   /* ---------- /documents: which version is in force, decided with today's date ---------- */
   (function () {
     var docs = window.SOFIA && window.SOFIA.documents;

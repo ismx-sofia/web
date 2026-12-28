@@ -52,6 +52,10 @@ ICONS = {"terms": "i-book", "privacy": "i-lock", "ai": "i-sparkles", "journal": 
          "health": "i-heart", "subscription": "i-star", "guidelines": "i-users", "cookies": "i-world",
          "legal": "i-flag", "guardian": "i-heart-users", "crisis": "i-bell",
          "social": "i-users"}
+# The index of /documents groups the documents by what they rule, in this order (the footer does the same).
+GROUPS = (("Condiciones", ("terms", "subscription", "guidelines", "legal")),
+          ("Tus datos", ("privacy", "cookies", "journal", "health", "ai")),
+          ("Protección", ("guardian", "crisis")))
 
 
 class DocumentsError(Exception):
@@ -260,21 +264,30 @@ class Documents:
 
     # ---------- /documents/ ----------
     def build_index(self) -> str:
-        """One card per document, the whole card a link to its version in force (Israel, 04-11-2026: no timeline
-        here; the other versions are chosen on the version's page). The link is the one in force on the day of the
-        build, and site.js points it at the one in force on the reader's day; before the first, the announced one."""
+        """One row per document, grouped by what it rules (GROUPS), the whole row a link to its version in force
+        (Israel, 04-11-2026: no timeline here; the other versions are chosen on the version's page). The link is the
+        one in force on the day of the build, and site.js points it at the one in force on the reader's day; before
+        the first, the announced one. A document outside every group stops the build."""
         e = html.escape
+        grouped = [i for _, ids in GROUPS for i in ids]
+        stray = sorted({d["id"] for d in self.docs} ^ set(grouped))
+        if stray or len(grouped) != len(set(grouped)):
+            raise DocumentsError(f"GROUPS and the registry name different documents: {', '.join(stray) or 'a repeated id'}")
+        by_id = {d["id"]: d for d in self.docs}
         items = []
-        for doc in self.docs:
-            v = self.in_force(doc, self.site.now) or doc["versions"][0]
-            icon = ICONS.get(doc["id"], "i-text")
-            items.append(
-                f'<a class="doc" id="{doc["web"]}" href="{self.page_url(doc, v)}" data-doc-link="current" data-doc="{doc["web"]}">'
-                f'<span class="ic" aria-hidden="true"><svg class="ico"><use href="#{icon}"></use></svg></span>'
-                f'<span class="dt"><b>{e(doc["title"])}</b><small>{e(doc["summary"])}</small></span>'
-                f'<span class="st"><span class="chip" data-doc-chip="current" data-doc="{doc["web"]}" hidden></span>'
-                f'<span class="chip next" data-doc-chip="next" data-doc="{doc["web"]}" hidden></span></span>'
-                f'<span class="go" aria-hidden="true"></span></a>')
+        for title, ids in GROUPS:
+            items.append(f'<section class="doc-group">\n<h2>{e(title)}</h2>')
+            for doc in (by_id[i] for i in ids):
+                v = self.in_force(doc, self.site.now) or doc["versions"][0]
+                icon = ICONS.get(doc["id"], "i-text")
+                items.append(
+                    f'<a class="doc" id="{doc["web"]}" href="{self.page_url(doc, v)}" data-doc-link="current" data-doc="{doc["web"]}">'
+                    f'<span class="ic" aria-hidden="true"><svg class="ico"><use href="#{icon}"></use></svg></span>'
+                    f'<span class="dt"><b>{e(doc["title"])}</b><small>{e(doc["summary"])}</small></span>'
+                    f'<span class="st"><span class="chip" data-doc-chip="current" data-doc="{doc["web"]}" hidden></span>'
+                    f'<span class="chip next" data-doc-chip="next" data-doc="{doc["web"]}" hidden></span></span>'
+                    f'<span class="go" aria-hidden="true"></span></a>')
+            items.append("</section>")
         main = ('<section class="page-hero" id="documents">\n<div aria-hidden="true" class="mesh"><i></i><i></i><i></i></div>\n'
                 '<div class="wrap">\n<span class="eyebrow">Legal</span>\n<h1><span class="grad-text">Documentos legales</span></h1>\n'
                 '<p class="lede">Todo lo que rige SofIA, con cada versión que ha tenido: qué cambió y desde cuándo vale. '
