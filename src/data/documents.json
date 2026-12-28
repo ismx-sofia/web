@@ -1,6 +1,6 @@
 {
  "_doc": "Registry of the published versions of the legal documents (plan 261022-documentos-legales). One entry per version: `id` is the document in user_legal_document_type, `web` its URL slug, `version` YYMMDD of its effective date in Europe/Madrid, `material` → requires_acceptance, `changes` the «what changes» per i18n file (none on a first version), `files` the frozen bytes per web language with their sha256 and, for the versions published before /documents, the old URL they keep serving (`legacy`). A frozen file never changes: the build refuses one whose bytes no longer match. `serial` grows with every change of what the manifest says (core refuses a lower one, or the same one with other bytes). A document may list `withdrawn` versions (out of `versions`); a version that comes before others already published lists in theirs `includes`. `removed` lists the documents taken out of the history on purpose, deleted from core in the same window by its script (plan 261123 D18: the permission for Explorar became part of «Acompañar la cuenta de un menor»): signing does not ask them to stay. `reset` is the serial at which the history restarted (Israel, 04-11-2026, before launch: one version per document, the previous ones and their acceptances deleted): against a published manifest of a lower serial, signing it does not ask the old versions to stay.",
- "serial": 23,
+ "serial": 24,
  "documents": [
   {
    "id": "terms",
@@ -270,6 +270,27 @@
       "es": {
        "path": "privacy/261226.html",
        "sha256": "04cbeb95511baed28352f669d4d0e7408cf385089d39f74dee1ad3474537dac5"
+      }
+     }
+    },
+    {
+     "version": 261228,
+     "effective": "2026-12-28T16:00:00+01:00",
+     "material": false,
+     "changes": {
+      "es": "Se explica que, de forma temporal, un modelo de OpenAI genera las respuestas de SofIA en la conversación sobre una entrada y en las herramientas que pides mientras escribes: qué recibe, para qué y cuánto lo conserva. Se detalla mejor qué se guarda tras darte de baja y se quita un ajuste del perfil que ya no existe.",
+      "en": "It explains that, for the time being, an OpenAI model generates SofIA’s answers in the conversation about an entry and in the tools you ask for while writing: what it receives, what for and how long it keeps it. It gives more detail on what is kept after you delete your account, and removes a profile setting that no longer exists.",
+      "ca": "S’explica que, de manera temporal, un model d’OpenAI genera les respostes de SofIA en la conversa sobre una entrada i en les eines que demanes mentre escrius: què rep, per a què i quant de temps ho conserva. Es detalla millor què es desa després de donar-te de baixa i es treu un ajust del perfil que ja no existeix.",
+      "fr": "Il est expliqué que, de façon temporaire, un modèle d’OpenAI génère les réponses de SofIA dans la conversation sur une entrée et dans les outils que tu demandes en écrivant : ce qu’il reçoit, pourquoi et combien de temps il le conserve. Ce qui est gardé après la suppression de ton compte est mieux détaillé, et un réglage du profil qui n’existe plus est retiré.",
+      "pt-BR": "Explica-se que, de forma temporária, um modelo da OpenAI gera as respostas da SofIA na conversa sobre uma entrada e nas ferramentas que você pede enquanto escreve: o que recebe, para quê e por quanto tempo conserva. Detalha-se melhor o que fica guardado depois de excluir a conta e retira-se um ajuste do perfil que não existe mais.",
+      "pt-PT": "Explica-se que, de forma temporária, um modelo da OpenAI gera as respostas da SofIA na conversa sobre uma entrada e nas ferramentas que pedes enquanto escreves: o que recebe, para quê e durante quanto tempo o conserva. Detalha-se melhor o que fica guardado depois de eliminares a conta e retira-se uma definição do perfil que já não existe.",
+      "de": "Neu ist die Erklärung, dass vorübergehend ein Modell von OpenAI die Antworten von SofIA im Gespräch über einen Eintrag und in den Werkzeugen erzeugt, die du beim Schreiben nutzt: was es erhält, wofür und wie lange es aufbewahrt wird. Genauer beschrieben ist, was nach dem Löschen deines Kontos gespeichert bleibt; eine Profileinstellung, die es nicht mehr gibt, entfällt.",
+      "it": "Si spiega che, in via temporanea, un modello di OpenAI genera le risposte di SofIA nella conversazione su una pagina e negli strumenti che chiedi mentre scrivi: che cosa riceve, perché e per quanto tempo lo conserva. Si descrive meglio che cosa resta dopo l’eliminazione dell’account e si toglie un’impostazione del profilo che non esiste più."
+     },
+     "files": {
+      "es": {
+       "path": "privacy/261228.html",
+       "sha256": "2e29d24ef1ea254281a050d52c012518c0687b8f43af7acb3416689045d0ae18"
       }
      }
     }
