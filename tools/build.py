@@ -36,7 +36,7 @@ HOST = "https://www.sofia.ismx.app"
 APP_STORE_ID = "6757621393"
 ANDROID_PACKAGE = "com.ismx.sofia"
 
-LOCALIZED_PAGES = ["index", "faq", "help", "delete-account"]
+LOCALIZED_PAGES = ["index", "help", "delete-account"]
 # The privacy summary in the visitor's language (GDPR art. 12). Spanish has the full policy instead, so
 # its Spanish URL is the legal document and it is built for every other language only.
 PRIVACY_BASIC = "privacy-basic"
@@ -314,13 +314,14 @@ class Site:
             ]
         return "\n".join(h) + extra
 
-    def document(self, *, code, head, body, data) -> str:
+    def document(self, *, code, head, body, data, scripts=()) -> str:
         cfg = self.locales[code]
         payload = json.dumps(data, ensure_ascii=False, sort_keys=True, separators=(",", ":")).replace("<", "\\u003c")
         script = "<script>window.SOFIA=" + payload + ";</script>"
+        loads = "".join(f'<script src="/assets/{f}" defer></script>\n' for f in (*scripts, "site.js"))
         return (f'<!doctype html>\n<html lang="{cfg["lang"]}">\n<head>\n{head}\n</head>\n<body>\n'
                 f'{self.tpl["mark"]}\n{self.tpl["icons"]}\n{body}\n{script}\n'
-                '<script src="/assets/site.js" defer></script>\n</body>\n</html>\n')
+                f'{loads}</body>\n</html>\n')
 
     # ---------- page data ----------
     def aud(self, dict_name, code, col):
@@ -637,7 +638,8 @@ class Site:
                                 f"document.write('<meta name=\"apple-itunes-app\" content=\"app-id={APP_STORE_ID}, app-argument='+u+'\">')}})();</script>"))
         data = {"router": self.router(), "dicts": dicts, "langTags": tags, "androidPackage": ANDROID_PACKAGE,
                 "words": {"carousel": "carrusel", "card": "Ir a la tarjeta"}}
-        return self.document(code="es", head=head, body=f"{header}\n<main>\n{main}\n</main>\n{footer}", data=data)
+        return self.document(code="es", head=head, body=f"{header}\n<main>\n{main}\n</main>\n{footer}", data=data,
+                             scripts=("qr.js",))  # the QR code of a shared link
 
     def sitemap(self) -> str:
         rows = ['<?xml version="1.0" encoding="UTF-8"?>',

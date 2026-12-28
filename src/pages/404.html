@@ -2,20 +2,17 @@
 <div class="shared" id="shared" hidden>
 <div class="wrap">
 <div class="shared-card" id="shared-card">
-<svg aria-hidden="true" class="star-deco" style="right:18px;top:16px;width:32px;height:32px" viewbox="0 0 24 24"><use href="#i-star"></use></svg>
+<span aria-hidden="true" class="arcs"><i></i><i></i></span><span aria-hidden="true" class="orbit"><i></i></span>
+<svg aria-hidden="true" class="star-deco a" viewbox="0 0 24 24"><use href="#i-star"></use></svg><svg aria-hidden="true" class="star-deco b" viewbox="0 0 24 24"><use href="#i-star"></use></svg>
 <h1 id="shared-title" data-i18n="shared.title">{{t:shared.title}}</h1>
 <p class="sub" id="shared-sub" data-i18n="shared.sub">{{t:shared.sub}}</p>
-<article aria-label="{{a:shared.previewAria}}" class="entry" id="shared-preview" data-i18n-aria="shared.previewAria">
-<div class="m"><span data-i18n="shared.from">{{t:shared.from}}</span><span class="chip"><svg aria-hidden="true" class="ico"><use href="#i-world"></use></svg><span data-i18n="aud.3.chip">{{t:aud.3.chip}}</span></span></div>
-<div aria-hidden="true" class="ghost-lines"><i style="width:70%"></i><i></i><i style="width:88%"></i><i style="width:46%"></i></div>
-</article>
-<div class="contact referral-code" id="shared-code" hidden><code id="referral-code"></code><button class="copy" data-copy="referral-code" data-i18n="help.copy" type="button">{{t:help.copy}}</button></div>
+<div class="contact referral-code" id="shared-code" hidden><code id="referral-code"></code><button class="copy" data-copy="referral-code" data-i18n="help.copy" type="button">{{t:help.copy}}</button><span hidden id="copied" data-i18n="help.copied">{{t:help.copied}}</span></div>
 <a class="btn light" data-i18n="shared.open" href="#" id="open-app" hidden>{{t:shared.open}}</a>
-<div class="stores" style="justify-content:center">
+<div class="stores">
 <span aria-disabled="true" class="store"><svg aria-hidden="true" class="ico"><use href="#i-apple"></use></svg><span><small data-i18n="store.soon">{{t:store.soon}}</small><b>App Store</b></span></span>
 <span aria-disabled="true" class="store"><svg aria-hidden="true" class="ico"><use href="#i-play"></use></svg><span><small data-i18n="store.soon">{{t:store.soon}}</small><b>Google Play</b></span></span>
 </div>
-<p class="hint" data-i18n="shared.hint" id="hint-mobile">{{t:shared.hint}}</p><p class="hint" data-i18n="shared.desktop" id="hint-desktop" hidden>{{t:shared.desktop}}</p>
+<p class="hint" data-i18n="shared.hint" id="hint-mobile">{{t:shared.hint}}</p><div class="handoff" id="handoff" hidden><svg aria-label="{{a:shared.qrAria}}" class="qr" data-i18n-aria="shared.qrAria" hidden id="shared-qr" role="img"></svg><p class="hint" data-i18n="shared.desktop" id="hint-desktop">{{t:shared.desktop}}</p></div>
 </div>
 </div>
 </div>

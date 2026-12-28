@@ -17,8 +17,8 @@ check /                    200 'Dale voz a tu'
 check /en/                 200 'Your story'
 check /en                  301
 check /pt/                 200 'hreflang="pt"'
-check /faq                 200 'id="security"'
-check /help                200 'hello@sofia.ismx.app'
+check /faq                 404
+check /help                200 'id="security"'
 check /delete-account      200 'PROGRAMSAN'
 check /privacy             200
 check /terms               200

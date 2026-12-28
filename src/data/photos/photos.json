@@ -1,0 +1,45 @@
+{
+  "_doc": "Provisional photos of the example entries, from Unsplash under its free license (no attribution asked), downloaded 2026-12-28 at 1600 px. No recognizable person or brand. The originals stay here: only what tools/cards.mts paints is published.",
+  "photos": {
+    "nieve": {
+      "by": "Tomáš Malík",
+      "source": "https://unsplash.com/photos/PrWCad_Vy_w"
+    },
+    "bosque": {
+      "by": "Sawyer Bergeron",
+      "source": "https://unsplash.com/photos/KEehlg4_3Pk"
+    },
+    "montanas": {
+      "by": "Cristina Gottardi",
+      "source": "https://unsplash.com/photos/Tr55sj841Fg"
+    },
+    "camino": {
+      "by": "Anton Atanasov",
+      "source": "https://unsplash.com/photos/tLJKkVbftnM"
+    },
+    "valle": {
+      "by": "Samuell Morgenstern",
+      "source": "https://unsplash.com/photos/TFj98-bqdZ4"
+    },
+    "cartas": {
+      "by": "Liam Truong",
+      "source": "https://unsplash.com/photos/oeDH20DVb2A"
+    },
+    "estacion": {
+      "by": "Richard Williams",
+      "source": "https://unsplash.com/photos/SHe9J--yHa8"
+    },
+    "terraza": {
+      "by": "Phillip Flores",
+      "source": "https://unsplash.com/photos/v2bG2TG6EL0"
+    },
+    "cafe": {
+      "by": "engin akyurt",
+      "source": "https://unsplash.com/photos/VmuHQsTUmJM"
+    },
+    "taza": {
+      "by": "Reggi Renaldi",
+      "source": "https://unsplash.com/photos/UPsGFEepasY"
+    }
+  }
+}

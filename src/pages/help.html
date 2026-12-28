@@ -1,5 +1,5 @@
 <!-- page: help · title-key: nav.help · description-key: meta.help -->
-<section class="page-hero" id="help" data-was="ayuda">
+<section class="page-hero center" id="help" data-was="ayuda">
 <div aria-hidden="true" class="mesh"><i></i><i></i><i></i></div>
 <div class="wrap">
 <span class="eyebrow" data-i18n="help.eyebrow">{{t:help.eyebrow}}</span>
@@ -7,19 +7,38 @@
 <p class="lede" data-i18n="help.lede">{{t:help.lede}}</p>
 </div>
 </section>
-<div class="wrap" style="display:grid;gap:22px">
+<div class="wrap help">
 <div class="contact">
 <span class="ic"><svg aria-hidden="true" class="ico"><use href="#i-mail"></use></svg></span>
-<code id="mail-hello">hello@sofia.ismx.app</code>
+<div class="who"><code id="mail-hello">hello@sofia.ismx.app</code><span data-i18n="help.legalMail">{{t:help.legalMail}}</span></div>
 <button class="copy" data-copy="mail-hello" data-i18n="help.copy" type="button">{{t:help.copy}}</button>
-<span data-i18n="help.legalMail">{{t:help.legalMail}}</span>
+<span hidden id="copied" data-i18n="help.copied">{{t:help.copied}}</span>
 </div>
-<div class="cards-3">
-<section class="cell"><span class="ic"><svg aria-hidden="true" class="ico"><use href="#i-flag"></use></svg></span><h3 data-i18n="help.reportTitle">{{t:help.reportTitle}}</h3><p data-i18n="help.reportText">{{t:help.reportText}}</p><ol class="steps" data-path="settingsTitle,settingsOptionLegal,settingsLegalModeration">{{steps:settingsTitle,settingsOptionLegal,settingsLegalModeration}}</ol></section>
-<section class="cell"><span class="ic"><svg aria-hidden="true" class="ico"><use href="#i-ban"></use></svg></span><h3 data-i18n="help.blockTitle">{{t:help.blockTitle}}</h3><p data-i18n="help.blockText">{{t:help.blockText}}</p></section>
-<section class="cell"><span class="ic"><svg aria-hidden="true" class="ico"><use href="#i-download"></use></svg></span><h3 data-i18n="help.exportTitle">{{t:help.exportTitle}}</h3><p data-i18n="help.exportText">{{t:help.exportText}}</p><ol class="steps" data-path="settingsTitle,settingsOptionStorage,settingsStorageExport">{{steps:settingsTitle,settingsOptionStorage,settingsStorageExport}}</ol></section>
-<section class="cell"><span class="ic"><svg aria-hidden="true" class="ico"><use href="#i-trash"></use></svg></span><h3 data-i18n="help.deleteTitle">{{t:help.deleteTitle}}</h3><p data-i18n="help.deleteText">{{t:help.deleteText}}</p><ol class="steps" data-path="settingsTitle,settingsOptionLegal,settingsLegalErase">{{steps:settingsTitle,settingsOptionLegal,settingsLegalErase}}</ol><a data-i18n="help.deleteLink" href="{{url:delete-account}}">{{t:help.deleteLink}}</a></section>
-<section class="cell"><span class="ic"><svg aria-hidden="true" class="ico"><use href="#i-ad"></use></svg></span><h3 data-i18n="help.adsTitle">{{t:help.adsTitle}}</h3><p data-i18n="help.adsText">{{t:help.adsText}}</p><ol class="steps" data-path="settingsTitle,settingsOptionPrivacy,settingsPrivacyAds">{{steps:settingsTitle,settingsOptionPrivacy,settingsPrivacyAds}}</ol></section>
-<section class="cell"><span class="ic"><svg aria-hidden="true" class="ico"><use href="#i-heart"></use></svg></span><h3 data-i18n="help.healthTitle">{{t:help.healthTitle}}</h3><p data-i18n="help.healthText">{{t:help.healthText}}</p><ol class="steps" data-path="settingsTitle,settingsOptionHealth">{{steps:settingsTitle,settingsOptionHealth}}</ol></section>
+<div class="panel-lt">
+<div aria-label="{{a:help.filter}}" class="filters" data-i18n-aria="help.filter" hidden id="filters" role="group">
+<button aria-pressed="true" data-filter="" data-i18n="help.filterAll" type="button">{{t:help.filterAll}}</button>
+<button aria-pressed="false" data-filter="start" data-i18n="help.filterStart" type="button">{{t:help.filterStart}}</button>
+<button aria-pressed="false" data-filter="privacy" data-i18n="nav.privacy" type="button">{{t:nav.privacy}}</button>
+<button aria-pressed="false" data-filter="app" data-i18n="help.filterApp" type="button">{{t:help.filterApp}}</button>
+</div>
+<p class="sr-only" id="filters-status" role="status"></p><span hidden id="filters-shown" data-i18n="help.shown">{{t:help.shown}}</span>
+<div class="faq">
+<details id="price" data-was="precio" data-group="start" open=""><summary data-i18n="faq.q1">{{t:faq.q1}}</summary><div class="ans"><p data-i18n="faq.a1">{{t:faq.a1}}</p></div></details>
+<details id="plans" data-group="start"><summary data-i18n="help.plansTitle">{{t:help.plansTitle}}</summary><div class="ans"><p data-i18n="help.plansText">{{t:help.plansText}}</p></div></details>
+<details id="diary" data-group="start"><summary data-i18n="help.diaryTitle">{{t:help.diaryTitle}}</summary><div class="ans"><p data-i18n="help.diaryText">{{t:help.diaryText}}</p></div></details>
+<details id="age" data-group="start"><summary data-i18n="help.ageTitle">{{t:help.ageTitle}}</summary><div class="ans"><p data-i18n="help.ageText">{{t:help.ageText}}</p></div></details>
+<details id="languages" data-was="idiomas" data-group="start"><summary data-i18n="faq.q4">{{t:faq.q4}}</summary><div class="ans"><p data-i18n="faq.a4">{{t:faq.a4}}</p></div></details>
+<details id="privacy" data-was="privacidad" data-group="privacy"><summary data-i18n="faq.q2">{{t:faq.q2}}</summary><div class="ans"><p data-i18n="faq.a2">{{t:faq.a2}}</p></div></details>
+<details id="security" data-was="seguridad" data-group="privacy"><summary data-i18n="faq.q6">{{t:faq.q6}}</summary><div class="ans"><p data-i18n="faq.a6">{{t:faq.a6}}</p></div></details>
+<details id="ai" data-was="ia" data-group="privacy"><summary data-i18n="faq.q3">{{t:faq.q3}}</summary><div class="ans"><p data-i18n="faq.a3">{{t:faq.a3}}</p></div></details>
+<details id="ads" data-group="privacy"><summary data-i18n="help.adsTitle">{{t:help.adsTitle}}</summary><div class="ans"><p data-i18n="help.adsText">{{t:help.adsText}}</p><ol class="steps" data-path="settingsTitle,settingsOptionPrivacy,settingsPrivacyAds">{{steps:settingsTitle,settingsOptionPrivacy,settingsPrivacyAds}}</ol></div></details>
+<details id="report" data-group="app"><summary data-i18n="help.reportTitle">{{t:help.reportTitle}}</summary><div class="ans"><p data-i18n="help.reportText">{{t:help.reportText}}</p><ol class="steps" data-path="settingsTitle,settingsOptionLegal,settingsLegalModeration">{{steps:settingsTitle,settingsOptionLegal,settingsLegalModeration}}</ol></div></details>
+<details id="block" data-group="app"><summary data-i18n="help.blockTitle">{{t:help.blockTitle}}</summary><div class="ans"><p data-i18n="help.blockText">{{t:help.blockText}}</p></div></details>
+<details id="export" data-group="app"><summary data-i18n="help.exportTitle">{{t:help.exportTitle}}</summary><div class="ans"><p data-i18n="help.exportText">{{t:help.exportText}}</p><ol class="steps" data-path="settingsTitle,settingsOptionStorage,settingsStorageExport">{{steps:settingsTitle,settingsOptionStorage,settingsStorageExport}}</ol></div></details>
+<details id="delete" data-was="borrar" data-group="app"><summary data-i18n="help.deleteTitle">{{t:help.deleteTitle}}</summary><div class="ans"><p data-i18n="help.deleteText">{{t:help.deleteText}}</p><p><a data-i18n="help.deleteLink" href="{{url:delete-account}}">{{t:help.deleteLink}}</a></p></div></details>
+<details id="password" data-group="app"><summary data-i18n="help.passwordTitle">{{t:help.passwordTitle}}</summary><div class="ans"><p data-i18n="help.passwordText">{{t:help.passwordText}}</p></div></details>
+<details id="health" data-group="app"><summary data-i18n="help.healthTitle">{{t:help.healthTitle}}</summary><div class="ans"><p data-i18n="help.healthText">{{t:help.healthText}}</p></div></details>
+<details id="crisis" data-group="app"><summary data-i18n="help.crisisTitle">{{t:help.crisisTitle}}</summary><div class="ans"><p data-i18n="help.crisisText">{{t:help.crisisText}}</p></div></details>
+</div>
 </div>
 </div>

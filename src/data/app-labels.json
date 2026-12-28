@@ -1,5 +1,5 @@
 {
-  "_source": "core.parameter_i18n, read 2026-10-06. Settings labels the app shows; a missing locale falls back to es_es for the whole path.",
+  "_source": "core.parameter_i18n, read 2026-10-06; the report, block, erase, password and helplines labels, 2026-12-28. Settings labels the app shows; a missing locale falls back to es_es for the whole path.",
   "labels": {
     "settingsTitle": {
       "es_es": "Ajustes"
@@ -12,7 +12,8 @@
       "en_us": "Open-source licenses"
     },
     "settingsLegalErase": {
-      "es_es": "Borrar cuenta"
+      "es_es": "Borrar cuenta",
+      "en_us": "Delete Account"
     },
     "settingsLegalModeration": {
       "es_es": "Estado de mi cuenta",
@@ -34,11 +35,12 @@
       "es_es": "Salud y bienestar"
     },
     "userLegalModerationReportMenu": {
-      "es_es": "Denunciar",
+      "es_es": "Reportar",
       "en_us": "Report"
     },
     "profileMenuBlock": {
-      "es_es": "Bloquear"
+      "es_es": "Bloquear",
+      "en_us": "Block"
     },
     "settingsOptionIntelligence": {
       "es_es": "Inteligencia"
@@ -109,6 +111,14 @@
     "settingsIntelligenceProviders": {
       "es_es": "Proveedores de inteligencia",
       "en_us": "Intelligence providers"
+    },
+    "loginForgotPassword": {
+      "es_es": "He olvidado mi contraseña",
+      "en_us": "I Forgot My Password"
+    },
+    "settingsHealthCrisis": {
+      "es_es": "Necesito ayuda ahora",
+      "en_us": "I Need Help Now"
     }
   }
 }

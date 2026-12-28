@@ -273,7 +273,6 @@ a:focus-visible, button:focus-visible, summary:focus-visible, [tabindex]:focus-v
 .cell h3 { font-size: 22px; letter-spacing: -.02em; }
 .cell p { color: var(--ink-2); }
 .cell .ic { width: 46px; height: 46px; border-radius: 15px; display: grid; place-items: center; background: var(--grad-soft); color: var(--accent-strong); }
-:root:not([data-theme="light"]) .cell .ic { color: #9DB8FF; }
 .c-aud { grid-column: span 4; grid-row: span 2; background: linear-gradient(var(--surface), var(--surface)) padding-box, var(--grad) border-box; border: 2px solid transparent; }
 .c-1, .c-2 { grid-column: span 2; }
 .c-3, .c-4, .c-5 { grid-column: span 2; }
@@ -318,15 +317,19 @@ a:focus-visible, button:focus-visible, summary:focus-visible, [tabindex]:focus-v
 .ai-step .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
 .ai-step .chips span { font-size: 13px; padding: 4px 10px; border-radius: 999px; background: rgba(255,255,255,.12); }
 
-/* ---------- FAQ ---------- */
-.faq { margin-top: 36px; display: grid; gap: 12px; max-width: 880px; }
-.faq details { border-radius: 22px; background: var(--surface); border: 1px solid var(--line); padding: 0 22px; box-shadow: var(--shadow-sm); }
-.faq summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; font-weight: 700; font-size: clamp(17px, 1.5vw, 19px); }
+/* ---------- questions: the accordion of /help and its filters ---------- */
+.faq { display: grid; gap: 12px; }
+.faq details { padding: 0 clamp(20px, 2.4vw, 30px); border-radius: 26px; background: var(--card); box-shadow: 0 26px 48px -40px rgba(45,99,219,.6); scroll-margin-top: 92px; transition: box-shadow .5s; }
+.faq details[open] { box-shadow: inset 0 0 0 1.5px var(--ring), 0 30px 52px -38px rgba(45,99,219,.7); }
+.faq summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 22px 0; font-weight: 700; font-size: clamp(18px, 1.7vw, 21px); letter-spacing: -.01em; line-height: 1.25; }
 .faq summary::-webkit-details-marker { display: none; }
-.faq summary::after { content: ""; flex: none; width: 32px; height: 32px; border-radius: 50%; background: var(--grad-soft) center / 14px no-repeat; background-image: linear-gradient(var(--accent-strong), var(--accent-strong)), linear-gradient(var(--accent-strong), var(--accent-strong)), var(--grad-soft); background-size: 14px 2px, 2px 14px, auto; background-position: center; transition: transform .3s; }
-.faq details[open] summary::after { transform: rotate(45deg); }
-.faq .ans { padding: 0 0 22px; color: var(--ink-2); max-width: 68ch; }
-.path { font-weight: 700; color: var(--ink); }
+.faq summary::after { content: ""; flex: none; width: 38px; height: 38px; border-radius: 50%; background: linear-gradient(var(--accent-strong), var(--accent-strong)) center / 15px 2px no-repeat, linear-gradient(var(--accent-strong), var(--accent-strong)) center / 2px 15px no-repeat, var(--tint); transition: rotate .6s var(--ease); }
+.faq details[open] summary::after { rotate: 45deg; }
+.faq .ans { display: grid; gap: 12px; padding: 0 0 26px; max-width: 72ch; color: var(--ink-2); font-size: 16.5px; line-height: 1.62; }
+.filters { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: clamp(16px, 2vw, 26px); }
+.filters button { min-height: 44px; padding: 0 18px; border: 0; border-radius: 999px; cursor: pointer; font: inherit; font-weight: 700; font-size: 15px; color: var(--accent-strong); background: var(--card); box-shadow: inset 0 0 0 1.5px var(--ring); transition: background .45s var(--ease), color .45s, translate .4s var(--ease); }
+.filters button:hover { translate: 0 -1px; }
+.filters button[aria-pressed="true"] { color: #fff; background: linear-gradient(100deg, #2D63DB, #5B4FF0); box-shadow: 0 12px 22px -14px rgba(45,99,219,.9); }
 
 /* ---------- final CTA ---------- */
 .cta { position: relative; border-radius: var(--radius-xl); padding: clamp(32px, 6vw, 80px); background: var(--orbit); color: #fff; overflow: hidden; isolation: isolate; display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, .7fr); gap: 32px; align-items: center; }
@@ -350,6 +353,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible, [tabindex]:focus-v
 .site-foot a { color: var(--ink-2); text-decoration: none; }
 .site-foot a:hover { color: var(--accent-strong); }
 .site-foot .brand { color: var(--ink); }
+.site-foot .about ul { margin-top: 16px; }
 .site-foot .slogan { margin-top: 12px; font-size: 20px; font-weight: 700; letter-spacing: -.02em; max-width: 16ch; }
 .foot-grid > .foot-note, .foot-grid > .legal-line { flex: 1 0 100%; }
 .foot-note { display: flex; gap: 8px; align-items: center; color: var(--ink-2); font-size: 14px; }
@@ -378,6 +382,12 @@ a:focus-visible, button:focus-visible, summary:focus-visible, [tabindex]:focus-v
 .meta-pills { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .meta-pills > span, .meta-pills > a { min-height: 40px; display: inline-flex; align-items: center; gap: 6px; padding: 0 16px; border-radius: 999px; background: var(--glass); box-shadow: inset 0 0 0 1.5px var(--edge); font-size: 14.5px; color: var(--ink-2); text-decoration: none; }
 .meta-pills b { color: var(--ink); }
+
+/* Help and account open with their title in the middle. */
+.page-hero.center { text-align: center; }
+.page-hero.center h1 { margin-inline: auto; max-width: 16ch; font-size: clamp(38px, 5.6vw, 76px); letter-spacing: -.045em; line-height: 1; text-wrap: balance; }
+.page-hero.center .lede { margin-inline: auto; max-width: 48ch; }
+.page-hero .who { margin-top: 12px; color: var(--ink-2); font-size: 15.5px; }
 
 /* ---------- a document: its contents beside its text, on a panel ---------- */
 .doc-layout { display: grid; grid-template-columns: 270px minmax(0, 1fr); gap: clamp(28px, 4.4vw, 72px); align-items: start; padding: clamp(28px, 4.6vw, 64px) clamp(20px, 4vw, 56px); border-radius: var(--radius-panel); background: var(--surface); box-shadow: var(--panel-shadow); }
@@ -409,31 +419,70 @@ a:focus-visible, button:focus-visible, summary:focus-visible, [tabindex]:focus-v
 .versions { font-size: 15px; color: var(--ink-2); border-top: 1px solid var(--line); padding-top: 18px; margin-top: 18px; }
 
 /* ---------- help and account: cards, the steps of a path, the contact strip ---------- */
-.cards-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.panel-lt { padding: clamp(22px, 4vw, 56px) clamp(14px, 5vw, 88px); border-radius: var(--radius-panel); background: var(--surface); box-shadow: var(--panel-shadow); }
+.help { display: grid; gap: 14px; }
+.account { display: grid; gap: 20px; }
+.account .cell { grid-template-columns: minmax(0, 1fr); border: 0; background: var(--card); box-shadow: 0 26px 48px -40px rgba(45,99,219,.6); }
+.account .partial { max-width: 74ch; color: var(--ink-2); font-size: 16px; }
+.cards-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
 .cards-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
 .steps { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-weight: 700; font-size: 14.5px; }
-.steps li { background: var(--bg-2); padding: 4px 11px; border-radius: 10px; }
-.steps li + li::before { content: "›"; margin-right: 8px; color: var(--ink-2); }
-.contact { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px; padding: 22px 24px; border-radius: var(--radius-xl); background: var(--orbit); color: #fff; box-shadow: var(--shadow); }
-.contact .ic { width: 48px; height: 48px; border-radius: 16px; background: rgba(255,255,255,.18); display: grid; place-items: center; }
-.contact code { font-family: var(--font-ui); font-weight: 700; font-size: clamp(18px, 2vw, 22px); user-select: all; overflow-wrap: anywhere; }
-.contact .copy { border: 0; background: #fff; color: #0D114F; border-radius: 999px; padding: 8px 16px; font-weight: 700; cursor: pointer; }
-.contact > span:not(.ic) { color: rgba(255,255,255,.9); font-size: 15px; flex-basis: 100%; }
-.keep { background: var(--grad-soft); }
+.steps li { padding: 5px 12px; border-radius: 11px; background: var(--tint); color: var(--accent-strong); }
+.steps li + li::before { content: "›"; margin-right: 8px; color: var(--ink-3); }
+.steps.num { counter-reset: s; gap: 8px; font-size: 15px; }
+.steps.num li { counter-increment: s; display: inline-flex; align-items: center; gap: 9px; padding: 7px 15px 7px 7px; border-radius: 999px; }
+.steps.num li::before, .steps.num li + li::before { content: counter(s); width: 26px; height: 26px; margin: 0; display: grid; place-items: center; border-radius: 50%; background: #2D63DB; color: #fff; font-size: 13px; }
+.cell .warn { padding: 14px 16px; border-radius: 18px; background: var(--note-bg); color: var(--note-ink); font-size: 15px; }
+.mail-field { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 8px 8px 8px 18px; border-radius: 999px; background: var(--surface); box-shadow: inset 0 0 0 1.5px var(--ring); }
+.mail-field code { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-family: var(--font-ui); font-weight: 700; font-size: 15.5px; user-select: all; }
+.copy { flex: none; min-width: 92px; min-height: 40px; padding: 0 16px; border: 0; border-radius: 999px; cursor: pointer; font: inherit; font-weight: 700; font-size: 14.5px; background: #fff; color: #0D114F; }
+.mail-field .copy { background: #2D63DB; color: #fff; }
+/* What goes and what stays: a mark of its own before each line. */
+.marks { list-style: none; margin: 0; padding: 0; display: grid; }
+.marks li { position: relative; padding: 13px 0 13px 44px; border-top: 1px solid var(--line); color: var(--ink-2); font-size: 16px; line-height: 1.5; }
+.marks li:first-child { border-top: 0; }
+.marks li::before { content: ""; position: absolute; left: 0; top: 11px; width: 30px; height: 30px; border-radius: 50%; background: linear-gradient(45deg, transparent 46%, #DB3B78 46% 54%, transparent 54%) center / 13px 13px no-repeat, linear-gradient(-45deg, transparent 46%, #DB3B78 46% 54%, transparent 54%) center / 13px 13px no-repeat, rgba(255,87,152,.16); }
+.keep .marks li::before { background: radial-gradient(circle, var(--accent-strong) 0 5px, transparent 5.6px), var(--tint); }
+.account .keep { background: var(--bg-2); }
+.contact { position: relative; isolation: isolate; overflow: hidden; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 18px; padding: clamp(22px, 2.8vw, 36px) clamp(20px, 5vw, 88px); border-radius: var(--radius-panel); background: var(--orbit); color: #fff; }
+.help .contact::before, .help .contact::after { content: ""; position: absolute; z-index: -1; border-radius: 50%; }
+.help .contact::before { width: 420px; height: 420px; right: -150px; top: -230px; border: 28px solid rgba(255,255,255,.09); }
+.help .contact::after { width: 300px; height: 300px; left: -130px; bottom: -200px; border: 20px solid rgba(255,255,255,.07); }
+.contact .ic { width: 52px; height: 52px; border-radius: 17px; background: rgba(255,255,255,.18); display: grid; place-items: center; }
+.contact .who { flex: 1 1 260px; min-width: 0; display: grid; gap: 2px; }
+.contact .who > span { font-size: 14.5px; overflow-wrap: anywhere; }
+.contact code { font-family: var(--font-ui); font-weight: 700; font-size: clamp(19px, 2.4vw, 30px); letter-spacing: -.02em; line-height: 1.15; user-select: all; overflow-wrap: anywhere; }
 
 /* ---------- shared link ---------- */
-.shared { padding-block: clamp(32px, 6vw, 72px); }
-.shared-card { margin-inline: auto; width: min(620px, 100%); position: relative; border-radius: var(--radius-xl); background: var(--orbit); padding: clamp(28px, 5vw, 52px); color: #fff; text-align: center; overflow: hidden; isolation: isolate; display: grid; gap: 16px; justify-items: center; }
-.shared-card::before { content: ""; position: absolute; width: 420px; height: 420px; border-radius: 50%; border: 30px solid rgba(255,255,255,.1); left: -170px; top: -170px; z-index: -1; }
-.shared-card h1 { font-size: clamp(30px, 5vw, 46px); font-weight: 700; letter-spacing: -.03em; }
-.shared-card .sub { color: rgba(255,255,255,.92); max-width: 40ch; }
-.shared-card .entry { width: 100%; text-align: left; }
-.ghost-lines { display: grid; gap: 8px; margin-top: 12px; }
-.ghost-lines i { display: block; height: 11px; border-radius: 6px; background: rgba(13,17,79,.1); }
-.shared-card .hint { color: rgba(255,255,255,.9); font-size: 14px; max-width: 44ch; }
-.shared-card .store { background: rgba(13,17,79,.85); color: #fff; }
-.shared-card .referral-code { justify-content: center; background: rgba(13,17,79,.35); box-shadow: none; padding: 14px 20px; }
-.shared-card .referral-code code { letter-spacing: .08em; font-size: clamp(20px, 4vw, 28px); }
+/* Who receives a link sees the same panel as who receives the shared picture: gradient, arcs, rings and stars. */
+.shared { padding-top: 16px; }
+.shared-card { position: relative; isolation: isolate; overflow: hidden; min-height: min(620px, calc(100svh - 130px)); display: grid; align-content: center; justify-items: center; gap: 18px; padding: clamp(40px, 6vw, 72px) clamp(20px, 5vw, 56px); border-radius: var(--radius-panel); background: var(--orbit); color: #fff; text-align: center; }
+.arcs i { position: absolute; z-index: -1; border-radius: 50%; border: 26px solid rgba(255,255,255,.09); }
+.arcs i:nth-child(1) { width: 360px; height: 360px; right: -140px; top: -150px; }
+.arcs i:nth-child(2) { width: 260px; height: 260px; left: -120px; bottom: -130px; border-width: 18px; }
+.shared-card .orbit { position: absolute; z-index: -1; left: 50%; top: 50%; width: 620px; height: 620px; margin: -310px 0 0 -310px; border: 1px solid rgba(255,255,255,.24); border-radius: 48% 52% 51% 49%; }
+.shared-card .orbit i { position: absolute; top: -5px; left: 50%; width: 9px; height: 9px; margin-left: -4.5px; border-radius: 50%; background: #fff; box-shadow: 0 0 0 5px rgba(255,255,255,.2); }
+.shared-card .star-deco { z-index: -1; right: auto; top: auto; fill: currentColor; filter: none; }
+.shared-card .star-deco.a { left: 11%; top: 10%; width: 20px; height: 20px; color: #fff; }
+.shared-card .star-deco.b { right: 13%; bottom: 12%; width: 15px; height: 15px; color: #FFB3D1; }
+@media (prefers-reduced-motion: no-preference) {
+  .shared-card .orbit { animation: turn 90s linear infinite; }
+  .shared-card .star-deco { animation: glint 5s ease-in-out infinite; }
+  .shared-card .star-deco.b { animation-delay: -2.4s; }
+  @keyframes glint { 0%, 100% { opacity: .3; scale: .7; } 50% { opacity: 1; scale: 1; rotate: 18deg; } }
+}
+.shared-card h1 { max-width: 16ch; font-size: clamp(32px, 5vw, 60px); font-weight: 700; letter-spacing: -.035em; line-height: 1.05; text-wrap: balance; }
+.shared-card .sub { max-width: 34ch; font-size: clamp(16.5px, 1.7vw, 21px); line-height: 1.45; color: rgba(255,255,255,.94); }
+.shared-card .stores { justify-content: center; }
+.shared-card .store { background: #0D114F; color: #fff; }
+.shared-card .hint { max-width: 40ch; color: #fff; font-size: 14.5px; line-height: 1.45; }
+.shared-card .referral-code { padding: 8px 8px 8px 22px; gap: 14px; border-radius: 22px; background: rgba(13,17,79,.32); box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.4); }
+.shared-card .referral-code code { letter-spacing: .12em; font-size: clamp(20px, 3vw, 26px); }
+.shared-card .referral-code .copy { border-radius: 15px; }
+/* On a computer: the link as a QR code, always dark on white, beside the words that say what it is for. */
+.handoff { display: flex; align-items: center; justify-content: center; gap: 18px; text-align: left; }
+.handoff .qr { flex: none; width: 148px; height: 148px; border-radius: 20px; background: #fff; box-shadow: 0 18px 30px -18px rgba(13,17,79,.8); }
+.handoff .hint { max-width: 26ch; font-size: 16px; }
 
 /* ======================= RESPONSIVE ======================= */
 /* laptop & tablet landscape */
@@ -488,6 +537,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible, [tabindex]:focus-v
   .prose dd { margin-bottom: 10px; }
   .head .ctrl { display: none; }
 }
+@media (max-width: 460px) { .mail-field { gap: 8px; padding-left: 14px; } .mail-field code { font-size: 13px; letter-spacing: -.01em; } .mail-field .copy { min-width: 78px; padding: 0 12px; } }
 /* the longest «Download» of the eight languages still fits in the capsule of a 390-px phone */
 @media (max-width: 420px) { .site-head .btn.sm { padding: 0 11px; font-size: 13px; } .brand { font-size: 17px; gap: 7px; } }
 /* folded cover screens (Galaxy Z Fold ≈ 344 px) and small phones */
@@ -534,8 +584,12 @@ body { font-synthesis: none; }
 .suggest .x:hover { background: var(--tint); }
 @media (max-width: 480px) { .suggest { flex-wrap: wrap; } .suggest p { flex-basis: calc(100% - 48px); } }
 /* ---------- footer note & 404 ---------- */
-.nf { padding-block: clamp(40px, 8vw, 96px); }
-.nf .card { margin-inline: auto; width: min(560px, 100%); text-align: center; display: grid; gap: 14px; justify-items: center; }
+/* A page that does not exist: the light panel, with the rings of the brand around the number. */
+.nf { padding-top: 16px; }
+.nf .card { position: relative; isolation: isolate; overflow: hidden; min-height: min(480px, calc(100svh - 130px)); display: grid; align-content: center; justify-items: center; gap: 14px; padding: 48px 20px; border-radius: var(--radius-panel); background: var(--surface); box-shadow: var(--panel-shadow); text-align: center; }
+.nf .card::before, .nf .card::after { content: ""; position: absolute; z-index: -1; left: 50%; top: 50%; border: 1.5px solid var(--ring); }
+.nf .card::before { width: 620px; height: 620px; margin: -310px 0 0 -310px; border-radius: 48% 52% 51% 49%; }
+.nf .card::after { width: 440px; height: 440px; margin: -220px 0 0 -220px; border-radius: 53% 47% 48% 52%; }
 .nf .code { font-size: clamp(72px, 16vw, 140px); font-weight: 700; letter-spacing: -.05em; line-height: 1; }
 .nf p { color: var(--ink-2); }
 html.pt-swap body { visibility: hidden; animation: pt-reveal 0s 1.5s forwards !important; }

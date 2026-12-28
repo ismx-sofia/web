@@ -75,6 +75,10 @@
       applyDict(S.dicts[chosen]); html.lang = S.langTags[chosen] || chosen; S.aud = null;
       /* The language button says the language the page is in now. */
       document.querySelectorAll('.lang-code').forEach(function (el) { el.textContent = chosen.slice(0, 2).toUpperCase(); });
+      document.querySelectorAll('.lang-panel a, .foot-lang a').forEach(function (a) {
+        var mine = a.lang === html.lang || (a.closest('.foot-lang') && a.lang.slice(0, 2) === chosen.slice(0, 2));
+        if (mine) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+      });
     }
 
     /* Same rule as DeeplinkBusiness.resolve: empty segments dropped, first matching route wins. A
@@ -97,7 +101,6 @@
         document.getElementById('shared-sub').innerHTML = document.getElementById('t-opensub').innerHTML;
       }
       if (action !== 'entry') {
-        document.getElementById('shared-preview').hidden = true;
         document.getElementById('hint-mobile').innerHTML = document.getElementById('t-hint').innerHTML;
       }
       /* The link of a friend's code (`/referral?code=`): whoever has no SofIA yet types the code when creating
@@ -136,7 +139,16 @@
         open.hidden = false;
       } else if (!ios) {
         document.getElementById('hint-mobile').hidden = true;
-        document.getElementById('hint-desktop').hidden = false;
+        document.getElementById('handoff').hidden = false;
+        /* The computer hands the link to the phone as a QR code, drawn here (qr.js). A recovery link carries a
+           one-use token, so it is never shown. */
+        var qr = action === 'recovery' || !window.SofiaQR ? null : window.SofiaQR.path(location.href);
+        if (qr) {
+          var pic = document.getElementById('shared-qr'), dots = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+          pic.setAttribute('viewBox', '0 0 ' + qr.size + ' ' + qr.size); pic.setAttribute('shape-rendering', 'crispEdges');
+          dots.setAttribute('d', qr.d); dots.setAttribute('fill', '#0D114F');
+          pic.appendChild(dots); pic.removeAttribute('hidden');
+        }
       }
       document.title = (document.querySelector('#shared h1') || {}).textContent || document.title;
     } else {
@@ -222,21 +234,35 @@
 
   /* ---------- copy ---------- */
   document.querySelectorAll('[data-copy]').forEach(function (b) {
+    var said = document.createElement('span'); said.className = 'sr-only'; said.setAttribute('role', 'status'); b.after(said);
+    var timer = 0, label = '';
     b.addEventListener('click', function () {
-      var el = document.getElementById(b.getAttribute('data-copy')), label = b.innerHTML;
-      var done = function () { b.textContent = '✓'; setTimeout(function () { b.innerHTML = label; }, 1600); };
+      var el = document.getElementById(b.getAttribute('data-copy')), word = document.getElementById('copied');
+      var done = function () {
+        var text = word ? word.textContent : '✓';
+        if (!timer) label = b.innerHTML; else clearTimeout(timer);
+        b.textContent = text; said.textContent = text;
+        timer = setTimeout(function () { b.innerHTML = label; said.textContent = ''; timer = 0; }, 2000);
+      };
       var sel = function () { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); };
       if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(el.textContent).then(done, sel); else sel();
     });
   });
 
-  /* ---------- a link to a closed <details> opens it ---------- */
-  var openTarget = function () {
-    var id = decodeURIComponent(location.hash.slice(1)), el = id && document.getElementById(id);
-    if (el && el.tagName === 'DETAILS' && !el.open) { el.open = true; el.scrollIntoView(); }
-  };
-  window.addEventListener('hashchange', openTarget);
-  openTarget();
+  /* ---------- help: the filters over the questions (they ship hidden: without this script every question shows) ---------- */
+  var filters = document.getElementById('filters'), showAll = function () {};
+  if (filters) {
+    var tabs = [].slice.call(filters.querySelectorAll('[data-filter]')), questions = [].slice.call(document.querySelectorAll('[data-group]'));
+    var filter = function (group) {
+      var n = 0;
+      tabs.forEach(function (t) { t.setAttribute('aria-pressed', String(t.getAttribute('data-filter') === group)); });
+      questions.forEach(function (q) { q.hidden = !!group && q.getAttribute('data-group') !== group; if (!q.hidden) n++; });
+      document.getElementById('filters-status').textContent = document.getElementById('filters-shown').textContent.replace('{n}', n);
+    };
+    tabs.forEach(function (t) { t.addEventListener('click', function () { filter(t.getAttribute('data-filter')); }); });
+    showAll = function () { filter(''); };
+    filters.hidden = false;
+  }
 
   /* ---------- a link to a section by the name it had before (data-was) lands on it ---------- */
   var renamedTarget = function () {
@@ -247,6 +273,16 @@
   };
   window.addEventListener('hashchange', renamedTarget);
   renamedTarget();
+
+  /* ---------- a link to a closed <details> opens it, and brings it back if a filter hides it ---------- */
+  var openTarget = function () {
+    var id = decodeURIComponent(location.hash.slice(1)), el = id && document.getElementById(id);
+    if (!el || el.tagName !== 'DETAILS' || (el.open && !el.hidden)) return;
+    if (el.hidden) showAll();
+    el.open = true; el.scrollIntoView();
+  };
+  window.addEventListener('hashchange', openTarget);
+  openTarget();
 
   /* ---------- menus close when a link inside is followed ---------- */
   document.querySelectorAll('details.menu a, details.lang a').forEach(function (a) {

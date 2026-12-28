@@ -33,7 +33,7 @@ HOST = build.HOST
 LOC = json.loads((SRC / "data" / "locales.json").read_text(encoding="utf-8"))
 PUBLISHED = [LOC["locales"][c]["file"] for c in LOC["order"]] + [LOC["locales"]["pt"]["variant"]["file"]]
 TOKENS = re.compile(r"\{\{(?:url):[^}]+\}\}|\{(?:path|label):[^}]+\}|<[^>]+>")
-APP_URLS = ["/privacy", "/terms", "/faq", "/ai", "/legal"]  # opened by the app (LegalSettingsScreen, SettingsScreen, IntelligenceSettingsScreen)
+APP_URLS = ["/privacy", "/terms", "/help", "/ai", "/legal"]  # opened by the app (LegalSettingsScreen, SettingsScreen, IntelligenceSettingsScreen)
 AASA_PATTERNS = [r"^/user/", r"^/entry/", r"^/reader", r"^/journal", r"^/settings/", r"^/activity", r"^/notifications", r"^/search", r"^/chat"]
 
 
@@ -260,11 +260,42 @@ class BuildTest(unittest.TestCase):
             for m in re.finditer(r"extremo a extremo", text):
                 self.assertIn("no es", text[max(0, m.start() - 40):m.start()].lower(), f"{page}: end-to-end claim")
 
-    # 8. the URLs the app opens exist, and /faq keeps #security (SettingsScreen opens it)
+    # 8. the URLs the app opens exist, and the anchors the questions had at /faq are in /help
     def test_app_urls_exist(self):
         for u in APP_URLS:
             self.assertIsNotNone(resolve(self.out, u), u)
-        self.assertIn("security", parse(self.pages["faq.html"]).ids)
+        for c in LOC["order"]:
+            page = self.pages[self.site.out_path("help", c)]
+            self.assertLessEqual({"price", "privacy", "security", "ai", "languages", "delete"}, parse(page).ids, c)
+            groups = re.findall(r'<details id="[a-z]+"[^>]* data-group="([a-z]+)"', page)
+            self.assertEqual(len(groups), 16, c)
+            self.assertEqual({g: groups.count(g) for g in groups}, {"start": 5, "privacy": 4, "app": 7}, c)
+            self.assertEqual(set(re.findall(r'data-filter="([a-z]*)"', page)), {""} | set(groups), c)
+
+    # 8b. the questions live in /help: /faq is not built, listed or linked by a page of today
+    def test_faq_is_gone(self):
+        self.assertEqual([p for p in self.pages if p.endswith("faq.html")], [])
+        self.assertNotIn("/faq", (self.out / "sitemap.xml").read_text(encoding="utf-8"))
+        for page, text in self.pages.items():
+            if "/original/" not in page:
+                self.assertNotRegex(live(text), r'href="[^"]*/faq["#]', page)
+
+    # 8c. the QR code of a shared link: the same modules as an independent encoder at every version it draws and
+    #     with every mask, nothing when the text does not fit, and no address inside the script
+    def test_qr(self):
+        source = (self.out / "assets" / "qr.js").read_text(encoding="utf-8")
+        self.assertNotRegex(source, r"https?:|fetch|XMLHttpRequest|import")
+        self.assertIn('src="/assets/qr.js"', self.pages["404.html"])
+        self.assertNotIn("qr.js", self.pages["index.html"])
+        if not shutil.which("node"):
+            self.skipTest("node not installed")
+        ref = json.loads((ROOT / "tools" / "qr_reference.json").read_text(encoding="utf-8"))
+        js = ("require(process.argv[1]);const t=JSON.parse(process.argv[2]),h=require('crypto');"
+              "const d=m=>h.createHash('sha256').update(m.map(r=>r.join('')).join('\\n')).digest('hex').slice(0,16);"
+              "console.log(JSON.stringify({m:t.map(s=>[0,1,2,3,4,5,6,7].map(k=>d(SofiaQR.matrix(s,k)))),a:t.map(s=>d(SofiaQR.matrix(s))),over:SofiaQR.path('x'.repeat(214))}))")
+        got = json.loads(subprocess.run(["node", "-e", js, str(self.out / "assets" / "qr.js"), json.dumps(ref["texts"])],
+                                        capture_output=True, text=True, check=True).stdout)
+        self.assertEqual(got["m"], ref["masks"]); self.assertEqual(got["a"], ref["auto"]); self.assertIsNone(got["over"])
 
     # 9. no third parties: every script, stylesheet, font and image is ours
     def test_no_third_party_resources(self):
@@ -834,7 +865,7 @@ class BuildTest(unittest.TestCase):
                 self.assertIn(f'<link rel="alternate" hreflang="{hl}" href="{HOST}{href}">', page)
         self.assertIn(f'<link rel="canonical" href="{HOST}/en/authorities">', en)
         self.assertIn('href="/authorities"', self.pages["index.html"], "the Spanish footer links the Spanish guide")
-        for page in ("en/index.html", "fr/index.html", "de/faq.html"):
+        for page in ("en/index.html", "fr/index.html", "de/help.html"):
             self.assertIn('href="/en/authorities"', self.pages[page], f"{page}: a language without the guide links the English one")
         sitemap = (self.out / "sitemap.xml").read_text(encoding="utf-8")
         self.assertIn(f"<loc>{HOST}/authorities</loc>", sitemap)
@@ -1090,11 +1121,11 @@ class BrowserTest(unittest.TestCase):
         self.assertEqual(err, [])
 
     def test_language_suggestion_only_for_other_languages(self):
-        p, _ = self.page("/faq", "en-US")
+        p, _ = self.page("/help", "en-US")
         self.assertTrue(p.is_visible("#suggest"))
-        self.assertEqual(p.get_attribute("#suggest a", "href"), "/en/faq")
+        self.assertEqual(p.get_attribute("#suggest a", "href"), "/en/help")
         p.click("#suggest .x")
-        p2 = p.context.new_page(); p2.goto(self.base + "/faq"); p2.wait_for_timeout(200)
+        p2 = p.context.new_page(); p2.goto(self.base + "/help"); p2.wait_for_timeout(200)
         self.assertFalse(p2.is_visible("#suggest"), "dismissal is remembered")
         p3, _ = self.page("/", "es-ES")
         self.assertFalse(p3.is_visible("#suggest"))
@@ -1115,6 +1146,7 @@ class BrowserTest(unittest.TestCase):
         p, err = self.page("/entry?code=K7Q2M9X", "de-DE")
         self.assertEqual(p.evaluate("document.documentElement.lang"), "de")
         self.assertEqual(p.inner_text(".lang-code"), "DE")
+        self.assertEqual([a.inner_text() for a in p.query_selector_all('.foot-lang [aria-current]')], ["Deutsch"])
         p2, _ = self.page("/entry?code=K7Q2M9X", "pt-PT")
         self.assertEqual(p2.inner_text(".lang-code"), "PT")
         p3, _ = self.page("/entry?code=K7Q2M9X", "ja-JP")
@@ -1125,6 +1157,51 @@ class BrowserTest(unittest.TestCase):
         p, err = self.page("/help")
         self.assertLessEqual(p.evaluate("document.querySelector('.contact .ic').getBoundingClientRect().width"), 64)
         self.assertEqual(err, [])
+
+    def test_help_filters(self):
+        p, err = self.page("/help")
+        shown = lambda q: q.locator(".faq details:visible").count()
+        self.assertEqual(shown(p), 16)
+        p.click('[data-filter="privacy"]')
+        self.assertEqual(shown(p), 4)
+        self.assertEqual(p.get_attribute('[data-filter="privacy"]', "aria-pressed"), "true")
+        self.assertEqual(p.get_attribute('[data-filter=""]', "aria-pressed"), "false")
+        self.assertEqual(p.inner_text("#filters-status"), "Preguntas a la vista: 4")
+        # A link to a question the filter hides brings every question back and opens it.
+        p.evaluate("location.hash = 'delete'"); p.wait_for_timeout(150)
+        self.assertEqual(shown(p), 16); self.assertTrue(p.evaluate("document.getElementById('delete').open"))
+        # The name a question had before still opens it.
+        q, _ = self.page("/help#seguridad")
+        self.assertTrue(q.evaluate("document.getElementById('security').open"))
+        ctx = self.browser.new_context(java_script_enabled=False); self.addCleanup(ctx.close)
+        plain = ctx.new_page(); plain.goto(self.base + "/help")
+        self.assertEqual(shown(plain), 16); self.assertFalse(plain.is_visible("#filters"))
+        self.assertEqual(err, [])
+
+    def test_copy_says_it_is_copied(self):
+        for url, button in (("/referral?code=abcd-1234", "#shared-code .copy"), ("/help", ".contact .copy"), ("/delete-account", ".mail-field .copy")):
+            p, err = self.page(url)
+            p.context.grant_permissions(["clipboard-read", "clipboard-write"])
+            p.click(button); p.wait_for_timeout(100); p.click(button); p.wait_for_timeout(100)
+            self.assertEqual(p.inner_text(button), "Copiado", url)
+            self.assertIn(p.evaluate("navigator.clipboard.readText()"), ("ABCD-1234", "hello@sofia.ismx.app"), url)
+            p.wait_for_timeout(2100)
+            self.assertEqual(p.inner_text(button), "Copiar", url)
+            self.assertEqual(err, [], url)
+
+    def test_qr_only_on_a_computer_and_never_for_recovery(self):
+        for url in ("/entry?code=K7Q2M9X", "/user?code=K7Q2M9X", "/referral?code=ABCD-1234"):
+            p, err = self.page(url)
+            self.assertTrue(p.is_visible("#shared-qr"), url)
+            self.assertEqual(p.get_attribute("#shared-qr path", "d"), p.evaluate("SofiaQR.path(location.href).d"))
+            self.assertEqual(err, [], url)
+        p, _ = self.page("/recovery?id=abc")
+        self.assertTrue(p.is_visible("#shared")); self.assertFalse(p.is_visible("#shared-qr"))
+        p, err = self.page("/entry?code=K7Q2M9X&x=" + "x" * 220)
+        self.assertTrue(p.is_visible("#hint-desktop")); self.assertFalse(p.is_visible("#shared-qr")); self.assertEqual(err, [])
+        iphone = "Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Mobile/15E148 Safari/604.1"
+        p, _ = self.page("/entry?code=K7Q2M9X", ua=iphone)
+        self.assertFalse(p.is_visible("#shared-qr"))
 
     def test_contents_mark_the_section_being_read(self):
         p, err = self.page("/documents/subscription/original/261214")
@@ -1143,7 +1220,7 @@ class BrowserTest(unittest.TestCase):
         self.assertEqual(p.get_attribute("#open-app", "href"), "intent://entry?code=K7Q2M9X#Intent;scheme=sofia;package=com.ismx.sofia;end")
         self.assertEqual(p.evaluate("document.documentElement.lang"), "de")
         p2, _ = self.page("/user?code=K7Q2M9X", "es-ES", android)
-        self.assertIn("diario", p2.inner_text("#shared-title")); self.assertFalse(p2.is_visible("#shared-preview"))
+        self.assertIn("diario", p2.inner_text("#shared-title"))
         p3, _ = self.page("/entry/abc", "es-ES", android)
         self.assertTrue(p3.is_visible("#shared"))
         for url in ("/entry/quick", "/entry/inbox/x", "/entry", "/nada/que/ver"):
