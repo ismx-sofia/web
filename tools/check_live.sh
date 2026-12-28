@@ -30,8 +30,8 @@ check /normas              404
 check /ia-v1               404
 check /documents/normas/   404
 check /cookies             200
-check /guardian            200 'Acompañar la cuenta de un menor'
-check /en/guardian         200 'Accompanying'
+check /guardian            200 'Declaración del responsable legal'
+check /en/guardian         200 'Legal Guardian Declaration'
 check /guardian-v1         404
 check /crisis              200 '024'
 check /en/crisis           200 '988'
