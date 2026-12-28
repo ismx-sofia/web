@@ -73,6 +73,8 @@
   <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M11 4h2"/><path d="M12 17v.01"/></symbol>
   <symbol id="i-apple" viewBox="0 0 24 24"><path d="M8.286 7.008c-3.216 0 -4.286 3.23 -4.286 5.92c0 3.229 2.143 8.072 4.286 8.072c1.165 -.05 1.799 -.538 3.214 -.538c1.406 0 1.607 .538 3.214 .538s4.286 -3.229 4.286 -5.381c-.03 -.011 -2.649 -.434 -2.679 -3.23c-.02 -2.335 2.589 -3.179 2.679 -3.228c-1.096 -1.606 -3.162 -2.113 -3.75 -2.153c-1.535 -.12 -3.032 1.077 -3.75 1.077c-.729 0 -2.036 -1.077 -3.214 -1.077z"/><path d="M12 4a2 2 0 0 0 2 -2a2 2 0 0 0 -2 2"/></symbol>
   <symbol id="i-play" viewBox="0 0 24 24"><path d="M4 3.71v16.58a.7 .7 0 0 0 1.05 .606l14.622 -8.42a.55 .55 0 0 0 0 -.953l-14.622 -8.419a.7 .7 0 0 0 -1.05 .607z"/><path d="M15 9l-10.5 11.5"/><path d="M4.5 3.5l10.5 11.5"/></symbol>
+  <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 12c2 -2.96 0 -7 -1 -8c0 3.038 -1.773 4.741 -3 6c-1.226 1.26 -2 3.24 -2 5a6 6 0 1 0 12 0c0 -1.532 -1.056 -3.94 -2 -5c-1.786 3 -2.791 3 -4 2z"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="M18 11l-6 -6l-6 6"/></symbol>
   <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 0 Q 13.4 10.6 24 12 Q 13.4 13.4 12 24 Q 10.6 13.4 0 12 Q 10.6 10.6 12 0 Z"/></symbol>
 </svg>
 <header class="site-head">
@@ -83,7 +85,6 @@
 <a data-i18n="nav.features" href="/de/#features">Funktionen</a>
 <a data-i18n="nav.privacy" href="/de/#privacy">Datenschutz</a>
 <a data-i18n="nav.ai" href="/de/#ai">KI</a>
-<a data-i18n="nav.faq" href="/de/faq">Fragen</a>
 <a data-i18n="nav.help" href="/de/help">Hilfe</a>
 </nav>
 <div style="display:flex;align-items:center;gap:8px">
@@ -98,7 +99,6 @@
 <a data-i18n="nav.features" href="/de/#features">Funktionen</a>
 <a data-i18n="nav.privacy" href="/de/#privacy">Datenschutz</a>
 <a data-i18n="nav.ai" href="/de/#ai">KI</a>
-<a data-i18n="nav.faq" href="/de/faq">Fragen</a>
 <a data-i18n="nav.help" href="/de/help">Hilfe</a>
 <a class="btn" data-i18n="nav.download" href="/de/#download">Download</a>
 </div>
@@ -109,204 +109,212 @@
 </header>
 <main>
 <section class="hero" id="home" data-was="inicio">
-<div aria-hidden="true" class="mesh"><i></i><i></i><i></i></div>
-<div aria-hidden="true" class="grid-bg"></div>
-<div class="wrap hero-grid">
-<div>
-<h1 data-i18n="hero.title">Deine Geschichte. <span class="grad-text">Laut gesagt</span>.</h1>
-<p class="lede" data-i18n="hero.lede">Schreib, sprich oder erzähl einfach drauflos. SofIA ordnet, was du erlebst, bewahrt es auf und hilft dir, es zu verstehen.</p>
-<div class="actions" id="download" data-was="descargar">
+<div aria-hidden="true" class="sky"><i></i><i></i><i></i><i></i><span class="rings a"><i></i><i></i><i></i></span><span class="rings b"><i></i><i></i></span><svg aria-hidden="true" class="sp" style="left:13%;top:23%;width:26px;color:#fff" viewBox="0 0 24 24"><use href="#i-star"></use></svg><svg aria-hidden="true" class="sp" style="right:17%;top:34%;width:16px;color:#fff;animation-delay:-2.2s" viewBox="0 0 24 24"><use href="#i-star"></use></svg><svg aria-hidden="true" class="sp" style="left:22%;top:44%;width:14px;color:var(--star);animation-delay:-3.4s" viewBox="0 0 24 24"><use href="#i-star"></use></svg></div>
+<div class="wrap hero-t">
+<h1 class="in" data-i18n="hero.title">Deine Geschichte. <span class="grad-text">Laut gesagt</span>.</h1>
+<p class="lede in"><span data-i18n="hero.w1">Schreib es auf,</span> <span data-i18n="hero.w2">erzähl es,</span> <span data-i18n="hero.w3">erinnere dich.</span></p>
+<div class="in" id="download" data-was="descargar">
 <div class="stores">
 <span aria-disabled="true" class="store"><svg aria-hidden="true" class="ico"><use href="#i-apple"></use></svg><span><small data-i18n="store.soon">Bald erhältlich</small><b>App Store</b></span></span>
 <span aria-disabled="true" class="store"><svg aria-hidden="true" class="ico"><use href="#i-play"></use></svg><span><small data-i18n="store.soon">Bald erhältlich</small><b>Google Play</b></span></span>
 </div>
 </div>
 </div>
-<div aria-label="Illustration der App" class="stage" data-i18n-aria="hero.stageAria">
-<svg aria-hidden="true" class="star-deco" viewbox="0 0 24 24"><use href="#i-star"></use></svg>
-<div class="phone">
-<div class="screen">
+<div aria-label="SofIA auf einem iPad, einem iPhone und einem Falthandy: das Tagebuch, das sich wie ein Buch liest, eine transkribierte Sprachnotiz und die Startseite mit den Zielen des Monats" class="stage-box in" data-i18n-aria="hero.stageAria" role="img">
+<div class="stage">
+<div class="dv pad">
+<div class="col">
+<div class="me"><span class="av" data-i18n="demo.name">Lena</span><b data-i18n="demo.name">Lena</b></div>
+<small data-i18n="demo.count"><b>27</b> Einträge · <b>5</b> Follower</small>
+<span class="gl month" data-i18n="demo.month">Oktober 2026</span>
+<div class="row on"><b data-i18n="entry.coffee.title">Der erste Kaffee draußen</b><small data-i18n="demo.d1">6. Oktober</small></div>
+<div class="gl row"><b data-i18n="m1.title">Endlich wieder wandern</b><small data-i18n="demo.d2">3. Oktober</small></div>
+<div class="gl row"><b data-i18n="entry.voice.title">Ich habe es laut gesagt</b><small data-i18n="demo.d3">1. Oktober</small></div>
+<div class="gl tabs"><span><svg aria-hidden="true" class="ico"><use href="#i-search"></use></svg><span data-i18n="demo.explore">Entdecken</span></span><span><svg aria-hidden="true" class="ico"><use href="#i-home"></use></svg><span data-i18n="demo.home">Start</span></span><span class="on"><svg aria-hidden="true" class="ico"><use href="#i-book"></use></svg><span data-i18n="demo.journal">Tagebuch</span></span></div>
+</div>
+<div class="page">
+<small data-i18n="phone.date">Dienstag, 6. Oktober</small>
+<p class="t" data-i18n="entry.coffee.title">Der erste Kaffee draußen</p>
+<p class="e" data-i18n="entry.coffee.text">Heute habe ich zum ersten Mal, seit es kalt geworden ist, draußen gefrühstückt. Niemand hatte es eilig, und ausnahmsweise ich auch nicht.</p>
+<p class="e" data-i18n="entry.coffee.more">Ich habe auf die Straße geschaut, bis der Kaffee kalt war.</p>
+<div class="only"><svg aria-hidden="true" class="ico"><use href="#i-lock"></use></svg><span data-i18n="aud.0.chip">Nur für dich</span></div>
+</div>
+</div>
+<div class="dv phone">
 <span class="island"></span>
-<div class="scr-head"><b data-i18n="phone.today">Heute</b><span data-i18n="phone.date">Dienstag, 6. Oktober</span></div>
-<div aria-hidden="true" class="streak"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
-<div class="scr-card">
-<div class="m"><span data-i18n="phone.cardMeta">Hamburg · 08:42</span></div>
-<h5 data-i18n="entry.coffee.title">Der erste Kaffee draußen</h5>
-<p data-i18n="phone.cardText">Niemand hatte es eilig, und ausnahmsweise ich auch nicht.</p>
+<div class="back"><span class="gl round"><svg aria-hidden="true" class="ico"><use href="#i-left"></use></svg></span><small data-i18n="entry.voice.meta">Sprachnotiz · 1:42</small></div>
+<p class="t" data-i18n="entry.voice.title">Ich habe es laut gesagt</p>
+<div class="gl wave"><span aria-hidden="true" class="bars"><i style="height:30%"></i><i style="height:55%"></i><i style="height:80%"></i><i style="height:45%"></i><i style="height:95%"></i><i style="height:60%"></i><i style="height:35%"></i><i style="height:75%"></i><i style="height:50%"></i><i style="height:90%"></i><i style="height:40%"></i><i style="height:65%"></i><i style="height:85%"></i><i style="height:30%"></i><i style="height:70%"></i><i style="height:50%"></i><i style="height:95%"></i><i style="height:45%"></i><i style="height:60%"></i><i style="height:80%"></i><i style="height:35%"></i><i style="height:55%"></i><i style="height:75%"></i><i style="height:40%"></i><i style="height:88%"></i><i style="height:52%"></i><i style="height:34%"></i><i style="height:68%"></i><i style="height:92%"></i><i style="height:46%"></i><i style="height:62%"></i><i style="height:38%"></i></span></div>
+<div class="said"><svg aria-hidden="true" class="ico"><use href="#i-text"></use></svg><span data-i18n="entry.voice.transcript">Wort für Wort transkribiert</span></div>
+<p class="e" data-i18n="entry.voice.text">„…und am Ende habe ich es laut ausgesprochen, und es klang viel kleiner, als ich es mir wochenlang ausgemalt hatte.“</p>
+<div class="gl tabs"><span><svg aria-hidden="true" class="ico"><use href="#i-text"></use></svg><span data-i18n="demo.text">Text</span></span><span class="on"><svg aria-hidden="true" class="ico"><use href="#i-mic"></use></svg><span data-i18n="demo.audio">Audio</span></span><span><svg aria-hidden="true" class="ico"><use href="#i-book"></use></svg><span data-i18n="demo.podcast">Podcast</span></span></div>
 </div>
-<div class="scr-card">
-<div class="m"><span data-i18n="entry.voice.meta">Sprachnotiz · 1:42</span></div>
-<div aria-hidden="true" class="mini-wave"><i style="height:30%"></i><i style="height:70%"></i><i style="height:45%"></i><i style="height:90%"></i><i style="height:60%"></i><i style="height:35%"></i><i style="height:80%"></i><i style="height:50%"></i><i style="height:65%"></i><i style="height:30%"></i><i style="height:75%"></i><i style="height:40%"></i><i style="height:55%"></i><i style="height:25%"></i></div>
+<div class="dv fold">
+<span class="hinge"></span>
+<div class="col">
+<div class="back"><span class="gl round"><svg aria-hidden="true" class="ico"><use href="#i-bell"></use></svg></span><b data-i18n="demo.hello">Hallo, Lena</b></div>
+<div class="count"><i></i><i></i><span><b>27</b><small data-i18n="demo.entries">Einträge</small></span></div>
+<div class="gl tabs"><span><svg aria-hidden="true" class="ico"><use href="#i-search"></use></svg><span data-i18n="demo.explore">Entdecken</span></span><span class="on"><svg aria-hidden="true" class="ico"><use href="#i-home"></use></svg><span data-i18n="demo.home">Start</span></span><span><svg aria-hidden="true" class="ico"><use href="#i-book"></use></svg><span data-i18n="demo.journal">Tagebuch</span></span></div>
 </div>
-<div aria-hidden="true" class="tabbar">
-<svg class="ico"><use href="#i-home"></use></svg><svg class="ico"><use href="#i-search"></use></svg>
-<span class="fab"><svg class="ico"><use href="#i-plus"></use></svg></span>
-<svg class="ico"><use href="#i-book"></use></svg><svg class="ico"><use href="#i-bell"></use></svg>
+<div class="col">
+<b class="gt" data-i18n="goals.title">Ziele des Monats</b>
+<div class="goals"><span><i class="ring" style="--p:86"><svg aria-hidden="true" class="ico"><use href="#i-flame"></use></svg></i><span data-i18n="goals.streak"><b>6</b> von 7<br>Tagen in Folge</span></span><span><i class="ring" style="--p:70"><svg aria-hidden="true" class="ico"><use href="#i-clock"></use></svg></i><span data-i18n="goals.minutes"><b>42</b> von 60<br>Minuten</span></span><span><i class="ring" style="--p:67"><svg aria-hidden="true" class="ico"><use href="#i-book"></use></svg></i><span data-i18n="goals.entries"><b>4</b> von 6<br>Einträgen</span></span></div>
+<div class="gl past"><small data-i18n="demo.past">6. Oktober 2025</small><p class="e" data-i18n="entry.memory.t1">Erster Tag im neuen Job.</p></div>
+<div class="gl start"><svg aria-hidden="true" class="ico"><use href="#i-pencil"></use></svg><span data-i18n="demo.start">Beginne eine Geschichte</span></div>
 </div>
-</div>
-</div>
-<span class="float f1"><span class="dot"><svg aria-hidden="true" class="ico"><use href="#i-lock"></use></svg></span><span><span data-i18n="float.private">Nur für dich</span><small data-i18n="float.privateSub">Privat</small></span></span>
-<span class="float f2"><span class="dot"><svg aria-hidden="true" class="ico"><use href="#i-mic"></use></svg></span><span><span data-i18n="float.transcribed">Transkribiert</span><small data-i18n="float.transcribedSub">Deine Stimme als Text</small></span></span>
-<span class="float f3"><span class="dot"><svg aria-hidden="true" class="ico"><use href="#i-calendar"></use></svg></span><span><span data-i18n="float.streak">6 Tage geschrieben</span><small data-i18n="float.streakSub">Diese Woche</small></span></span>
-</div>
-</div>
-</section>
-<section class="section" id="start" data-was="empezar" style="padding-top:0">
-<div class="wrap">
-<div class="head"><div class="t">
-<span class="eyebrow" data-i18n="modes.eyebrow">Drei Wege, loszulegen</span>
-<h2 data-i18n="modes.title">Ganz wie du magst: <span class="grad-text">geschrieben, gesprochen oder erinnert</span></h2>
-</div></div>
-<div class="modes">
-<div aria-label="Drei Wege, loszulegen" class="seg" data-i18n-aria="modes.eyebrow" role="tablist">
-<button aria-controls="panel-write" aria-selected="true" id="tab-write" role="tab"><svg aria-hidden="true" class="ico"><use href="#i-pencil"></use></svg><b data-i18n="modes.write">Schreiben</b><span data-i18n="modes.writeText">Seiten, die sich lesen wie ein Buch, in der Schrift deiner Wahl.</span></button>
-<button aria-controls="panel-talk" aria-selected="false" id="tab-talk" role="tab" tabindex="-1"><svg aria-hidden="true" class="ico"><use href="#i-mic"></use></svg><b data-i18n="modes.talk">Sprechen</b><span data-i18n="modes.talkText">Erzähl es laut: SofIA schreibt mit, und du hörst es dir an wie einen Podcast.</span></button>
-<button aria-controls="panel-remember" aria-selected="false" id="tab-remember" role="tab" tabindex="-1"><svg aria-hidden="true" class="ico"><use href="#i-history"></use></svg><b data-i18n="modes.remember">Erinnern</b><span data-i18n="modes.rememberText">Schau auf deine Tage zurück, sieh, wie sich deine Stimmung verändert, und erkenne, was sich wiederholt.</span></button>
-</div>
-<div class="mode-stage">
-<div aria-labelledby="tab-write" class="panel" id="panel-write" role="tabpanel">
-<figure class="shot"><img alt="" data-card="write" decoding="async" loading="lazy" src="/assets/img/cards/de/write.webp"><figcaption class="sr-only"><span data-i18n="entry.coffee.title">Der erste Kaffee draußen</span>. <span data-i18n="entry.coffee.text">Heute habe ich zum ersten Mal, seit es kalt geworden ist, draußen gefrühstückt. Niemand hatte es eilig, und ausnahmsweise ich auch nicht.</span> <span data-i18n="entry.coffee.tags">Herbst, Kaffee</span></figcaption></figure>
-</div>
-<div aria-labelledby="tab-talk" class="panel" hidden="" id="panel-talk" role="tabpanel">
-<figure class="shot"><img alt="" data-card="talk" decoding="async" loading="lazy" src="/assets/img/cards/de/talk.webp"><figcaption class="sr-only"><span data-i18n="entry.voice.title">Ich habe es laut gesagt</span>.</figcaption></figure>
-<div class="transcript"><svg aria-hidden="true" class="ico"><use href="#i-text"></use></svg><p><b data-i18n="entry.voice.transcript">Wort für Wort transkribiert</b> <span data-i18n="entry.voice.text">„…und am Ende habe ich es laut ausgesprochen, und es klang viel kleiner, als ich es mir wochenlang ausgemalt hatte.“</span></p></div>
-</div>
-<div aria-labelledby="tab-remember" class="panel" hidden="" id="panel-remember" role="tabpanel">
-<p class="chip on-brand"><svg aria-hidden="true" class="ico"><use href="#i-history"></use></svg><span data-i18n="entry.memory.meta">Heute vor einem Jahr</span></p>
-<figure class="shot"><img alt="" data-card="remember" decoding="async" loading="lazy" src="/assets/img/cards/de/remember.webp"><figcaption class="sr-only"><span data-i18n="entry.memory.t1">Erster Tag im neuen Job.</span> <span data-i18n="entry.memory.text">Die gute Art von Aufregung. Danach saß ich noch eine Weile auf der Bank am Platz, ohne Eile, heimzukommen.</span></figcaption></figure>
-<div aria-label="Stimmung des Monats" class="mood" data-i18n-aria="entry.memory.moodAria"><span data-i18n="entry.memory.m1">Gelassen</span><span data-i18n="entry.memory.m2">Dankbar</span><span data-i18n="entry.memory.m3">Voller Elan</span></div>
 </div>
 </div>
 </div>
 </section>
-<section class="section" id="features" data-was="funciones" style="background:linear-gradient(180deg,transparent,var(--bg-2) 30%,var(--bg-2) 70%,transparent)">
+
+<section class="claim"><div class="wrap"><p data-i18n="claim">Manche Tage schreibt man auf, andere erzählt man lieber laut. <span class="grad-text">SofIA ordnet, was du erlebst,</span> bewahrt es auf und hilft dir, es zu verstehen.</p></div></section>
+
+<section class="pn lt" id="features" data-was="funciones empezar start">
 <div class="wrap">
-<div class="head">
-<div class="t">
-<span class="eyebrow" data-i18n="pillars.eyebrow">Was in SofIA steckt</span>
-<h2 data-i18n="pillars.title">Ein Tagebuch zum Schreiben, <span class="grad-text">Hören und Verstehen</span></h2>
-<p data-i18n="pillars.text">Ein paar Minuten am Tag reichen. Den Rest erledigt die Zeit.</p>
+<div class="hd rv"><span class="eyebrow" data-i18n="nav.features">Funktionen</span><h2 data-i18n="features.title">So, wie es kommt.</h2><p class="sub" data-i18n="features.text">Geschrieben, gesprochen oder erinnert.</p></div>
+<div class="t3">
+<article class="bt rv">
+<span class="tag"><svg aria-hidden="true" class="ico"><use href="#i-pencil"></use></svg><span data-i18n="modes.write">Schreiben</span></span>
+<h3 data-i18n="modes.writeText">Seiten, die sich lesen wie ein Buch, in der Schrift deiner Wahl.</h3>
+<div class="leaf"><p class="t" data-i18n="entry.coffee.title">Der erste Kaffee draußen</p><p class="e"><span data-i18n="entry.coffee.text">Heute habe ich zum ersten Mal, seit es kalt geworden ist, draußen gefrühstückt. Niemand hatte es eilig, und ausnahmsweise ich auch nicht.</span><i aria-hidden="true" class="caret"></i></p><p class="e" data-i18n="entry.coffee.more">Ich habe auf die Straße geschaut, bis der Kaffee kalt war.</p></div>
+</article>
+<article class="bt night rv">
+<span class="tag"><svg aria-hidden="true" class="ico"><use href="#i-mic"></use></svg><span data-i18n="modes.talk">Sprechen</span></span>
+<h3 data-i18n="modes.talkText">Erzähl es laut: SofIA schreibt mit, und du hörst es dir an wie einen Podcast.</h3>
+<div class="talk"><span aria-hidden="true" class="bars"><i style="height:30%"></i><i style="height:55%"></i><i style="height:80%"></i><i style="height:45%"></i><i style="height:95%"></i><i style="height:60%"></i><i style="height:35%"></i><i style="height:75%"></i><i style="height:50%"></i><i style="height:90%"></i><i style="height:40%"></i><i style="height:65%"></i><i style="height:85%"></i><i style="height:30%"></i><i style="height:70%"></i><i style="height:50%"></i><i style="height:95%"></i><i style="height:45%"></i><i style="height:60%"></i><i style="height:80%"></i><i style="height:35%"></i><i style="height:55%"></i><i style="height:75%"></i><i style="height:40%"></i><i style="height:88%"></i><i style="height:52%"></i><i style="height:34%"></i><i style="height:68%"></i><i style="height:92%"></i><i style="height:46%"></i><i style="height:62%"></i><i style="height:38%"></i></span><p class="e" data-i18n="entry.voice.text">„…und am Ende habe ich es laut ausgesprochen, und es klang viel kleiner, als ich es mir wochenlang ausgemalt hatte.“</p></div>
+</article>
+<article class="bt brand-bg rv">
+<span class="tag"><svg aria-hidden="true" class="ico"><use href="#i-history"></use></svg><span data-i18n="modes.remember">Erinnern</span></span>
+<h3 data-i18n="modes.rememberText">Lies nach, was du vor einem Jahr geschrieben hast, und sieh, wie sehr du dich verändert hast.</h3>
+<div class="ch">
+<div class="ch-who"><svg aria-hidden="true" class="face"><use href="#sofia-mark"></use></svg><b>SofIA</b></div>
+<p class="bs"><small data-i18n="demo.past">6. Oktober 2025</small><span class="e" data-i18n="entry.memory.t1">Erster Tag im neuen Job.</span></p>
+<p class="bu"><span data-i18n="chat.q">Was hältst du von dem, was mir passiert ist?</span></p>
+<p class="bs"><span data-i18n="chat.a">Du warst aufgeregt und bist trotzdem hingegangen. Was würdest du der Lena von damals heute sagen?</span></p>
 </div>
-<div class="ctrl" data-for="car-pillars">
-<button aria-label="Zurück" data-dir="-1" data-i18n-aria="carousel.prev" type="button"><svg aria-hidden="true" class="ico"><use href="#i-left"></use></svg></button>
-<button aria-label="Weiter" data-dir="1" data-i18n-aria="carousel.next" type="button"><svg aria-hidden="true" class="ico"><use href="#i-right"></use></svg></button>
-</div>
-</div>
-<div class="carousel">
-<div aria-label="Sechs Gründe für SofIA" aria-roledescription="carrusel" class="track" data-i18n-aria="pillars.aria" id="car-pillars" role="region" tabindex="0">
-<article class="feature"><span class="num">01 / 06</span><span class="tile"><svg aria-hidden="true" class="ico"><use href="#i-book"></use></svg></span><h3 data-i18n="p1.title">Dein Tagebuch, in jeder Form</h3><p data-i18n="p1.text">Manche Tage schreibt man auf, andere erzählt man lieber laut.</p><ul><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p1.b1">Seiten, die sich lesen wie ein Buch</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p1.b2">Einträge, die sich anhören wie ein Podcast</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p1.b3">Deine Stimme, deine Bilder und deine Musik – alles an einem Ort</span></li></ul></article>
-<article class="feature"><span class="num">02 / 06</span><span class="tile"><svg aria-hidden="true" class="ico"><use href="#i-lock"></use></svg></span><h3 data-i18n="p2.title">Privatsphäre nach Maß</h3><p data-i18n="p2.text">Jeder Eintrag wählt sein eigenes Publikum, und das letzte Wort hast immer du.</p><ul><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p2.b1">Nur für dich, für deinen Kreis, für deine Follower oder für alle</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p2.b2">Geschichten ohne Namen, wenn nur zählt, was du erzählst</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p2.b3">Dein Tagebuch, sicher verschlossen mit Fingerabdruck oder Gesicht</span></li></ul></article>
-<article class="feature"><span class="num">03 / 06</span><span class="tile"><svg aria-hidden="true" class="ico"><use href="#i-sparkles"></use></svg></span><h3 data-i18n="p3.title">Eine Intelligenz, die dich versteht</h3><p data-i18n="p3.text">SofIA bringt dich in Schwung, wenn die Seite leer bleibt, hört zu, wenn du lieber redest, und hilft dir zu verstehen, was hinter deinen Worten steckt.</p><ul><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p3.b1">Gib deinen Gefühlen einen Namen</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p3.b2">Erkenne, was sich in deinen Tagen wiederholt</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p3.b3">Sieh deine Geschichte aus einem neuen Blickwinkel</span></li></ul></article>
-<article class="feature"><span class="num">04 / 06</span><span class="tile"><svg aria-hidden="true" class="ico"><use href="#i-world"></use></svg></span><h3 data-i18n="p4.title">Geschichten, die inspirieren</h3><p data-i18n="p4.text">Hinter jedem Tagebuch steckt ein Mensch. Eine Community zum Lesen in aller Ruhe.</p><ul><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p4.b1">Entdecke Geschichten, die zu deinen Interessen passen</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p4.b2">Lerne Leute aus deiner Nähe kennen</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p4.b3">Teile, was anderen Gesellschaft leisten soll</span></li></ul></article>
-<article class="feature"><span class="num">05 / 06</span><span class="tile"><svg aria-hidden="true" class="ico"><use href="#i-seedling"></use></svg></span><h3 data-i18n="p5.title">Gemacht für dein Wohlbefinden</h3><p data-i18n="p5.text">Erzählen, was dich bewegt, hilft beim Verstehen – und Verstehen hilft, gut für dich zu sorgen.</p><ul><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p5.b1">Sieh, wie sich deine Stimmung entwickelt</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p5.b2">Kleine Wohlfühl-Check-ins, in deinem Tempo</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p5.b3">Verbunden mit der Gesundheits-App deines Handys</span></li></ul></article>
-<article class="feature"><span class="num">06 / 06</span><span class="tile"><svg aria-hidden="true" class="ico"><use href="#i-calendar"></use></svg></span><h3 data-i18n="p6.title">Eine Routine, die bleibt</h3><p data-i18n="p6.text">Ein paar Minuten am Tag reichen; den Rest erledigt die Zeit.</p><ul><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p6.b1">Ziele, die zu dir passen, und Erinnerungen zu deiner Uhrzeit</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p6.b2">Deine geschriebenen Tage auf einen Blick</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p6.b3">Schreib ruckzuck vom Homescreen aus oder mit einem schnellen Gedanken</span></li></ul></article>
-</div>
-<div class="dots" data-for="car-pillars"></div>
+</article>
 </div>
 </div>
 </section>
-<section class="section" id="privacy" data-was="privacidad">
+
+<section class="pn dk" id="privacy" data-was="privacidad">
 <div class="wrap">
-<div class="head"><div class="t">
-<span class="eyebrow" data-i18n="privacy.eyebrow">Privatsphäre nach Maß</span>
-<h2 data-i18n="privacy.title">Jeder Eintrag wählt <span class="grad-text">sein eigenes Publikum</span></h2>
-<p data-i18n="privacy.text">Du setzt die Grenze und verschiebst sie, wann immer du willst.</p>
-</div></div>
-<div class="bento">
-<div class="cell c-aud">
+<div class="hd rv"><span class="eyebrow" data-i18n="nav.privacy">Datenschutz</span><h2 data-i18n="privacy.title">Jeder Eintrag wählt <span class="grad-text">sein eigenes Publikum</span></h2><p class="sub" data-i18n="privacy.text">Du setzt die Grenze und verschiebst sie, wann immer du willst.</p></div>
+<div class="aud">
+<div aria-live="polite" class="who rv">
+<span class="k" data-i18n="privacy.whoReads">Wer ihn liest</span>
+<b data-i18n="aud.1.who" id="aud-who">Die Menschen in deinem Kreis</b>
+<p data-i18n="aud.1.text" id="aud-text">Nur die Menschen, die du in diesen Kreis geholt hast. Alle anderen wissen gar nicht, dass es ihn gibt.</p>
+<div class="avatars" data-n="1" id="aud-avatars"><span data-i18n="aud.you">Du</span><i></i><i></i><i></i><i></i><i></i><em data-i18n="aud.1.more" id="aud-more">3 Personen</em></div>
+<span class="chip" id="aud-chip"><svg aria-hidden="true" class="ico"><use href="#i-heart-users"></use></svg><span data-i18n="aud.1.chip">Dein Kreis</span></span>
+</div>
+<div class="orbits-box rv">
+<div aria-hidden="true" class="orbits" data-n="1" id="aud-orbits">
+<span class="rg r3"><em data-i18n="aud.3.label">Alle</em></span><span class="rg r2"><em data-i18n="aud.2.label">Follower</em></span><span class="rg r1"><em data-i18n="aud.1.label">Dein Kreis</em></span>
+<span class="dots l3"><i style="left:97.0%;top:67.1%"></i><i style="left:6.7%;top:75.0%"></i><i style="left:9.0%;top:21.3%"></i><i style="left:88.3%;top:17.9%"></i><i style="left:75.0%;top:93.3%"></i><i style="left:28.9%;top:95.3%"></i><i style="left:25.0%;top:6.7%"></i><i style="left:98.3%;top:37.1%"></i></span><span class="dots l2"><i style="left:79.5%;top:70.6%"></i><i style="left:43.7%;top:85.5%"></i><i style="left:15.2%;top:59.3%"></i><i style="left:24.5%;top:24.5%"></i><i style="left:75.5%;top:24.5%"></i></span><span class="dots l1"><i style="left:69.1%;top:61.0%"></i><i style="left:30.9%;top:61.0%"></i><i style="left:32.0%;top:37.4%"></i></span>
+<span class="core" data-i18n="aud.you">Du</span>
+</div>
 <div aria-label="Wähle, wer diesen Eintrag liest" class="aud-picker" data-i18n-aria="privacy.pickerAria" role="group">
-<button aria-pressed="true" data-aud="0" type="button"><svg aria-hidden="true" class="ico"><use href="#i-lock"></use></svg><span data-i18n="aud.0.label">Nur du</span></button>
-<button aria-pressed="false" data-aud="1" type="button"><svg aria-hidden="true" class="ico"><use href="#i-heart-users"></use></svg><span data-i18n="aud.1.label">Dein Kreis</span></button>
+<button aria-pressed="false" data-aud="0" type="button"><svg aria-hidden="true" class="ico"><use href="#i-lock"></use></svg><span data-i18n="aud.0.label">Nur du</span></button>
+<button aria-pressed="true" data-aud="1" type="button"><svg aria-hidden="true" class="ico"><use href="#i-heart-users"></use></svg><span data-i18n="aud.1.label">Dein Kreis</span></button>
 <button aria-pressed="false" data-aud="2" type="button"><svg aria-hidden="true" class="ico"><use href="#i-users"></use></svg><span data-i18n="aud.2.label">Follower</span></button>
 <button aria-pressed="false" data-aud="3" type="button"><svg aria-hidden="true" class="ico"><use href="#i-world"></use></svg><span data-i18n="aud.3.label">Alle</span></button>
 </div>
-<div class="aud-view">
-<div class="aud-card">
-<span class="chip" id="aud-chip"><svg aria-hidden="true" class="ico"><use href="#i-lock"></use></svg><span data-i18n="aud.0.chip">Nur für dich</span></span>
-<figure class="shot"><img alt="" data-card="audience" decoding="async" loading="lazy" src="/assets/img/cards/de/audience.webp"><figcaption class="sr-only"><span data-i18n="privacy.entryTitle">Was ich noch niemandem erzählt habe</span>. <span data-i18n="privacy.entryText">Manches muss ich erst selbst verstehen.</span></figcaption></figure>
-</div>
-<div aria-live="polite" class="who-sees">
-<b data-i18n="privacy.whoReads">Wer ihn liest</b>
-<div class="avatars" id="aud-avatars"><i></i><em data-i18n="aud.0.who">Nur du</em></div>
-<p data-i18n="aud.0.text" id="aud-text">Niemand sonst sieht ihn. Auch in deinem Profil taucht er nicht auf.</p>
 </div>
 </div>
-</div>
-<div class="cell c-1"><span class="ic"><svg aria-hidden="true" class="ico"><use href="#i-mask"></use></svg></span><h3 data-i18n="privacy.anonTitle">Ohne Namen</h3><p data-i18n="privacy.anonText">Poste anonym, wenn nur zählt, was du erzählst.</p></div>
-<div class="cell c-2"><span class="ic"><svg aria-hidden="true" class="ico"><use href="#i-clock"></use></svg></span><h3 data-i18n="privacy.schedTitle">Geplant</h3><p data-i18n="privacy.schedText">Einträge, die auf ihren Moment warten.</p></div>
-<div class="cell c-3 c-dark"><span class="ic"><svg aria-hidden="true" class="ico"><use href="#i-faceid"></use></svg></span><h3 data-i18n="privacy.lockTitle">Sicher verschlossen</h3><p data-i18n="privacy.lockText">Öffne dein Tagebuch mit Fingerabdruck oder Gesicht.</p></div>
-<div class="cell c-4"><span class="ic"><svg aria-hidden="true" class="ico"><use href="#i-download"></use></svg></span><h3 data-i18n="privacy.exportTitle">Nimm es mit</h3><p data-i18n="privacy.exportText">Exportiere dein Tagebuch, wann immer du willst.</p><div class="fmt"><span>HTML</span><span data-i18n="privacy.formatText">Text</span><span>Markdown</span></div></div>
-<div class="cell c-5"><span class="ic"><svg aria-hidden="true" class="ico"><use href="#i-trash"></use></svg></span><h3 data-i18n="privacy.deleteTitle">Und es geht mit dir</h3><p data-i18n="privacy.deleteText">Wenn du dein Konto löschst, geht dein Tagebuch mit. <a href="/de/delete-account">So funktioniert’s</a></p></div>
+<div class="q4 rv">
+<div class="op"><span class="ib"><svg aria-hidden="true" class="ico"><use href="#i-mask"></use></svg></span><h3 data-i18n="privacy.anonTitle">Ohne Namen</h3><p data-i18n="privacy.anonText">Poste anonym, wenn nur zählt, was du erzählst.</p></div>
+<div class="op"><span class="ib"><svg aria-hidden="true" class="ico"><use href="#i-clock"></use></svg></span><h3 data-i18n="privacy.schedTitle">Geplant</h3><p data-i18n="privacy.schedText">Einträge, die auf ihren Moment warten.</p></div>
+<div class="op"><span class="ib"><svg aria-hidden="true" class="ico"><use href="#i-faceid"></use></svg></span><h3 data-i18n="privacy.lockTitle">Sicher verschlossen</h3><p data-i18n="privacy.lockText">Öffne dein Tagebuch mit Fingerabdruck oder Gesicht.</p></div>
+<div class="op"><span class="ib"><svg aria-hidden="true" class="ico"><use href="#i-users"></use></svg></span><h3 data-i18n="privacy.privTitle">Privates Tagebuch</h3><p data-i18n="privacy.privText">Du kannst dein ganzes Tagebuch privat stellen: Nur wer von dir bestätigt wurde, kann es lesen.</p></div>
 </div>
 </div>
 </section>
-<section class="section" id="moments" data-was="momentos" style="padding-top:0">
+
+<section class="wall-box" id="moments" data-was="momentos">
+<div class="wrap"><div class="hd rv"><span class="eyebrow" data-i18n="moments.eyebrow">Community</span><h2 data-i18n="moments.title">Eine Community zum <span class="grad-text">Lesen in aller Ruhe</span></h2><p class="sub" data-i18n="moments.text">Hinter jedem Tagebuch steckt ein Mensch.</p></div></div>
+<div class="wall" id="wall" role="region" tabindex="0" aria-label="Beispieleinträge." data-i18n-aria="moments.sample">
+<div class="wall-set">
+<div class="wc"><div class="tl a"><figure class="shot"><img alt="" data-card="m1" decoding="async" loading="lazy" src="/assets/img/cards/de/m1.webp"><figcaption class="sr-only"><span data-i18n="m1.who">Lena · Hamburg</span>. <span data-i18n="m1.title">Endlich wieder wandern</span>. <span data-i18n="m1.text">Fünf Kilometer, ganz langsam, ohne auf die Uhr zu schauen. Ich hatte vergessen, wie gut das tut. Danke, dass du nicht lockergelassen hast, @jonas.leipzig.</span></figcaption></figure></div></div>
+<div class="wc"><div class="tl b"><figure class="shot"><img alt="" data-card="m2" decoding="async" loading="lazy" src="/assets/img/cards/de/m2.webp"><figcaption class="sr-only"><span data-i18n="m2.who">Ohne Namen</span>. <span data-i18n="m2.title">Heute habe ich zum ersten Mal um Hilfe gebeten</span>.</figcaption></figure></div><div class="tl c"><figure class="shot"><img alt="" data-card="m3" decoding="async" loading="lazy" src="/assets/img/cards/de/m3.webp"><figcaption class="sr-only"><span data-i18n="m3.who">Jonas · Leipzig</span>. <span data-i18n="m3.text">Der erste Schultag meiner Tochter.</span></figcaption></figure></div></div>
+<div class="wc"><div class="tl c"><figure class="shot"><img alt="" data-card="m6" decoding="async" loading="lazy" src="/assets/img/cards/de/m6.webp"><figcaption class="sr-only"><span data-i18n="m3.who">Jonas · Leipzig</span>. <span data-i18n="m6.title">Der erste Schnee</span>. <span data-i18n="m6.text">Wir sind nur hochgefahren, um ihn fallen zu sehen. Zwei Stunden Auto für zehn Minuten Stille.</span></figcaption></figure></div></div>
+<div class="wc"><div class="tl a"><figure class="shot"><img alt="" data-card="m4" decoding="async" loading="lazy" src="/assets/img/cards/de/m4.webp"><figcaption class="sr-only"><span data-i18n="m4.who">Anna · München</span>. <span data-i18n="m4.title">Die Briefe meiner Oma</span>. <span data-i18n="m4.text">Sie bewahrte sie mit einer Schnur zusammengebunden auf. Heute habe ich sie laut gelesen, damit sie nicht verloren gehen.</span></figcaption></figure></div></div>
+<div class="wc"><div class="tl b"><figure class="shot"><img alt="" data-card="m5" decoding="async" loading="lazy" src="/assets/img/cards/de/m5.webp"><figcaption class="sr-only"><span data-i18n="m5.who">Felix · Köln</span>. <span data-i18n="m5.title">Ich schreibe es auf für den Tag, an dem ich zweifle</span>. <span data-i18n="m5.text">Ich habe Nein zu einem Projekt gesagt, das mir den Schlaf geraubt hat. Niemand war sauer.</span></figcaption></figure></div></div>
+<div class="wc"><div class="tl c"><figure class="shot"><img alt="" data-card="m7" decoding="async" loading="lazy" src="/assets/img/cards/de/m7.webp"><figcaption class="sr-only"><span data-i18n="m1.who">Lena · Hamburg</span>. <span data-i18n="entry.coffee.title">Der erste Kaffee draußen</span>. <span data-i18n="entry.coffee.text">Heute habe ich zum ersten Mal, seit es kalt geworden ist, draußen gefrühstückt. Niemand hatte es eilig, und ausnahmsweise ich auch nicht.</span></figcaption></figure></div></div>
+</div>
+</div>
+<p class="sample"><span data-i18n="moments.sample">Beispieleinträge.</span> <button hidden id="wall-stop" type="button"><span data-i18n="carousel.pause">Bewegung anhalten</span><span data-i18n="carousel.play" hidden>Bewegung fortsetzen</span></button></p>
+</section>
+
+<section class="pn vi" id="ai" data-was="ia">
 <div class="wrap">
-<div class="head">
-<div class="t">
-<span class="eyebrow" data-i18n="moments.eyebrow">Geschichten, die inspirieren</span>
-<h2 data-i18n="moments.title">Eine Community zum <span class="grad-text">Lesen in aller Ruhe</span></h2>
-<p class="sample" data-i18n="moments.sample">Beispieleinträge.</p>
+<div class="hd rv"><span class="eyebrow" data-i18n="nav.ai">KI</span><h2 data-i18n="ai.title">Sie hilft dir, <span class="grad-text">deine Gefühle zu verstehen</span></h2><p class="sub" data-i18n="ai.text">Die Stimme bleibt deine. Das Verstehen auch.</p></div>
+<div class="q3 rv">
+<article>
+<div class="ch">
+<div class="ch-who"><svg aria-hidden="true" class="face"><use href="#sofia-mark"></use></svg><b>SofIA</b></div>
+<p class="bu"><span data-i18n="c1.1">Heute habe ich draußen gefrühstückt.</span></p>
+<p class="bs"><span data-i18n="c1.2">Was hast du von deinem Tisch aus gesehen?</span></p>
+<p class="bu"><span data-i18n="c1.3">Die Straße, und niemanden in Eile.</span></p>
+<p class="bs"><span data-i18n="c1.4">Da kannst du weiterschreiben. Und du, hattest du es eilig?</span></p>
+<div aria-hidden="true" class="gl cm"><span data-i18n="chat.write">Schreib SofIA …</span><i><svg aria-hidden="true" class="ico"><use href="#i-up"></use></svg></i></div>
 </div>
-<div class="ctrl" data-for="car-moments">
-<button aria-label="Zurück" data-dir="-1" data-i18n-aria="carousel.prev" type="button"><svg aria-hidden="true" class="ico"><use href="#i-left"></use></svg></button>
-<button aria-label="Weiter" data-dir="1" data-i18n-aria="carousel.next" type="button"><svg aria-hidden="true" class="ico"><use href="#i-right"></use></svg></button>
+<div class="ai-t"><h3 data-i18n="ai.s1.title">Die leere Seite füllt sich</h3><p data-i18n="ai.s1.text">Sie schlägt dir Ideen zum Schreiben vor – aus dem, was du liest, oder als einfache Fragen.</p></div>
+</article>
+<article>
+<div class="ch">
+<div class="ch-who"><svg aria-hidden="true" class="face"><use href="#sofia-mark"></use></svg><b>SofIA</b></div>
+<p class="bu note"><svg aria-hidden="true" class="ico"><use href="#i-mic"></use></svg><span aria-hidden="true" class="bars small"><i style="height:30%"></i><i style="height:55%"></i><i style="height:80%"></i><i style="height:45%"></i><i style="height:95%"></i><i style="height:60%"></i><i style="height:35%"></i><i style="height:75%"></i><i style="height:50%"></i><i style="height:90%"></i><i style="height:40%"></i><i style="height:65%"></i><i style="height:85%"></i><i style="height:30%"></i><i style="height:70%"></i><i style="height:50%"></i><i style="height:95%"></i><i style="height:45%"></i><i style="height:60%"></i><i style="height:80%"></i><i style="height:35%"></i><i style="height:55%"></i><i style="height:75%"></i><i style="height:40%"></i><i style="height:88%"></i><i style="height:52%"></i><i style="height:34%"></i><i style="height:68%"></i><i style="height:92%"></i><i style="height:46%"></i><i style="height:62%"></i><i style="height:38%"></i></span><span>1:42</span></p>
+<p class="bs"><small data-i18n="entry.voice.transcript">Wort für Wort transkribiert</small><span class="e" data-i18n="entry.voice.text">„…und am Ende habe ich es laut ausgesprochen, und es klang viel kleiner, als ich es mir wochenlang ausgemalt hatte.“</span></p>
+<p class="bu"><span data-i18n="c2.q">Was hat sich geändert, als ich es gesagt habe?</span></p>
+<p class="bs"><span data-i18n="c2.a">Es hat aufgehört zu kreisen: Wochen voller Gedanken passten in einen Satz.</span></p>
+<div aria-hidden="true" class="gl cm"><span data-i18n="chat.write">Schreib SofIA …</span><i><svg aria-hidden="true" class="ico"><use href="#i-up"></use></svg></i></div>
 </div>
+<div class="ai-t"><h3 data-i18n="ai.s2.title">Sie hört dir zu</h3><p data-i18n="ai.s2.text">Nimm deine Stimme oder ein Video auf: SofIA transkribiert es und fügt Untertitel hinzu.</p></div>
+</article>
+<article>
+<div class="ch">
+<div class="ch-who"><svg aria-hidden="true" class="face"><use href="#sofia-mark"></use></svg><b>SofIA</b></div>
+<p class="bu"><span data-i18n="c3.1">Was merkt man an dem, was ich heute geschrieben habe?</span></p>
+<p class="bs"><span data-i18n="c3.2">Mehr Nervosität als Müdigkeit: Der neue Job kommt dreimal vor.</span></p>
+<p class="bu"><span data-i18n="c3.3">Das war mir nicht aufgefallen.</span></p>
+<p class="bs"><span data-i18n="c3.4">Du schreibst auch, dass du besser geschlafen hast. Was war diese Woche anders?</span></p>
+<div aria-hidden="true" class="gl cm"><span data-i18n="chat.write">Schreib SofIA …</span><i><svg aria-hidden="true" class="ico"><use href="#i-up"></use></svg></i></div>
 </div>
-<div class="carousel">
-<div aria-label="Beispieleinträge." aria-roledescription="carrusel" class="track" data-i18n-aria="moments.sample" id="car-moments" role="region" tabindex="0">
-<div class="moment"><figure class="shot"><img alt="" data-card="m1" decoding="async" loading="lazy" src="/assets/img/cards/de/m1.webp"><figcaption class="sr-only"><span data-i18n="m1.who">Lena · Hamburg</span>. <span data-i18n="m1.when">Vor 2 Std.</span>. <span data-i18n="m1.title">Endlich wieder laufen</span>. <span data-i18n="m1.text">Fünf Kilometer, ganz langsam, ohne auf die Uhr zu schauen. Ich hatte vergessen, wie gut das tut.</span></figcaption></figure><span class="chip"><svg aria-hidden="true" class="ico"><use href="#i-world"></use></svg><span data-i18n="aud.3.chip">Für alle</span></span></div>
-<div class="moment b"><figure class="shot"><img alt="" data-card="m2" decoding="async" loading="lazy" src="/assets/img/cards/de/m2.webp"><figcaption class="sr-only"><span data-i18n="m2.who">Ohne Namen</span>. <span data-i18n="m2.when">Gestern</span>. <span data-i18n="m2.text">Heute habe ich zum ersten Mal um Hilfe gebeten. Es war leichter, als ich dachte.</span></figcaption></figure><span class="chip"><svg aria-hidden="true" class="ico"><use href="#i-mask"></use></svg><span data-i18n="m2.chip">Anonym</span></span></div>
-<div class="moment c"><figure class="shot"><img alt="" data-card="m3" decoding="async" loading="lazy" src="/assets/img/cards/de/m3.webp"><figcaption class="sr-only"><span data-i18n="m3.who">Jonas · Leipzig</span>. <span data-i18n="m3.date">Heute Morgen</span>. <span data-i18n="m3.text">Der erste Schultag meiner Tochter.</span></figcaption></figure><span class="chip"><svg aria-hidden="true" class="ico"><use href="#i-users"></use></svg><span data-i18n="aud.2.chip">Follower</span></span></div>
-<div class="moment"><figure class="shot"><img alt="" data-card="m4" decoding="async" loading="lazy" src="/assets/img/cards/de/m4.webp"><figcaption class="sr-only"><span data-i18n="m4.who">Anna · München</span>. <span data-i18n="m4.when">Sonntag</span>. <span data-i18n="m4.title">Omas Rezept</span>. <span data-i18n="m4.text">Zum ersten Mal hab ich's gekocht, ohne sie anzurufen. Schmeckt fast wie bei ihr.</span> <span data-i18n="m4.tags">Familie, Kochen</span></figcaption></figure><span class="chip"><svg aria-hidden="true" class="ico"><use href="#i-world"></use></svg><span data-i18n="aud.3.chip">Für alle</span></span></div>
-<div class="moment b"><figure class="shot"><img alt="" data-card="m5" decoding="async" loading="lazy" src="/assets/img/cards/de/m5.webp"><figcaption class="sr-only"><span data-i18n="m5.who">Felix · Köln</span>. <span data-i18n="m5.date">Heute</span>. <span data-i18n="m5.text">Ich schreib's mir auf, für den Tag, an dem ich zweifle: Heute hat es geklappt.</span></figcaption></figure><span class="chip"><svg aria-hidden="true" class="ico"><use href="#i-users"></use></svg><span data-i18n="aud.2.chip">Follower</span></span></div>
+<div class="ai-t"><h3 data-i18n="ai.s3.title">Was dahintersteckt</h3><p data-i18n="ai.s3.text">Gib deinen Gefühlen einen Namen und erkenne, was sich in deinen Tagen wiederholt.</p></div>
+</article>
 </div>
-<div class="dots" data-for="car-moments"></div>
-</div>
+<p class="sample" data-i18n="chat.sample">Beispielgespräche.</p>
 </div>
 </section>
-<section class="section" id="ai" data-was="ia" style="padding-top:0">
+
+<section class="pn lt" id="wellbeing">
 <div class="wrap">
-<div class="ai">
-<div class="head"><div class="t">
-<span class="eyebrow" data-i18n="ai.eyebrow">Eine Intelligenz, die dich versteht</span>
-<h2 data-i18n="ai.title">Sie hilft dir, <span class="grad-text">deine Gefühle zu verstehen</span></h2>
-<p data-i18n="ai.text">Die Stimme bleibt deine. Das Verstehen auch.</p>
-</div></div>
-<div class="ai-steps">
-<div class="ai-step"><span class="k" data-i18n="ai.s1.k">Für den Anfang</span><h3 data-i18n="ai.s1.title">Die leere Seite füllt sich</h3><p data-i18n="ai.s1.text">Sie schlägt dir Ideen zum Schreiben vor – aus dem, was du liest, oder als einfache Fragen.</p><div class="chips"><span data-i18n="ai.s1.c1">Ideen</span><span data-i18n="ai.s1.c2">Fragen</span><span data-i18n="ai.s1.c3">Schnelle Gedanken</span></div></div>
-<div class="ai-step"><span class="k" data-i18n="ai.s2.k">Zum Erzählen</span><h3 data-i18n="ai.s2.title">Sie hört dir zu</h3><p data-i18n="ai.s2.text">Nimm deine Stimme oder ein Video auf: SofIA transkribiert es und fügt Untertitel hinzu.</p><div class="chips"><span data-i18n="ai.s2.c1">Sprechen</span><span data-i18n="ai.s2.c2">Transkription</span><span data-i18n="ai.s2.c3">Untertitel</span></div></div>
-<div class="ai-step"><span class="k" data-i18n="ai.s3.k">Zum Verstehen</span><h3 data-i18n="ai.s3.title">Was dahintersteckt</h3><p data-i18n="ai.s3.text">Gib deinen Gefühlen einen Namen und erkenne, was sich in deinen Tagen wiederholt.</p><div class="chips"><span data-i18n="ai.s3.c1">Zusammenfassung</span><span data-i18n="ai.s3.c2">Themen</span><span data-i18n="ai.s3.c3">Stimmung</span></div></div>
-</div>
-</div>
-</div>
-</section>
-<section class="section" id="questions" data-was="preguntas" style="padding-top:0">
-<div class="wrap">
-<div class="head"><div class="t">
-<span class="eyebrow" data-i18n="faq.eyebrow">Fragen</span>
-<h2 data-i18n="faq.title">Die <span class="grad-text">häufigsten Fragen</span></h2>
-</div></div>
-<div class="faq">
-<details open=""><summary data-i18n="faq.q1">Was kostet SofIA?</summary><div class="ans"><p data-i18n="faq.a1">Nichts. SofIA ist kostenlos und finanziert sich über Werbung, die immer als solche gekennzeichnet ist: Tagebuch, Netzwerk und ein KI-Kontingent kosten nichts. Für mehr KI oder für SofIA ohne Werbung gibt es SofIA Plus, Pro und Max – Monatsabos, die jederzeit kündbar sind. Ob die Anzeigen zu deinen Interessen passen, wird unter <span class="app-label" lang="es">Ajustes › Privacidad › Anuncios personalizados</span> festgelegt. Was du schreibst, deine Interessen und deine Daten zum Wohlbefinden fließen nie in eine Anzeige ein.</p></div></details>
-<details><summary data-i18n="faq.q2">Wer kann lesen, was ich schreibe?</summary><div class="ans"><p data-i18n="faq.a2">Jeder Eintrag hat sein eigenes Publikum: nur du, dein Kreis, deine Follower oder alle. Einträge lassen sich außerdem ohne Namen posten oder für später planen, und das ganze Tagebuch lässt sich auf privat stellen.</p></div></details>
-<details><summary data-i18n="faq.q3">Was macht die KI mit meinen Einträgen?</summary><div class="ans"><p data-i18n="faq.a3">Sie transkribiert deine Sprachaufnahmen, fasst deine Einträge zusammen, ordnet sie und hilft zu erkennen, was sich wiederholt. Sie läuft auf den Servern von SofIA und zum Teil direkt auf dem Gerät. Dein Tagebuch wird nie zum Trainieren von Modellen genutzt. Alle Details stehen in der <a href="/ai">Einwilligung zur KI</a>.</p></div></details>
-<details><summary data-i18n="faq.q4">In welchen Sprachen gibt es die App?</summary><div class="ans"><p data-i18n="faq.a4">Die App gibt es im Moment auf Spanisch, und Einträge lassen sich in jeder Sprache schreiben. Weitere Sprachen sind in Vorbereitung.</p></div></details>
-<details><summary data-i18n="faq.q5">Kann ich mein Tagebuch mitnehmen oder löschen?</summary><div class="ans"><p data-i18n="faq.a5">Ja, beides und jederzeit. Wie das geht, steht unter <a href="/de/help">Hilfe</a> und <a href="/de/delete-account">Konto löschen</a>.</p></div></details>
+<div class="hd rv"><span class="eyebrow" data-i18n="well.eyebrow">Wohlbefinden</span><h2 data-i18n="well.title">Ein paar Minuten am Tag reichen.</h2><p class="sub" data-i18n="well.text">Den Rest erledigt die Zeit.</p></div>
+<div class="bn">
+<article class="bt s4 rv"><h3 class="big" data-i18n="p5.title">Gemacht für dein Wohlbefinden</h3><p><span data-i18n="p5.text">Erzählen, was dich bewegt, hilft beim Verstehen – und Verstehen hilft, gut für dich zu sorgen.</span> <span data-i18n="well.check">Sieh, wie sich deine Stimmung entwickelt, mit kleinen Check-ins in deinem Tempo.</span></p>
+<svg aria-hidden="true" class="mood-line" viewBox="0 12 640 126"><defs><linearGradient id="ml" x1="0" x2="1"><stop offset="0" stop-color="#3B7BFF"/><stop offset="1" stop-color="#8E6BFF"/></linearGradient></defs><path d="M8 128C70 118 96 60 150 72S232 132 290 110S380 36 436 46S530 96 580 62S620 30 632 26" fill="none" stroke="url(#ml)" stroke-width="7" stroke-linecap="round" stroke-dasharray="800"/><circle cx="290" cy="110" r="8" fill="#3B7BFF"/><circle class="pu" cx="436" cy="46" r="20" fill="#F2A93B" opacity=".28"/><circle cx="436" cy="46" r="10" fill="#F2A93B"/></svg></article>
+<article class="bt s2 brand-bg rv"><h3 class="big" data-i18n="p6.title">Eine Routine, die bleibt</h3><p class="six" data-i18n="week.of"><b>6</b> von 7 Tagen</p><div aria-hidden="true" class="week"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="now"></i></div><p data-i18n="p6.b1">Ziele, die zu dir passen, und Erinnerungen zu deiner Uhrzeit</p></article>
+<article class="bt s2 sky-bg rv"><h3 data-i18n="goals.title">Ziele des Monats</h3><p data-i18n="goals.text">Serie, Minuten und Einträge, so wie es für dich passt.</p><div class="goals"><span><i class="ring" style="--p:86"><svg aria-hidden="true" class="ico"><use href="#i-flame"></use></svg></i><span data-i18n="goals.streak"><b>6</b> von 7<br>Tagen in Folge</span></span><span><i class="ring" style="--p:70"><svg aria-hidden="true" class="ico"><use href="#i-clock"></use></svg></i><span data-i18n="goals.minutes"><b>42</b> von 60<br>Minuten</span></span><span><i class="ring" style="--p:67"><svg aria-hidden="true" class="ico"><use href="#i-book"></use></svg></i><span data-i18n="goals.entries"><b>4</b> von 6<br>Einträgen</span></span></div></article>
+<article class="bt s2 night rv"><h3 data-i18n="repeat.title">Was sich wiederholt</h3><p data-i18n="repeat.text">Die Themen, die in deinen Einträgen wiederkehren, auf einen Blick.</p><div class="topics"><span data-i18n="repeat.t1">neuer Job</span><span data-i18n="repeat.t2">Wandern</span><span data-i18n="repeat.t3">Kaffee</span><span data-i18n="repeat.t4">Herbst</span></div></article>
+<article class="bt s2 lilac-bg rv"><h3 data-i18n="check.title">Check-ins in deinem Tempo</h3><p data-i18n="check.text">Kleine Stimmungs-Check-ins, wann immer es dir passt.</p><div class="ask"><b data-i18n="check.ask">Wie geht es dir heute?</b><div aria-hidden="true" class="scale"><i></i><i></i><i></i><i></i><i></i></div><div class="moods"><span data-i18n="entry.memory.m1">Gelassen</span><span data-i18n="entry.memory.m2">Dankbar</span><span data-i18n="entry.memory.m3">Voller Elan</span></div></div></article>
+<article class="bt s2 rv"><span class="ib"><svg aria-hidden="true" class="ico"><use href="#i-lock"></use></svg></span><h3 data-i18n="privacy.lockTitle">Sicher verschlossen</h3><p data-i18n="well.lockText">Sperre dein Tagebuch mit Fingerabdruck oder Gesicht: Es öffnet sich nur für dich.</p></article>
+<article class="bt s2 rv"><span class="ib"><svg aria-hidden="true" class="ico"><use href="#i-download"></use></svg></span><h3 data-i18n="privacy.exportTitle">Nimm es mit</h3><p data-i18n="privacy.exportText">Exportiere dein Tagebuch, wann immer du willst, als HTML, Text oder Markdown.</p></article>
+<article class="bt s2 rv"><span class="ib"><svg aria-hidden="true" class="ico"><use href="#i-trash"></use></svg></span><h3 data-i18n="privacy.deleteTitle">Und es geht mit dir</h3><p data-i18n="privacy.deleteText">Wenn du dein Konto löschst, geht dein Tagebuch mit. <a href="/de/delete-account">So funktioniert’s</a></p></article>
 </div>
 </div>
 </section>
-<section aria-labelledby="cta-title" class="wrap">
-<div class="cta">
-<svg aria-hidden="true" class="star-deco" viewbox="0 0 24 24"><use href="#i-star"></use></svg>
-<div>
-<h2 data-i18n="cta.title" id="cta-title">Deine Geschichte. Laut gesagt.</h2>
-<p data-i18n="cta.health">SofIA begleitet dich und ist eine Ergänzung zu professioneller Hilfe im Gesundheitsbereich – kein Ersatz dafür.</p>
-</div>
+
+<section aria-labelledby="cta-title" class="pn ob">
+<div aria-hidden="true" class="cta-sky"><span class="rings c"><i></i><i></i></span><svg aria-hidden="true" class="sp" style="left:18%;top:22%;width:22px;color:#fff" viewBox="0 0 24 24"><use href="#i-star"></use></svg><svg aria-hidden="true" class="sp" style="right:20%;top:60%;width:16px;color:#fff;animation-delay:-2.4s" viewBox="0 0 24 24"><use href="#i-star"></use></svg><svg aria-hidden="true" class="sp" style="right:27%;top:18%;width:12px;color:#FFB3D1;animation-delay:-3.6s" viewBox="0 0 24 24"><use href="#i-star"></use></svg></div>
+<div class="wrap cta-in">
+<svg aria-hidden="true" class="app-mark"><use href="#sofia-mark"></use></svg>
+<h2 data-i18n="hero.title" id="cta-title">Deine Geschichte. <span class="grad-text">Laut gesagt</span>.</h2>
 <div class="stores">
 <span aria-disabled="true" class="store"><svg aria-hidden="true" class="ico"><use href="#i-apple"></use></svg><span><small data-i18n="store.soon">Bald erhältlich</small><b>App Store</b></span></span>
 <span aria-disabled="true" class="store"><svg aria-hidden="true" class="ico"><use href="#i-play"></use></svg><span><small data-i18n="store.soon">Bald erhältlich</small><b>Google Play</b></span></span>
 </div>
+<p data-i18n="cta.health">SofIA begleitet dich und ist eine Ergänzung zu professioneller Hilfe im Gesundheitsbereich – kein Ersatz dafür.</p>
 </div>
 </section>
 
@@ -316,15 +324,17 @@
 <div class="about">
 <a class="brand" href="/de/"><svg aria-hidden="true"><use href="#sofia-mark"></use></svg><span>SofIA</span></a>
 <p class="slogan"><span class="grad-text" data-i18n="cta.title">Deine Geschichte. Laut gesagt.</span></p>
+<ul><li><a href="mailto:hello@sofia.ismx.app">hello@sofia.ismx.app</a></li><li><a href="mailto:legal@sofia.ismx.app">legal@sofia.ismx.app</a></li></ul>
 </div>
-<div><h4>SofIA</h4><ul><li><a data-i18n="nav.features" href="/de/#features">Funktionen</a></li><li><a data-i18n="nav.privacy" href="/de/#privacy">Datenschutz</a></li><li><a data-i18n="nav.faq" href="/de/faq">Fragen</a></li><li><a data-i18n="nav.help" href="/de/help">Hilfe</a></li><li><a data-i18n="foot.delete" href="/de/delete-account">Konto löschen</a></li></ul></div>
-<div><h4 data-i18n="legal.eyebrow">Rechtliches</h4><ul><li><a data-i18n="foot.documents" href="/documents/" hreflang="es">Alle Dokumente</a></li><li><a data-i18n="foot.privacy" href="/de/privacy">Datenschutzerklärung</a></li><li><a data-i18n="foot.terms" href="/terms" hreflang="es">Nutzungsbedingungen</a></li><li><a data-i18n="foot.subscription" href="/de/subscription" hreflang="de">Abobedingungen</a></li><li><a data-i18n="foot.rules" href="/guidelines" hreflang="es">Community-Richtlinien</a></li><li><a data-i18n="foot.ai" href="/ai" hreflang="es">Einwilligung zur KI</a></li><li><a data-i18n="foot.cookies" href="/cookies" hreflang="es">Cookies</a></li><li><a data-i18n="foot.consent-journal" href="/de/consent-journal" hreflang="de">Einwilligung Tagebuch</a></li><li><a data-i18n="foot.consent-health" href="/de/consent-health" hreflang="de">Einwilligung Gesundheit</a></li><li><a data-i18n="foot.guardian" href="/de/guardian" hreflang="de">Erklärung der sorgeberechtigten Person</a></li><li><a data-i18n="foot.crisis" href="/de/crisis" hreflang="de">Krisenprotokoll</a></li><li><a data-i18n="foot.licenses" href="/licenses" hreflang="es">Open-Source-Lizenzen</a></li><li><a data-i18n="legal.title" href="/legal" hreflang="es">Impressum</a></li><li><a data-i18n="foot.authorities" href="/en/authorities" hreflang="en">Leitfaden für Behörden</a></li></ul></div>
-<div><h4 data-i18n="foot.contact">Kontakt</h4><ul><li><a href="mailto:hello@sofia.ismx.app">hello@sofia.ismx.app</a></li><li><a href="mailto:legal@sofia.ismx.app">legal@sofia.ismx.app</a></li></ul><h4 data-i18n="nav.language" style="margin-top:22px">Sprache</h4><nav class="foot-lang" aria-label="Sprache"><a href="/" hreflang="es" lang="es">Español</a><a href="/en/" hreflang="en" lang="en">English</a><a href="/ca/" hreflang="ca" lang="ca">Català</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/pt/" hreflang="pt" lang="pt-BR">Português</a><a href="/de/" hreflang="de" lang="de" aria-current="page">Deutsch</a><a href="/it/" hreflang="it" lang="it">Italiano</a></nav></div>
-<p class="foot-note"><svg class="ico" aria-hidden="true"><use href="#i-world"></use></svg><span data-i18n="legal.langnote">Dieses Dokument ist auf Spanisch verfasst, der Sprache des Vertrags.</span></p><div class="legal-line"><span data-i18n="foot.brand">SofIA ist eine Marke der PROGRAMSAN, S.L.</span><span>© 2026 PROGRAMSAN, S.L. · NIF B40623829 · Valencia</span></div>
+<div><h4>SofIA</h4><ul><li><a data-i18n="nav.features" href="/de/#features">Funktionen</a></li><li><a data-i18n="nav.privacy" href="/de/#privacy">Datenschutz</a></li><li><a data-i18n="nav.help" href="/de/help">Hilfe</a></li><li><a data-i18n="foot.delete" href="/de/delete-account">Konto löschen</a></li></ul></div>
+<div><h4 data-i18n="foot.groupTerms">Bedingungen</h4><ul><li><a data-i18n="foot.terms" href="/terms" hreflang="es">Nutzungsbedingungen</a></li><li><a data-i18n="foot.subscription" href="/de/subscription" hreflang="de">Abobedingungen</a></li><li><a data-i18n="foot.rules" href="/guidelines" hreflang="es">Community-Richtlinien</a></li><li><a data-i18n="legal.title" href="/legal" hreflang="es">Impressum</a></li><li><a data-i18n="foot.licenses" href="/licenses" hreflang="es">Open-Source-Lizenzen</a></li></ul></div>
+<div><h4 data-i18n="foot.groupData">Deine Daten</h4><ul><li><a data-i18n="foot.privacy" href="/de/privacy">Datenschutzerklärung</a></li><li><a data-i18n="foot.cookies" href="/cookies" hreflang="es">Cookies</a></li><li><a data-i18n="foot.consent-journal" href="/de/consent-journal" hreflang="de">Einwilligung Tagebuch</a></li><li><a data-i18n="foot.consent-health" href="/de/consent-health" hreflang="de">Einwilligung Gesundheit</a></li><li><a data-i18n="foot.ai" href="/ai" hreflang="es">Einwilligung zur KI</a></li></ul></div>
+<div><h4 data-i18n="foot.groupCare">Schutz</h4><ul><li><a data-i18n="foot.guardian" href="/de/guardian" hreflang="de">Erklärung der sorgeberechtigten Person</a></li><li><a data-i18n="foot.crisis" href="/de/crisis" hreflang="de">Krisenprotokoll</a></li><li><a data-i18n="foot.authorities" href="/en/authorities" hreflang="en">Leitfaden für Behörden</a></li><li><a data-i18n="foot.documents" href="/documents/" hreflang="es">Alle Dokumente</a></li></ul></div>
+<p class="foot-note"><svg class="ico" aria-hidden="true"><use href="#i-world"></use></svg><span data-i18n="legal.langnote">Dieses Dokument ist auf Spanisch verfasst, der Sprache des Vertrags.</span></p><div class="legal-line"><span data-i18n="foot.brand">SofIA ist eine Marke der PROGRAMSAN, S.L.</span><span>© 2026 PROGRAMSAN, S.L. · NIF B40623829 · Valencia</span><nav class="foot-lang" aria-label="Sprache" data-i18n-aria="nav.language"><a href="/" hreflang="es" lang="es">Español</a><a href="/en/" hreflang="en" lang="en">English</a><a href="/ca/" hreflang="ca" lang="ca">Català</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/pt/" hreflang="pt" lang="pt-BR">Português</a><a href="/de/" hreflang="de" lang="de" aria-current="page">Deutsch</a><a href="/it/" hreflang="it" lang="it">Italiano</a></nav></div>
 </div>
 </footer>
 
-<script>window.SOFIA={"aud":[{"chip":"Nur für dich","text":"Niemand sonst sieht ihn. Auch in deinem Profil taucht er nicht auf.","who":"Nur du"},{"chip":"Dein Kreis","text":"Nur die Menschen, die du in diesen Kreis geholt hast. Alle anderen wissen gar nicht, dass es ihn gibt.","who":"Die Menschen in deinem Kreis"},{"chip":"Follower","text":"Deine Follower können ihn lesen. Ist dein Tagebuch privat, nur die, die du bestätigt hast.","who":"Deine Follower"},{"chip":"Für alle","text":"Alle auf SofIA können ihn lesen, und er kann Menschen erreichen, die deine Interessen teilen oder in deiner Nähe sind.","who":"Alle auf SofIA"}],"words":{"card":"Zur Karte","carousel":"Karussell"}};</script>
+<script>window.SOFIA={"aud":[{"chip":"Nur für dich","more":"Sonst niemand","text":"Niemand sonst sieht ihn. Auch in deinem Profil taucht er nicht auf.","who":"Nur du"},{"chip":"Dein Kreis","more":"3 Personen","text":"Nur die Menschen, die du in diesen Kreis geholt hast. Alle anderen wissen gar nicht, dass es ihn gibt.","who":"Die Menschen in deinem Kreis"},{"chip":"Follower","more":"und alle, die dir folgen","text":"Deine Follower können ihn lesen. Ist dein Tagebuch privat, nur die, die du bestätigt hast.","who":"Deine Follower"},{"chip":"Für alle","more":"und alle auf SofIA","text":"Alle auf SofIA können ihn lesen, und er kann Menschen erreichen, die deine Interessen teilen oder in deiner Nähe sind.","who":"Alle auf SofIA"}]};</script>
 <script src="/assets/site.js" defer></script>
 </body>
 </html>

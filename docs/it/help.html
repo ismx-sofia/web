@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Aiuto · SofIA</title>
-<meta name="description" content="Aiuto di SofIA: segnalare, bloccare, esportare il diario, eliminare l&#x27;account, pubblicità e salute.">
+<meta name="description" content="Aiuto e domande su SofIA: prezzo, privacy, segnalare, bloccare, esportare il diario ed eliminare l&#x27;account.">
 <meta name="theme-color" content="#3B7BFF">
 <meta name="color-scheme" content="light dark">
 <meta name="apple-itunes-app" content="app-id=6757621393">
@@ -25,7 +25,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SofIA">
 <meta property="og:title" content="Aiuto · SofIA">
-<meta property="og:description" content="Aiuto di SofIA: segnalare, bloccare, esportare il diario, eliminare l&#x27;account, pubblicità e salute.">
+<meta property="og:description" content="Aiuto e domande su SofIA: prezzo, privacy, segnalare, bloccare, esportare il diario ed eliminare l&#x27;account.">
 <meta property="og:url" content="https://www.sofia.ismx.app/it/help">
 <meta property="og:image" content="https://www.sofia.ismx.app/assets/img/cards/it/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -73,6 +73,8 @@
   <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M11 4h2"/><path d="M12 17v.01"/></symbol>
   <symbol id="i-apple" viewBox="0 0 24 24"><path d="M8.286 7.008c-3.216 0 -4.286 3.23 -4.286 5.92c0 3.229 2.143 8.072 4.286 8.072c1.165 -.05 1.799 -.538 3.214 -.538c1.406 0 1.607 .538 3.214 .538s4.286 -3.229 4.286 -5.381c-.03 -.011 -2.649 -.434 -2.679 -3.23c-.02 -2.335 2.589 -3.179 2.679 -3.228c-1.096 -1.606 -3.162 -2.113 -3.75 -2.153c-1.535 -.12 -3.032 1.077 -3.75 1.077c-.729 0 -2.036 -1.077 -3.214 -1.077z"/><path d="M12 4a2 2 0 0 0 2 -2a2 2 0 0 0 -2 2"/></symbol>
   <symbol id="i-play" viewBox="0 0 24 24"><path d="M4 3.71v16.58a.7 .7 0 0 0 1.05 .606l14.622 -8.42a.55 .55 0 0 0 0 -.953l-14.622 -8.419a.7 .7 0 0 0 -1.05 .607z"/><path d="M15 9l-10.5 11.5"/><path d="M4.5 3.5l10.5 11.5"/></symbol>
+  <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 12c2 -2.96 0 -7 -1 -8c0 3.038 -1.773 4.741 -3 6c-1.226 1.26 -2 3.24 -2 5a6 6 0 1 0 12 0c0 -1.532 -1.056 -3.94 -2 -5c-1.786 3 -2.791 3 -4 2z"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="M18 11l-6 -6l-6 6"/></symbol>
   <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 0 Q 13.4 10.6 24 12 Q 13.4 13.4 12 24 Q 10.6 13.4 0 12 Q 10.6 10.6 12 0 Z"/></symbol>
 </svg>
 <header class="site-head">
@@ -83,7 +85,6 @@
 <a data-i18n="nav.features" href="/it/#features">Funzioni</a>
 <a data-i18n="nav.privacy" href="/it/#privacy">Privacy</a>
 <a data-i18n="nav.ai" href="/it/#ai">IA</a>
-<a data-i18n="nav.faq" href="/it/faq">Domande</a>
 <a data-i18n="nav.help" href="/it/help">Aiuto</a>
 </nav>
 <div style="display:flex;align-items:center;gap:8px">
@@ -98,7 +99,6 @@
 <a data-i18n="nav.features" href="/it/#features">Funzioni</a>
 <a data-i18n="nav.privacy" href="/it/#privacy">Privacy</a>
 <a data-i18n="nav.ai" href="/it/#ai">IA</a>
-<a data-i18n="nav.faq" href="/it/faq">Domande</a>
 <a data-i18n="nav.help" href="/it/help">Aiuto</a>
 <a class="btn" data-i18n="nav.download" href="/it/#download">Scarica</a>
 </div>
@@ -108,7 +108,7 @@
 </div>
 </header>
 <main>
-<section class="page-hero" id="help" data-was="ayuda">
+<section class="page-hero center" id="help" data-was="ayuda">
 <div aria-hidden="true" class="mesh"><i></i><i></i><i></i></div>
 <div class="wrap">
 <span class="eyebrow" data-i18n="help.eyebrow">Aiuto</span>
@@ -116,20 +116,39 @@
 <p class="lede" data-i18n="help.lede">Le domande più comuni, passo dopo passo. Se non trovi la risposta, scrivici.</p>
 </div>
 </section>
-<div class="wrap" style="display:grid;gap:22px">
+<div class="wrap help">
 <div class="contact">
 <span class="ic"><svg aria-hidden="true" class="ico"><use href="#i-mail"></use></svg></span>
-<code id="mail-hello">hello@sofia.ismx.app</code>
+<div class="who"><code id="mail-hello">hello@sofia.ismx.app</code><span data-i18n="help.legalMail">Per segnalare qualcosa di illegale anche senza account: legal@sofia.ismx.app</span></div>
 <button class="copy" data-copy="mail-hello" data-i18n="help.copy" type="button">Copia</button>
-<span data-i18n="help.legalMail">Per segnalare qualcosa di illegale anche senza account: legal@sofia.ismx.app</span>
+<span hidden id="copied" data-i18n="help.copied">Copiato</span>
 </div>
-<div class="cards-3">
-<section class="cell"><span class="ic"><svg aria-hidden="true" class="ico"><use href="#i-flag"></use></svg></span><h3 data-i18n="help.reportTitle">Segnalare un contenuto</h3><p data-i18n="help.reportText">Tocca il menu «···» della pagina, del commento, del messaggio o del profilo e scegli <b lang="es">Denunciar</b>. Lo stato di ogni segnalazione si segue in:</p><ol class="steps" data-path="settingsTitle,settingsOptionLegal,settingsLegalModeration"><li lang="es">Ajustes</li><li lang="es">Legal</li><li lang="es">Estado de mi cuenta</li></ol></section>
-<section class="cell"><span class="ic"><svg aria-hidden="true" class="ico"><use href="#i-ban"></use></svg></span><h3 data-i18n="help.blockTitle">Bloccare qualcuno</h3><p data-i18n="help.blockText">Dal menu «···» del suo profilo, scegli <b lang="es">Bloquear</b>. Smetterà di vedere il tuo diario, di seguirti, commentarti, menzionarti e scriverti, e sparirà anche dalla tua vista.</p></section>
-<section class="cell"><span class="ic"><svg aria-hidden="true" class="ico"><use href="#i-download"></use></svg></span><h3 data-i18n="help.exportTitle">Porta con te il tuo diario</h3><p data-i18n="help.exportText">In HTML, testo o Markdown. L'esportazione viene preparata in background e arriva un avviso quando è pronta.</p><ol class="steps" data-path="settingsTitle,settingsOptionStorage,settingsStorageExport"><li lang="es">Ajustes</li><li lang="es">Almacenamiento</li><li lang="es">Exportar mis datos</li></ol></section>
-<section class="cell"><span class="ic"><svg aria-hidden="true" class="ico"><use href="#i-trash"></use></svg></span><h3 data-i18n="help.deleteTitle">Cancella il tuo account</h3><p data-i18n="help.deleteText">Prima della conferma, l'app mostra cosa viene cancellato e cosa resta.</p><ol class="steps" data-path="settingsTitle,settingsOptionLegal,settingsLegalErase"><li lang="es">Ajustes</li><li lang="es">Legal</li><li lang="es">Borrar cuenta</li></ol><a data-i18n="help.deleteLink" href="/it/delete-account">Tutto sulla cancellazione dell'account</a></section>
-<section class="cell"><span class="ic"><svg aria-hidden="true" class="ico"><use href="#i-ad"></use></svg></span><h3 data-i18n="help.adsTitle">Annunci</h3><p data-i18n="help.adsText">Decidi se gli annunci si adattano ai tuoi interessi. Si può cambiare in qualsiasi momento.</p><ol class="steps" data-path="settingsTitle,settingsOptionPrivacy,settingsPrivacyAds"><li lang="es">Ajustes</li><li lang="es">Privacidad</li><li lang="es">Anuncios personalizados</li></ol></section>
-<section class="cell"><span class="ic"><svg aria-hidden="true" class="ico"><use href="#i-heart"></use></svg></span><h3 data-i18n="help.healthTitle">Salute e benessere</h3><p data-i18n="help.healthText">Il tuo umore, i tuoi check-in e il collegamento con l'app salute del telefono.</p><ol class="steps" data-path="settingsTitle,settingsOptionHealth"><li lang="es">Ajustes</li><li lang="es">Salud y bienestar</li></ol></section>
+<div class="panel-lt">
+<div aria-label="Filtra le domande" class="filters" data-i18n-aria="help.filter" hidden id="filters" role="group">
+<button aria-pressed="true" data-filter="" data-i18n="help.filterAll" type="button">Tutte</button>
+<button aria-pressed="false" data-filter="start" data-i18n="help.filterStart" type="button">Prima di iniziare</button>
+<button aria-pressed="false" data-filter="privacy" data-i18n="nav.privacy" type="button">Privacy</button>
+<button aria-pressed="false" data-filter="app" data-i18n="help.filterApp" type="button">Nell'app</button>
+</div>
+<p class="sr-only" id="filters-status" role="status"></p><span hidden id="filters-shown" data-i18n="help.shown">Domande visibili: {n}</span>
+<div class="faq">
+<details id="price" data-was="precio" data-group="start" open=""><summary data-i18n="faq.q1">Quanto costa?</summary><div class="ans"><p data-i18n="faq.a1">Niente. SofIA è gratuita e si sostiene con la pubblicità, sempre segnalata come tale: il diario, la rete e una quota di intelligenza artificiale non costano nulla. Per più IA, o per usare SofIA senza pubblicità, ci sono SofIA Plus, Pro e Max, abbonamenti mensili annullabili in qualsiasi momento. Se la pubblicità si adatta ai tuoi interessi si decide in <span class="app-label" lang="es">Ajustes › Privacidad › Anuncios personalizados</span>. Ciò che scrivi, i tuoi interessi e i tuoi dati sul benessere non finiscono mai in un annuncio.</p></div></details>
+<details id="plans" data-group="start"><summary data-i18n="help.plansTitle">Cosa includono Plus, Pro e Max, e come annullo?</summary><div class="ans"><p data-i18n="help.plansText">Sono abbonamenti facoltativi che ampliano l'intelligenza artificiale disponibile e, con Pro e Max, tolgono la pubblicità. Si rinnovano automaticamente ogni mese e l'addebito avviene tramite lo store. Si annullano in qualsiasi momento e senza dare spiegazioni: su iPhone, in <span class="app-label">Impostazioni › il tuo nome › Abbonamenti › SofIA</span>; su Android, in <span class="app-label">Google Play › la tua foto › Pagamenti e abbonamenti › Abbonamenti › SofIA</span>. Su iPhone, almeno 24 ore prima della fine del periodo. Il piano resta attivo fino alla fine del periodo già pagato; poi l'account passa a Starter e il diario resta intatto. Tutti i dettagli sono nelle <a href="/it/subscription">Condizioni dell'abbonamento</a>.</p></div></details>
+<details id="diary" data-group="start"><summary data-i18n="help.diaryTitle">Posso usare SofIA solo come diario, senza pubblicare nulla?</summary><div class="ans"><p data-i18n="help.diaryText">Sì. Ogni pagina sceglie il suo pubblico e, con «Solo tu», nessun altro la vede e non compare sul profilo. Si può anche rendere privato l'intero diario.</p></div></details>
+<details id="age" data-group="start"><summary data-i18n="help.ageTitle">C'è un'età minima? Possono usarla i minori?</summary><div class="ans"><p data-i18n="help.ageText">Dipende dalla legge di ogni Paese. In Spagna, dai 14 anni ognuno si registra da sé; al di sotto, la madre, il padre o il tutore legale accetta i Termini per suo conto, all'interno di SofIA, e l'account resta in attesa fino ad allora. Questa persona può accompagnare l'account alle condizioni della <a href="/it/guardian">Dichiarazione del responsabile legale</a>.</p></div></details>
+<details id="languages" data-was="idiomas" data-group="start"><summary data-i18n="faq.q4">In che lingue è disponibile l'app?</summary><div class="ans"><p data-i18n="faq.a4">L'app è in spagnolo e in inglese, e ogni pagina si può scrivere in qualsiasi lingua. Le altre lingue sono in preparazione.</p></div></details>
+<details id="privacy" data-was="privacidad" data-group="privacy"><summary data-i18n="faq.q2">Chi può leggere quello che scrivo?</summary><div class="ans"><p data-i18n="faq.a2">Ogni pagina sceglie il suo pubblico: solo tu, la tua cerchia, chi ti segue o tutti. Si può anche pubblicare senza firma, programmare una pagina per più avanti e rendere privato l'intero diario.</p></div></details>
+<details id="security" data-was="seguridad" data-group="privacy"><summary data-i18n="faq.q6">Quello che scrivo è al sicuro?</summary><div class="ans"><p data-i18n="faq.a6">Tutto viaggia cifrato tra il dispositivo e i server di SofIA, e ogni pagina la legge solo il pubblico scelto per lei. Il tuo diario è salvato cifrato con una chiave propria del tuo account, custodita fuori dal server dei dati. Viene decifrato per te, per chi autorizzi o per le funzioni attivate, e ogni altro accesso viene annotato in un registro, consultabile nella copia dei tuoi dati. I server di SofIA devono leggere ciò che scrivi per trascriverlo, riassumerlo e consegnare i tuoi messaggi: quindi non è una cifratura end-to-end. I messaggi vengono controllati solo se qualcuno li segnala. Sul dispositivo, il diario si può chiudere con l'impronta o il viso.</p></div></details>
+<details id="ai" data-was="ia" data-group="privacy"><summary data-i18n="faq.q3">Cosa fa l'intelligenza artificiale con le mie pagine?</summary><div class="ans"><p data-i18n="faq.a3">Trascrive i tuoi audio, riassume e ordina le tue pagine e aiuta a vedere ciò che si ripete. Funziona sui server di SofIA e, in parte, direttamente sul dispositivo. In via temporanea, la conversazione su una pagina e gli strumenti di scrittura si basano su un modello di OpenAI, che lavora per SofIA come responsabile del trattamento. Il tuo diario non viene mai usato per addestrare modelli. Tutti i dettagli sono nel <a href="/ai">Consenso per l'IA</a>.</p></div></details>
+<details id="ads" data-group="privacy"><summary data-i18n="help.adsTitle">Posso scegliere se gli annunci si adattano a me?</summary><div class="ans"><p data-i18n="help.adsText">Sì. Decidi se gli annunci si adattano ai tuoi interessi. Si può cambiare in qualsiasi momento.</p><ol class="steps" data-path="settingsTitle,settingsOptionPrivacy,settingsPrivacyAds"><li lang="es">Ajustes</li><li lang="es">Privacidad</li><li lang="es">Anuncios personalizados</li></ol></div></details>
+<details id="report" data-group="app"><summary data-i18n="help.reportTitle">Come segnalo un contenuto?</summary><div class="ans"><p data-i18n="help.reportText">Tocca il menu «···» della pagina, del commento, del messaggio o del profilo e scegli <b lang="es">Reportar</b>. Lo stato di ogni segnalazione si segue in:</p><ol class="steps" data-path="settingsTitle,settingsOptionLegal,settingsLegalModeration"><li lang="es">Ajustes</li><li lang="es">Legal</li><li lang="es">Estado de mi cuenta</li></ol></div></details>
+<details id="block" data-group="app"><summary data-i18n="help.blockTitle">Come blocco qualcuno?</summary><div class="ans"><p data-i18n="help.blockText">Dal menu «···» del suo profilo, scegli <b lang="es">Bloquear</b>. Smetterà di vedere il tuo diario, di seguirti, commentarti, menzionarti e scriverti, e sparirà anche dalla tua vista.</p></div></details>
+<details id="export" data-group="app"><summary data-i18n="help.exportTitle">Come porto con me il mio diario?</summary><div class="ans"><p data-i18n="help.exportText">In HTML, testo o Markdown. L'esportazione viene preparata in background e arriva un avviso quando è pronta.</p><ol class="steps" data-path="settingsTitle,settingsOptionStorage,settingsStorageExport"><li lang="es">Ajustes</li><li lang="es">Almacenamiento</li><li lang="es">Exportar mis datos</li></ol></div></details>
+<details id="delete" data-was="borrar" data-group="app"><summary data-i18n="help.deleteTitle">Come cancello il mio account?</summary><div class="ans"><p data-i18n="help.deleteText">Da <span class="app-label" lang="es">Ajustes › Legal › Borrar cuenta</span>. Prima della conferma, l'app mostra cosa viene cancellato e cosa resta.</p><p><a data-i18n="help.deleteLink" href="/it/delete-account">Tutto sulla cancellazione dell'account</a></p></div></details>
+<details id="password" data-group="app"><summary data-i18n="help.passwordTitle">Come recupero il mio account se dimentico la password?</summary><div class="ans"><p data-i18n="help.passwordText">Nella schermata di accesso, tocca <b lang="es">He olvidado mi contraseña</b>. Arriva un'email con un link per reimpostarla, che si apre sul telefono con SofIA installata.</p></div></details>
+<details id="health" data-group="app"><summary data-i18n="help.healthTitle">Dove sono i miei dati di salute e benessere?</summary><div class="ans"><p data-i18n="help.healthText">In <span class="app-label" lang="es">Ajustes › Salud y bienestar</span>: il tuo umore, i tuoi check-in e il collegamento con l'app salute del telefono.</p></div></details>
+<details id="crisis" data-group="app"><summary data-i18n="help.crisisTitle">Cosa succede se scrivo in un momento difficile?</summary><div class="ans"><p data-i18n="help.crisisText">SofIA non è un servizio sanitario né di emergenza, e il suo assistente non è una persona. <b lang="es">Necesito ayuda ahora</b> è sempre a portata di mano, per esempio in <span class="app-label" lang="es">Ajustes › Familia</span> e sotto la conversazione con l'assistente quando serve: mostra le linee di ascolto del Paese del dispositivo e si apre senza connessione. SofIA non fa diagnosi e non avvisa nessuno in automatico. In caso di pericolo immediato, chiama il 112 o il numero di emergenza del tuo Paese. Lo spiega il <a href="/it/crisis">Protocollo di crisi</a>.</p></div></details>
+</div>
 </div>
 </div>
 
@@ -139,15 +158,17 @@
 <div class="about">
 <a class="brand" href="/it/"><svg aria-hidden="true"><use href="#sofia-mark"></use></svg><span>SofIA</span></a>
 <p class="slogan"><span class="grad-text" data-i18n="cta.title">La tua storia, ad alta voce.</span></p>
+<ul><li><a href="mailto:hello@sofia.ismx.app">hello@sofia.ismx.app</a></li><li><a href="mailto:legal@sofia.ismx.app">legal@sofia.ismx.app</a></li></ul>
 </div>
-<div><h4>SofIA</h4><ul><li><a data-i18n="nav.features" href="/it/#features">Funzioni</a></li><li><a data-i18n="nav.privacy" href="/it/#privacy">Privacy</a></li><li><a data-i18n="nav.faq" href="/it/faq">Domande</a></li><li><a data-i18n="nav.help" href="/it/help">Aiuto</a></li><li><a data-i18n="foot.delete" href="/it/delete-account">Cancella l'account</a></li></ul></div>
-<div><h4 data-i18n="legal.eyebrow">Legale</h4><ul><li><a data-i18n="foot.documents" href="/documents/" hreflang="es">Tutti i documenti</a></li><li><a data-i18n="foot.privacy" href="/it/privacy">Informativa sulla privacy</a></li><li><a data-i18n="foot.terms" href="/terms" hreflang="es">Termini</a></li><li><a data-i18n="foot.subscription" href="/it/subscription" hreflang="it">Condizioni dell'abbonamento</a></li><li><a data-i18n="foot.rules" href="/guidelines" hreflang="es">Regole della community</a></li><li><a data-i18n="foot.ai" href="/ai" hreflang="es">Consenso per l'IA</a></li><li><a data-i18n="foot.cookies" href="/cookies" hreflang="es">Cookie</a></li><li><a data-i18n="foot.consent-journal" href="/it/consent-journal" hreflang="it">Consenso per il diario</a></li><li><a data-i18n="foot.consent-health" href="/it/consent-health" hreflang="it">Consenso per la salute</a></li><li><a data-i18n="foot.guardian" href="/it/guardian" hreflang="it">Dichiarazione del responsabile legale</a></li><li><a data-i18n="foot.crisis" href="/it/crisis" hreflang="it">Protocollo di crisi</a></li><li><a data-i18n="foot.licenses" href="/licenses" hreflang="es">Licenze open source</a></li><li><a data-i18n="legal.title" href="/legal" hreflang="es">Note legali</a></li><li><a data-i18n="foot.authorities" href="/en/authorities" hreflang="en">Guida per le autorità</a></li></ul></div>
-<div><h4 data-i18n="foot.contact">Contatti</h4><ul><li><a href="mailto:hello@sofia.ismx.app">hello@sofia.ismx.app</a></li><li><a href="mailto:legal@sofia.ismx.app">legal@sofia.ismx.app</a></li></ul><h4 data-i18n="nav.language" style="margin-top:22px">Lingua</h4><nav class="foot-lang" aria-label="Lingua"><a href="/help" hreflang="es" lang="es">Español</a><a href="/en/help" hreflang="en" lang="en">English</a><a href="/ca/help" hreflang="ca" lang="ca">Català</a><a href="/fr/help" hreflang="fr" lang="fr">Français</a><a href="/pt/help" hreflang="pt" lang="pt-BR">Português</a><a href="/de/help" hreflang="de" lang="de">Deutsch</a><a href="/it/help" hreflang="it" lang="it" aria-current="page">Italiano</a></nav></div>
-<p class="foot-note"><svg class="ico" aria-hidden="true"><use href="#i-world"></use></svg><span data-i18n="legal.langnote">Questo documento è in spagnolo, la lingua del contratto.</span></p><div class="legal-line"><span data-i18n="foot.brand">SofIA è un marchio di PROGRAMSAN, S.L.</span><span>© 2026 PROGRAMSAN, S.L. · NIF B40623829 · Valencia</span></div>
+<div><h4>SofIA</h4><ul><li><a data-i18n="nav.features" href="/it/#features">Funzioni</a></li><li><a data-i18n="nav.privacy" href="/it/#privacy">Privacy</a></li><li><a data-i18n="nav.help" href="/it/help">Aiuto</a></li><li><a data-i18n="foot.delete" href="/it/delete-account">Cancella l'account</a></li></ul></div>
+<div><h4 data-i18n="foot.groupTerms">Condizioni</h4><ul><li><a data-i18n="foot.terms" href="/terms" hreflang="es">Termini</a></li><li><a data-i18n="foot.subscription" href="/it/subscription" hreflang="it">Condizioni dell'abbonamento</a></li><li><a data-i18n="foot.rules" href="/guidelines" hreflang="es">Regole della community</a></li><li><a data-i18n="legal.title" href="/legal" hreflang="es">Note legali</a></li><li><a data-i18n="foot.licenses" href="/licenses" hreflang="es">Licenze open source</a></li></ul></div>
+<div><h4 data-i18n="foot.groupData">I tuoi dati</h4><ul><li><a data-i18n="foot.privacy" href="/it/privacy">Informativa sulla privacy</a></li><li><a data-i18n="foot.cookies" href="/cookies" hreflang="es">Cookie</a></li><li><a data-i18n="foot.consent-journal" href="/it/consent-journal" hreflang="it">Consenso per il diario</a></li><li><a data-i18n="foot.consent-health" href="/it/consent-health" hreflang="it">Consenso per la salute</a></li><li><a data-i18n="foot.ai" href="/ai" hreflang="es">Consenso per l'IA</a></li></ul></div>
+<div><h4 data-i18n="foot.groupCare">Protezione</h4><ul><li><a data-i18n="foot.guardian" href="/it/guardian" hreflang="it">Dichiarazione del responsabile legale</a></li><li><a data-i18n="foot.crisis" href="/it/crisis" hreflang="it">Protocollo di crisi</a></li><li><a data-i18n="foot.authorities" href="/en/authorities" hreflang="en">Guida per le autorità</a></li><li><a data-i18n="foot.documents" href="/documents/" hreflang="es">Tutti i documenti</a></li></ul></div>
+<p class="foot-note"><svg class="ico" aria-hidden="true"><use href="#i-world"></use></svg><span data-i18n="legal.langnote">Questo documento è in spagnolo, la lingua del contratto.</span></p><div class="legal-line"><span data-i18n="foot.brand">SofIA è un marchio di PROGRAMSAN, S.L.</span><span>© 2026 PROGRAMSAN, S.L. · NIF B40623829 · Valencia</span><nav class="foot-lang" aria-label="Lingua" data-i18n-aria="nav.language"><a href="/help" hreflang="es" lang="es">Español</a><a href="/en/help" hreflang="en" lang="en">English</a><a href="/ca/help" hreflang="ca" lang="ca">Català</a><a href="/fr/help" hreflang="fr" lang="fr">Français</a><a href="/pt/help" hreflang="pt" lang="pt-BR">Português</a><a href="/de/help" hreflang="de" lang="de">Deutsch</a><a href="/it/help" hreflang="it" lang="it" aria-current="page">Italiano</a></nav></div>
 </div>
 </footer>
 
-<script>window.SOFIA={"aud":[{"chip":"Solo per te","text":"Nessun altro la vede. E non compare nemmeno sul tuo profilo.","who":"Solo tu"},{"chip":"La tua cerchia","text":"Solo le persone che hai messo in quella cerchia. Gli altri non sanno nemmeno che esiste.","who":"Le persone della tua cerchia"},{"chip":"Follower","text":"I tuoi follower possono leggerla. Se il tuo diario è privato, solo quelli che hai accettato.","who":"Chi ti segue"},{"chip":"Per tutti","text":"Chiunque su SofIA può leggerla, e può arrivare a chi condivide i tuoi interessi o vive vicino a te.","who":"Chiunque su SofIA"}],"words":{"card":"Vai alla scheda","carousel":"carosello"}};</script>
+<script>window.SOFIA={"aud":[{"chip":"Solo per te","more":"Nessun altro","text":"Nessun altro la vede. E non compare nemmeno sul tuo profilo.","who":"Solo tu"},{"chip":"La tua cerchia","more":"3 persone","text":"Solo le persone che hai messo in quella cerchia. Gli altri non sanno nemmeno che esiste.","who":"Le persone della tua cerchia"},{"chip":"Follower","more":"e chi ti segue","text":"I tuoi follower possono leggerla. Se il tuo diario è privato, solo quelli che hai accettato.","who":"Chi ti segue"},{"chip":"Per tutti","more":"e chiunque su SofIA","text":"Chiunque su SofIA può leggerla, e può arrivare a chi condivide i tuoi interessi o vive vicino a te.","who":"Chiunque su SofIA"}]};</script>
 <script src="/assets/site.js" defer></script>
 </body>
 </html>

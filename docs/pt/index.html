@@ -74,6 +74,8 @@
   <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M11 4h2"/><path d="M12 17v.01"/></symbol>
   <symbol id="i-apple" viewBox="0 0 24 24"><path d="M8.286 7.008c-3.216 0 -4.286 3.23 -4.286 5.92c0 3.229 2.143 8.072 4.286 8.072c1.165 -.05 1.799 -.538 3.214 -.538c1.406 0 1.607 .538 3.214 .538s4.286 -3.229 4.286 -5.381c-.03 -.011 -2.649 -.434 -2.679 -3.23c-.02 -2.335 2.589 -3.179 2.679 -3.228c-1.096 -1.606 -3.162 -2.113 -3.75 -2.153c-1.535 -.12 -3.032 1.077 -3.75 1.077c-.729 0 -2.036 -1.077 -3.214 -1.077z"/><path d="M12 4a2 2 0 0 0 2 -2a2 2 0 0 0 -2 2"/></symbol>
   <symbol id="i-play" viewBox="0 0 24 24"><path d="M4 3.71v16.58a.7 .7 0 0 0 1.05 .606l14.622 -8.42a.55 .55 0 0 0 0 -.953l-14.622 -8.419a.7 .7 0 0 0 -1.05 .607z"/><path d="M15 9l-10.5 11.5"/><path d="M4.5 3.5l10.5 11.5"/></symbol>
+  <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 12c2 -2.96 0 -7 -1 -8c0 3.038 -1.773 4.741 -3 6c-1.226 1.26 -2 3.24 -2 5a6 6 0 1 0 12 0c0 -1.532 -1.056 -3.94 -2 -5c-1.786 3 -2.791 3 -4 2z"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="M18 11l-6 -6l-6 6"/></symbol>
   <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 0 Q 13.4 10.6 24 12 Q 13.4 13.4 12 24 Q 10.6 13.4 0 12 Q 10.6 10.6 12 0 Z"/></symbol>
 </svg>
 <header class="site-head">
@@ -84,7 +86,6 @@
 <a data-i18n="nav.features" href="/pt/#features">Recursos</a>
 <a data-i18n="nav.privacy" href="/pt/#privacy">Privacidade</a>
 <a data-i18n="nav.ai" href="/pt/#ai">Inteligência</a>
-<a data-i18n="nav.faq" href="/pt/faq">Perguntas</a>
 <a data-i18n="nav.help" href="/pt/help">Ajuda</a>
 </nav>
 <div style="display:flex;align-items:center;gap:8px">
@@ -99,7 +100,6 @@
 <a data-i18n="nav.features" href="/pt/#features">Recursos</a>
 <a data-i18n="nav.privacy" href="/pt/#privacy">Privacidade</a>
 <a data-i18n="nav.ai" href="/pt/#ai">Inteligência</a>
-<a data-i18n="nav.faq" href="/pt/faq">Perguntas</a>
 <a data-i18n="nav.help" href="/pt/help">Ajuda</a>
 <a class="btn" data-i18n="nav.download" href="/pt/#download">Baixar</a>
 </div>
@@ -110,204 +110,212 @@
 </header>
 <main>
 <section class="hero" id="home" data-was="inicio">
-<div aria-hidden="true" class="mesh"><i></i><i></i><i></i></div>
-<div aria-hidden="true" class="grid-bg"></div>
-<div class="wrap hero-grid">
-<div>
-<h1 data-i18n="hero.title"><span class="grad-text">Sua história</span> em alto e bom som.</h1>
-<p class="lede" data-i18n="hero.lede">Escreva, fale ou simplesmente desabafe. A SofIA organiza o que você vive, guarda tudo e te ajuda a entender.</p>
-<div class="actions" id="download" data-was="descargar">
+<div aria-hidden="true" class="sky"><i></i><i></i><i></i><i></i><span class="rings a"><i></i><i></i><i></i></span><span class="rings b"><i></i><i></i></span><svg aria-hidden="true" class="sp" style="left:13%;top:23%;width:26px;color:#fff" viewBox="0 0 24 24"><use href="#i-star"></use></svg><svg aria-hidden="true" class="sp" style="right:17%;top:34%;width:16px;color:#fff;animation-delay:-2.2s" viewBox="0 0 24 24"><use href="#i-star"></use></svg><svg aria-hidden="true" class="sp" style="left:22%;top:44%;width:14px;color:var(--star);animation-delay:-3.4s" viewBox="0 0 24 24"><use href="#i-star"></use></svg></div>
+<div class="wrap hero-t">
+<h1 class="in" data-i18n="hero.title"><span class="grad-text">Sua história</span> em alto e bom som.</h1>
+<p class="lede in"><span data-i18n="hero.w1">Escreva,</span> <span data-i18n="hero.w2">conte,</span> <span data-i18n="hero.w3">relembre.</span></p>
+<div class="in" id="download" data-was="descargar">
 <div class="stores">
 <span aria-disabled="true" class="store"><svg aria-hidden="true" class="ico"><use href="#i-apple"></use></svg><span><small data-i18n="store.soon">Em breve na</small><b>App Store</b></span></span>
 <span aria-disabled="true" class="store"><svg aria-hidden="true" class="ico"><use href="#i-play"></use></svg><span><small data-i18n="store.soon">Em breve na</small><b>Google Play</b></span></span>
 </div>
 </div>
 </div>
-<div aria-label="Ilustração do app" class="stage" data-i18n-aria="hero.stageAria">
-<svg aria-hidden="true" class="star-deco" viewbox="0 0 24 24"><use href="#i-star"></use></svg>
-<div class="phone">
-<div class="screen">
+<div aria-label="SofIA em um iPad, um iPhone e um dobrável: o diário que se lê como um livro, uma nota de voz transcrita e o início com as metas do mês" class="stage-box in" data-i18n-aria="hero.stageAria" role="img">
+<div class="stage">
+<div class="dv pad">
+<div class="col">
+<div class="me"><span class="av" data-i18n="demo.name">Juliana</span><b data-i18n="demo.name">Juliana</b></div>
+<small data-i18n="demo.count"><b>27</b> registros · <b>5</b> seguidores</small>
+<span class="gl month" data-i18n="demo.month">Outubro de 2026</span>
+<div class="row on"><b data-i18n="entry.coffee.title">O primeiro café ao ar livre</b><small data-i18n="demo.d1">6 de outubro</small></div>
+<div class="gl row"><b data-i18n="m1.title">Voltar a caminhar</b><small data-i18n="demo.d2">3 de outubro</small></div>
+<div class="gl row"><b data-i18n="entry.voice.title">Eu falei em voz alta</b><small data-i18n="demo.d3">1º de outubro</small></div>
+<div class="gl tabs"><span><svg aria-hidden="true" class="ico"><use href="#i-search"></use></svg><span data-i18n="demo.explore">Explorar</span></span><span><svg aria-hidden="true" class="ico"><use href="#i-home"></use></svg><span data-i18n="demo.home">Início</span></span><span class="on"><svg aria-hidden="true" class="ico"><use href="#i-book"></use></svg><span data-i18n="demo.journal">Diário</span></span></div>
+</div>
+<div class="page">
+<small data-i18n="phone.date">terça-feira, 6 de outubro</small>
+<p class="t" data-i18n="entry.coffee.title">O primeiro café ao ar livre</p>
+<p class="e" data-i18n="entry.coffee.text">Hoje tomei café da manhã fora pela primeira vez em semanas. Ninguém estava com pressa, e dessa vez nem eu.</p>
+<p class="e" data-i18n="entry.coffee.more">Fiquei olhando a rua até o café esfriar.</p>
+<div class="only"><svg aria-hidden="true" class="ico"><use href="#i-lock"></use></svg><span data-i18n="aud.0.chip">Só para você</span></div>
+</div>
+</div>
+<div class="dv phone">
 <span class="island"></span>
-<div class="scr-head"><b data-i18n="phone.today">Hoje</b><span data-i18n="phone.date">terça-feira, 6 de outubro</span></div>
-<div aria-hidden="true" class="streak"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
-<div class="scr-card">
-<div class="m"><span data-i18n="phone.cardMeta">São Paulo · 08:42</span></div>
-<h5 data-i18n="entry.coffee.title">O primeiro café ao ar livre</h5>
-<p data-i18n="phone.cardText">Ninguém estava com pressa, e dessa vez nem eu.</p>
+<div class="back"><span class="gl round"><svg aria-hidden="true" class="ico"><use href="#i-left"></use></svg></span><small data-i18n="entry.voice.meta">Nota de voz · 1:42</small></div>
+<p class="t" data-i18n="entry.voice.title">Eu falei em voz alta</p>
+<div class="gl wave"><span aria-hidden="true" class="bars"><i style="height:30%"></i><i style="height:55%"></i><i style="height:80%"></i><i style="height:45%"></i><i style="height:95%"></i><i style="height:60%"></i><i style="height:35%"></i><i style="height:75%"></i><i style="height:50%"></i><i style="height:90%"></i><i style="height:40%"></i><i style="height:65%"></i><i style="height:85%"></i><i style="height:30%"></i><i style="height:70%"></i><i style="height:50%"></i><i style="height:95%"></i><i style="height:45%"></i><i style="height:60%"></i><i style="height:80%"></i><i style="height:35%"></i><i style="height:55%"></i><i style="height:75%"></i><i style="height:40%"></i><i style="height:88%"></i><i style="height:52%"></i><i style="height:34%"></i><i style="height:68%"></i><i style="height:92%"></i><i style="height:46%"></i><i style="height:62%"></i><i style="height:38%"></i></span></div>
+<div class="said"><svg aria-hidden="true" class="ico"><use href="#i-text"></use></svg><span data-i18n="entry.voice.transcript">Transcrita palavra por palavra</span></div>
+<p class="e" data-i18n="entry.voice.text">“…e no fim eu falei em voz alta, e soou muito menor do que eu vinha imaginando há semanas.”</p>
+<div class="gl tabs"><span><svg aria-hidden="true" class="ico"><use href="#i-text"></use></svg><span data-i18n="demo.text">Texto</span></span><span class="on"><svg aria-hidden="true" class="ico"><use href="#i-mic"></use></svg><span data-i18n="demo.audio">Áudio</span></span><span><svg aria-hidden="true" class="ico"><use href="#i-book"></use></svg><span data-i18n="demo.podcast">Podcast</span></span></div>
 </div>
-<div class="scr-card">
-<div class="m"><span data-i18n="entry.voice.meta">Nota de voz · 1:42</span></div>
-<div aria-hidden="true" class="mini-wave"><i style="height:30%"></i><i style="height:70%"></i><i style="height:45%"></i><i style="height:90%"></i><i style="height:60%"></i><i style="height:35%"></i><i style="height:80%"></i><i style="height:50%"></i><i style="height:65%"></i><i style="height:30%"></i><i style="height:75%"></i><i style="height:40%"></i><i style="height:55%"></i><i style="height:25%"></i></div>
+<div class="dv fold">
+<span class="hinge"></span>
+<div class="col">
+<div class="back"><span class="gl round"><svg aria-hidden="true" class="ico"><use href="#i-bell"></use></svg></span><b data-i18n="demo.hello">Oi, Juliana</b></div>
+<div class="count"><i></i><i></i><span><b>27</b><small data-i18n="demo.entries">Registros</small></span></div>
+<div class="gl tabs"><span><svg aria-hidden="true" class="ico"><use href="#i-search"></use></svg><span data-i18n="demo.explore">Explorar</span></span><span class="on"><svg aria-hidden="true" class="ico"><use href="#i-home"></use></svg><span data-i18n="demo.home">Início</span></span><span><svg aria-hidden="true" class="ico"><use href="#i-book"></use></svg><span data-i18n="demo.journal">Diário</span></span></div>
 </div>
-<div aria-hidden="true" class="tabbar">
-<svg class="ico"><use href="#i-home"></use></svg><svg class="ico"><use href="#i-search"></use></svg>
-<span class="fab"><svg class="ico"><use href="#i-plus"></use></svg></span>
-<svg class="ico"><use href="#i-book"></use></svg><svg class="ico"><use href="#i-bell"></use></svg>
+<div class="col">
+<b class="gt" data-i18n="goals.title">Metas do mês</b>
+<div class="goals"><span><i class="ring" style="--p:86"><svg aria-hidden="true" class="ico"><use href="#i-flame"></use></svg></i><span data-i18n="goals.streak"><b>6</b> de 7<br>dias seguidos</span></span><span><i class="ring" style="--p:70"><svg aria-hidden="true" class="ico"><use href="#i-clock"></use></svg></i><span data-i18n="goals.minutes"><b>42</b> de 60<br>minutos</span></span><span><i class="ring" style="--p:67"><svg aria-hidden="true" class="ico"><use href="#i-book"></use></svg></i><span data-i18n="goals.entries"><b>4</b> de 6<br>registros</span></span></div>
+<div class="gl past"><small data-i18n="demo.past">6 de outubro de 2025</small><p class="e" data-i18n="entry.memory.t1">Primeiro dia no emprego novo.</p></div>
+<div class="gl start"><svg aria-hidden="true" class="ico"><use href="#i-pencil"></use></svg><span data-i18n="demo.start">Comece uma história</span></div>
 </div>
-</div>
-</div>
-<span class="float f1"><span class="dot"><svg aria-hidden="true" class="ico"><use href="#i-lock"></use></svg></span><span><span data-i18n="float.private">Só para você</span><small data-i18n="float.privateSub">Privado</small></span></span>
-<span class="float f2"><span class="dot"><svg aria-hidden="true" class="ico"><use href="#i-mic"></use></svg></span><span><span data-i18n="float.transcribed">Transcrito</span><small data-i18n="float.transcribedSub">Sua voz, em texto</small></span></span>
-<span class="float f3"><span class="dot"><svg aria-hidden="true" class="ico"><use href="#i-calendar"></use></svg></span><span><span data-i18n="float.streak">6 dias escritos</span><small data-i18n="float.streakSub">Esta semana</small></span></span>
-</div>
-</div>
-</section>
-<section class="section" id="start" data-was="empezar" style="padding-top:0">
-<div class="wrap">
-<div class="head"><div class="t">
-<span class="eyebrow" data-i18n="modes.eyebrow">Três jeitos de começar</span>
-<h2 data-i18n="modes.title">Do seu jeito: <span class="grad-text">escrito, falado ou lembrado</span></h2>
-</div></div>
-<div class="modes">
-<div aria-label="Três jeitos de começar" class="seg" data-i18n-aria="modes.eyebrow" role="tablist">
-<button aria-controls="panel-write" aria-selected="true" id="tab-write" role="tab"><svg aria-hidden="true" class="ico"><use href="#i-pencil"></use></svg><b data-i18n="modes.write">Escreva</b><span data-i18n="modes.writeText">Páginas que se leem como um livro, com a fonte que você escolher.</span></button>
-<button aria-controls="panel-talk" aria-selected="false" id="tab-talk" role="tab" tabindex="-1"><svg aria-hidden="true" class="ico"><use href="#i-mic"></use></svg><b data-i18n="modes.talk">Fale</b><span data-i18n="modes.talkText">Conte em voz alta: a SofIA transcreve, e você pode ouvir como um podcast.</span></button>
-<button aria-controls="panel-remember" aria-selected="false" id="tab-remember" role="tab" tabindex="-1"><svg aria-hidden="true" class="ico"><use href="#i-history"></use></svg><b data-i18n="modes.remember">Lembre</b><span data-i18n="modes.rememberText">Volte aos seus dias, veja como seu humor muda e perceba o que se repete.</span></button>
-</div>
-<div class="mode-stage">
-<div aria-labelledby="tab-write" class="panel" id="panel-write" role="tabpanel">
-<figure class="shot"><img alt="" data-card="write" decoding="async" loading="lazy" src="/assets/img/cards/pt-BR/write.webp"><figcaption class="sr-only"><span data-i18n="entry.coffee.title">O primeiro café ao ar livre</span>. <span data-i18n="entry.coffee.text">Hoje tomei café da manhã fora pela primeira vez em semanas. Ninguém estava com pressa, e dessa vez nem eu.</span> <span data-i18n="entry.coffee.tags">outono, café</span></figcaption></figure>
-</div>
-<div aria-labelledby="tab-talk" class="panel" hidden="" id="panel-talk" role="tabpanel">
-<figure class="shot"><img alt="" data-card="talk" decoding="async" loading="lazy" src="/assets/img/cards/pt-BR/talk.webp"><figcaption class="sr-only"><span data-i18n="entry.voice.title">Eu falei em voz alta</span>.</figcaption></figure>
-<div class="transcript"><svg aria-hidden="true" class="ico"><use href="#i-text"></use></svg><p><b data-i18n="entry.voice.transcript">Transcrita palavra por palavra</b> <span data-i18n="entry.voice.text">“…e no fim eu falei em voz alta, e soou muito menor do que eu vinha imaginando há semanas.”</span></p></div>
-</div>
-<div aria-labelledby="tab-remember" class="panel" hidden="" id="panel-remember" role="tabpanel">
-<p class="chip on-brand"><svg aria-hidden="true" class="ico"><use href="#i-history"></use></svg><span data-i18n="entry.memory.meta">Um ano atrás, neste mesmo dia</span></p>
-<figure class="shot"><img alt="" data-card="remember" decoding="async" loading="lazy" src="/assets/img/cards/pt-BR/remember.webp"><figcaption class="sr-only"><span data-i18n="entry.memory.t1">Primeiro dia no emprego novo.</span> <span data-i18n="entry.memory.text">Aquele nervoso bom. Na saída fiquei um tempo no banco da praça, sem pressa de voltar.</span></figcaption></figure>
-<div aria-label="Humor do mês" class="mood" data-i18n-aria="entry.memory.moodAria"><span data-i18n="entry.memory.m1">Tranquilo</span><span data-i18n="entry.memory.m2">Grato</span><span data-i18n="entry.memory.m3">Animado</span></div>
 </div>
 </div>
 </div>
 </section>
-<section class="section" id="features" data-was="funciones" style="background:linear-gradient(180deg,transparent,var(--bg-2) 30%,var(--bg-2) 70%,transparent)">
+
+<section class="claim"><div class="wrap"><p data-i18n="claim">Tem dia que pede para ser escrito e dia que pede para ser falado em voz alta. <span class="grad-text">A SofIA organiza o que você vive,</span> guarda tudo e te ajuda a entender.</p></div></section>
+
+<section class="pn lt" id="features" data-was="funciones empezar start">
 <div class="wrap">
-<div class="head">
-<div class="t">
-<span class="eyebrow" data-i18n="pillars.eyebrow">O que cabe na SofIA</span>
-<h2 data-i18n="pillars.title">Um diário que se escreve, <span class="grad-text">se ouve e se entende</span></h2>
-<p data-i18n="pillars.text">Poucos minutos por dia já bastam. O tempo faz o resto.</p>
+<div class="hd rv"><span class="eyebrow" data-i18n="nav.features">Recursos</span><h2 data-i18n="features.title">Do jeito que sair.</h2><p class="sub" data-i18n="features.text">Escrito, falado ou relembrado.</p></div>
+<div class="t3">
+<article class="bt rv">
+<span class="tag"><svg aria-hidden="true" class="ico"><use href="#i-pencil"></use></svg><span data-i18n="modes.write">Escreva</span></span>
+<h3 data-i18n="modes.writeText">Páginas que se leem como um livro, com a fonte que você escolher.</h3>
+<div class="leaf"><p class="t" data-i18n="entry.coffee.title">O primeiro café ao ar livre</p><p class="e"><span data-i18n="entry.coffee.text">Hoje tomei café da manhã fora pela primeira vez em semanas. Ninguém estava com pressa, e dessa vez nem eu.</span><i aria-hidden="true" class="caret"></i></p><p class="e" data-i18n="entry.coffee.more">Fiquei olhando a rua até o café esfriar.</p></div>
+</article>
+<article class="bt night rv">
+<span class="tag"><svg aria-hidden="true" class="ico"><use href="#i-mic"></use></svg><span data-i18n="modes.talk">Fale</span></span>
+<h3 data-i18n="modes.talkText">Conte em voz alta: a SofIA transcreve, e você pode ouvir como um podcast.</h3>
+<div class="talk"><span aria-hidden="true" class="bars"><i style="height:30%"></i><i style="height:55%"></i><i style="height:80%"></i><i style="height:45%"></i><i style="height:95%"></i><i style="height:60%"></i><i style="height:35%"></i><i style="height:75%"></i><i style="height:50%"></i><i style="height:90%"></i><i style="height:40%"></i><i style="height:65%"></i><i style="height:85%"></i><i style="height:30%"></i><i style="height:70%"></i><i style="height:50%"></i><i style="height:95%"></i><i style="height:45%"></i><i style="height:60%"></i><i style="height:80%"></i><i style="height:35%"></i><i style="height:55%"></i><i style="height:75%"></i><i style="height:40%"></i><i style="height:88%"></i><i style="height:52%"></i><i style="height:34%"></i><i style="height:68%"></i><i style="height:92%"></i><i style="height:46%"></i><i style="height:62%"></i><i style="height:38%"></i></span><p class="e" data-i18n="entry.voice.text">“…e no fim eu falei em voz alta, e soou muito menor do que eu vinha imaginando há semanas.”</p></div>
+</article>
+<article class="bt brand-bg rv">
+<span class="tag"><svg aria-hidden="true" class="ico"><use href="#i-history"></use></svg><span data-i18n="modes.remember">Lembre</span></span>
+<h3 data-i18n="modes.rememberText">Volte ao que você escreveu há um ano e veja o quanto mudou.</h3>
+<div class="ch">
+<div class="ch-who"><svg aria-hidden="true" class="face"><use href="#sofia-mark"></use></svg><b>SofIA</b></div>
+<p class="bs"><small data-i18n="demo.past">6 de outubro de 2025</small><span class="e" data-i18n="entry.memory.t1">Primeiro dia no emprego novo.</span></p>
+<p class="bu"><span data-i18n="chat.q">O que você acha do que aconteceu comigo?</span></p>
+<p class="bs"><span data-i18n="chat.a">Você estava com aquele nervoso e foi mesmo assim. O que você diria hoje para aquela Juliana?</span></p>
 </div>
-<div class="ctrl" data-for="car-pillars">
-<button aria-label="Anterior" data-dir="-1" data-i18n-aria="carousel.prev" type="button"><svg aria-hidden="true" class="ico"><use href="#i-left"></use></svg></button>
-<button aria-label="Próximo" data-dir="1" data-i18n-aria="carousel.next" type="button"><svg aria-hidden="true" class="ico"><use href="#i-right"></use></svg></button>
-</div>
-</div>
-<div class="carousel">
-<div aria-label="Seis motivos para usar a SofIA" aria-roledescription="carrusel" class="track" data-i18n-aria="pillars.aria" id="car-pillars" role="region" tabindex="0">
-<article class="feature"><span class="num">01 / 06</span><span class="tile"><svg aria-hidden="true" class="ico"><use href="#i-book"></use></svg></span><h3 data-i18n="p1.title">Seu diário, do seu jeito</h3><p data-i18n="p1.text">Tem dia que pede para ser escrito e dia que pede para ser falado em voz alta.</p><ul><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p1.b1">Páginas que se leem como um livro</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p1.b2">Registros que se ouvem como um podcast</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p1.b3">Sua voz, suas fotos e sua música, tudo num só lugar</span></li></ul></article>
-<article class="feature"><span class="num">02 / 06</span><span class="tile"><svg aria-hidden="true" class="ico"><use href="#i-lock"></use></svg></span><h3 data-i18n="p2.title">Privacidade sob medida</h3><p data-i18n="p2.text">Cada registro escolhe o próprio público, e a palavra final é sempre sua.</p><ul><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p2.b1">Só você, seu círculo, quem te segue ou todo mundo</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p2.b2">Histórias sem assinatura, quando o que importa é o que você conta</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p2.b3">Seu diário trancado a sete chaves com a sua digital ou o seu rosto</span></li></ul></article>
-<article class="feature"><span class="num">03 / 06</span><span class="tile"><svg aria-hidden="true" class="ico"><use href="#i-sparkles"></use></svg></span><h3 data-i18n="p3.title">Uma inteligência que te entende</h3><p data-i18n="p3.text">Te dá aquele empurrãozinho quando a página está em branco, te escuta quando você prefere falar e te ajuda a entender o que está por trás das suas palavras.</p><ul><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p3.b1">Dê nome ao que você sente</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p3.b2">Perceba o que se repete nos seus dias</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p3.b3">Olhe para a sua história com outros olhos</span></li></ul></article>
-<article class="feature"><span class="num">04 / 06</span><span class="tile"><svg aria-hidden="true" class="ico"><use href="#i-world"></use></svg></span><h3 data-i18n="p4.title">Histórias que inspiram</h3><p data-i18n="p4.text">Por trás de cada diário existe uma pessoa. Uma rede feita para ser lida com calma.</p><ul><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p4.b1">Descubra histórias de acordo com o que te interessa</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p4.b2">Conheça gente que está pertinho de você</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p4.b3">Compartilhe o que quiser para fazer companhia a alguém</span></li></ul></article>
-<article class="feature"><span class="num">05 / 06</span><span class="tile"><svg aria-hidden="true" class="ico"><use href="#i-seedling"></use></svg></span><h3 data-i18n="p5.title">Pensado para o seu bem-estar</h3><p data-i18n="p5.text">Contar o que acontece ajuda a entender, e entender ajuda a se cuidar.</p><ul><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p5.b1">Acompanhe como o seu humor evolui</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p5.b2">Pequenos check-ins de bem-estar, no seu ritmo</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p5.b3">Integrado ao app de saúde do seu celular</span></li></ul></article>
-<article class="feature"><span class="num">06 / 06</span><span class="tile"><svg aria-hidden="true" class="ico"><use href="#i-calendar"></use></svg></span><h3 data-i18n="p6.title">Uma rotina que pega</h3><p data-i18n="p6.text">Poucos minutos por dia já bastam; o tempo faz o resto.</p><ul><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p6.b1">Metas do seu jeito e lembretes na hora certa</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p6.b2">Seus dias escritos, num piscar de olhos</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p6.b3">Escreva rapidinho pela tela inicial ou com um pensamento rápido</span></li></ul></article>
-</div>
-<div class="dots" data-for="car-pillars"></div>
+</article>
 </div>
 </div>
 </section>
-<section class="section" id="privacy" data-was="privacidad">
+
+<section class="pn dk" id="privacy" data-was="privacidad">
 <div class="wrap">
-<div class="head"><div class="t">
-<span class="eyebrow" data-i18n="privacy.eyebrow">Privacidade sob medida</span>
-<h2 data-i18n="privacy.title">Cada registro escolhe <span class="grad-text">o próprio público</span></h2>
-<p data-i18n="privacy.text">Você define o limite e muda quando quiser.</p>
-</div></div>
-<div class="bento">
-<div class="cell c-aud">
+<div class="hd rv"><span class="eyebrow" data-i18n="nav.privacy">Privacidade</span><h2 data-i18n="privacy.title">Cada registro escolhe <span class="grad-text">o próprio público</span></h2><p class="sub" data-i18n="privacy.text">Você define o limite e muda quando quiser.</p></div>
+<div class="aud">
+<div aria-live="polite" class="who rv">
+<span class="k" data-i18n="privacy.whoReads">Quem lê</span>
+<b data-i18n="aud.1.who" id="aud-who">As pessoas do seu círculo</b>
+<p data-i18n="aud.1.text" id="aud-text">Só quem você colocou nesse círculo. O resto nem sabe que ele existe.</p>
+<div class="avatars" data-n="1" id="aud-avatars"><span data-i18n="aud.you">Você</span><i></i><i></i><i></i><i></i><i></i><em data-i18n="aud.1.more" id="aud-more">3 pessoas</em></div>
+<span class="chip" id="aud-chip"><svg aria-hidden="true" class="ico"><use href="#i-heart-users"></use></svg><span data-i18n="aud.1.chip">Seu círculo</span></span>
+</div>
+<div class="orbits-box rv">
+<div aria-hidden="true" class="orbits" data-n="1" id="aud-orbits">
+<span class="rg r3"><em data-i18n="aud.3.label">Todos</em></span><span class="rg r2"><em data-i18n="aud.2.label">Quem te segue</em></span><span class="rg r1"><em data-i18n="aud.1.label">Seu círculo</em></span>
+<span class="dots l3"><i style="left:97.0%;top:67.1%"></i><i style="left:6.7%;top:75.0%"></i><i style="left:9.0%;top:21.3%"></i><i style="left:88.3%;top:17.9%"></i><i style="left:75.0%;top:93.3%"></i><i style="left:28.9%;top:95.3%"></i><i style="left:25.0%;top:6.7%"></i><i style="left:98.3%;top:37.1%"></i></span><span class="dots l2"><i style="left:79.5%;top:70.6%"></i><i style="left:43.7%;top:85.5%"></i><i style="left:15.2%;top:59.3%"></i><i style="left:24.5%;top:24.5%"></i><i style="left:75.5%;top:24.5%"></i></span><span class="dots l1"><i style="left:69.1%;top:61.0%"></i><i style="left:30.9%;top:61.0%"></i><i style="left:32.0%;top:37.4%"></i></span>
+<span class="core" data-i18n="aud.you">Você</span>
+</div>
 <div aria-label="Escolha quem lê este registro" class="aud-picker" data-i18n-aria="privacy.pickerAria" role="group">
-<button aria-pressed="true" data-aud="0" type="button"><svg aria-hidden="true" class="ico"><use href="#i-lock"></use></svg><span data-i18n="aud.0.label">Só você</span></button>
-<button aria-pressed="false" data-aud="1" type="button"><svg aria-hidden="true" class="ico"><use href="#i-heart-users"></use></svg><span data-i18n="aud.1.label">Seu círculo</span></button>
+<button aria-pressed="false" data-aud="0" type="button"><svg aria-hidden="true" class="ico"><use href="#i-lock"></use></svg><span data-i18n="aud.0.label">Só você</span></button>
+<button aria-pressed="true" data-aud="1" type="button"><svg aria-hidden="true" class="ico"><use href="#i-heart-users"></use></svg><span data-i18n="aud.1.label">Seu círculo</span></button>
 <button aria-pressed="false" data-aud="2" type="button"><svg aria-hidden="true" class="ico"><use href="#i-users"></use></svg><span data-i18n="aud.2.label">Quem te segue</span></button>
 <button aria-pressed="false" data-aud="3" type="button"><svg aria-hidden="true" class="ico"><use href="#i-world"></use></svg><span data-i18n="aud.3.label">Todos</span></button>
 </div>
-<div class="aud-view">
-<div class="aud-card">
-<span class="chip" id="aud-chip"><svg aria-hidden="true" class="ico"><use href="#i-lock"></use></svg><span data-i18n="aud.0.chip">Só para você</span></span>
-<figure class="shot"><img alt="" data-card="audience" decoding="async" loading="lazy" src="/assets/img/cards/pt-BR/audience.webp"><figcaption class="sr-only"><span data-i18n="privacy.entryTitle">O que eu ainda não contei para ninguém</span>. <span data-i18n="privacy.entryText">Tem coisa que eu preciso entender primeiro.</span></figcaption></figure>
-</div>
-<div aria-live="polite" class="who-sees">
-<b data-i18n="privacy.whoReads">Quem lê</b>
-<div class="avatars" id="aud-avatars"><i></i><em data-i18n="aud.0.who">Só você</em></div>
-<p data-i18n="aud.0.text" id="aud-text">Ninguém mais vê. Nem aparece no seu perfil.</p>
 </div>
 </div>
-</div>
-<div class="cell c-1"><span class="ic"><svg aria-hidden="true" class="ico"><use href="#i-mask"></use></svg></span><h3 data-i18n="privacy.anonTitle">Sem assinatura</h3><p data-i18n="privacy.anonText">Publique de forma anônima quando o que importa é o que você conta.</p></div>
-<div class="cell c-2"><span class="ic"><svg aria-hidden="true" class="ico"><use href="#i-clock"></use></svg></span><h3 data-i18n="privacy.schedTitle">Agendado</h3><p data-i18n="privacy.schedText">Registros que esperam a hora certa para serem lidos.</p></div>
-<div class="cell c-3 c-dark"><span class="ic"><svg aria-hidden="true" class="ico"><use href="#i-faceid"></use></svg></span><h3 data-i18n="privacy.lockTitle">A sete chaves</h3><p data-i18n="privacy.lockText">Abra seu diário com a sua digital ou o seu rosto.</p></div>
-<div class="cell c-4"><span class="ic"><svg aria-hidden="true" class="ico"><use href="#i-download"></use></svg></span><h3 data-i18n="privacy.exportTitle">Leve com você</h3><p data-i18n="privacy.exportText">Exporte seu diário quando quiser.</p><div class="fmt"><span>HTML</span><span data-i18n="privacy.formatText">Texto</span><span>Markdown</span></div></div>
-<div class="cell c-5"><span class="ic"><svg aria-hidden="true" class="ico"><use href="#i-trash"></use></svg></span><h3 data-i18n="privacy.deleteTitle">E vai embora com você</h3><p data-i18n="privacy.deleteText">Se você excluir sua conta, seu diário vai junto. <a href="/pt/delete-account">Como funciona</a></p></div>
+<div class="q4 rv">
+<div class="op"><span class="ib"><svg aria-hidden="true" class="ico"><use href="#i-mask"></use></svg></span><h3 data-i18n="privacy.anonTitle">Sem assinatura</h3><p data-i18n="privacy.anonText">Publique de forma anônima quando o que importa é o que você conta.</p></div>
+<div class="op"><span class="ib"><svg aria-hidden="true" class="ico"><use href="#i-clock"></use></svg></span><h3 data-i18n="privacy.schedTitle">Agendado</h3><p data-i18n="privacy.schedText">Registros que esperam a hora certa para serem lidos.</p></div>
+<div class="op"><span class="ib"><svg aria-hidden="true" class="ico"><use href="#i-faceid"></use></svg></span><h3 data-i18n="privacy.lockTitle">A sete chaves</h3><p data-i18n="privacy.lockText">Abra seu diário com a sua digital ou o seu rosto.</p></div>
+<div class="op"><span class="ib"><svg aria-hidden="true" class="ico"><use href="#i-users"></use></svg></span><h3 data-i18n="privacy.privTitle">Diário privado</h3><p data-i18n="privacy.privText">Dá para deixar o diário inteiro privado: só lê quem você aceita.</p></div>
 </div>
 </div>
 </section>
-<section class="section" id="moments" data-was="momentos" style="padding-top:0">
+
+<section class="wall-box" id="moments" data-was="momentos">
+<div class="wrap"><div class="hd rv"><span class="eyebrow" data-i18n="moments.eyebrow">Comunidade</span><h2 data-i18n="moments.title">Uma rede para <span class="grad-text">ler com calma</span></h2><p class="sub" data-i18n="moments.text">Por trás de cada diário existe uma pessoa.</p></div></div>
+<div class="wall" id="wall" role="region" tabindex="0" aria-label="Registros de exemplo." data-i18n-aria="moments.sample">
+<div class="wall-set">
+<div class="wc"><div class="tl a"><figure class="shot"><img alt="" data-card="m1" decoding="async" loading="lazy" src="/assets/img/cards/pt-BR/m1.webp"><figcaption class="sr-only"><span data-i18n="m1.who">Juliana · Curitiba</span>. <span data-i18n="m1.title">Voltar a caminhar</span>. <span data-i18n="m1.text">Cinco quilômetros, devagar, sem olhar o relógio. Tinha esquecido como isso faz bem. Obrigada por insistir, @rafael.florianopolis.</span></figcaption></figure></div></div>
+<div class="wc"><div class="tl b"><figure class="shot"><img alt="" data-card="m2" decoding="async" loading="lazy" src="/assets/img/cards/pt-BR/m2.webp"><figcaption class="sr-only"><span data-i18n="m2.who">Sem assinatura</span>. <span data-i18n="m2.title">Hoje pedi ajuda pela primeira vez</span>.</figcaption></figure></div><div class="tl c"><figure class="shot"><img alt="" data-card="m3" decoding="async" loading="lazy" src="/assets/img/cards/pt-BR/m3.webp"><figcaption class="sr-only"><span data-i18n="m3.who">Rafael · Florianópolis</span>. <span data-i18n="m3.text">O primeiro dia da minha filha na escola.</span></figcaption></figure></div></div>
+<div class="wc"><div class="tl c"><figure class="shot"><img alt="" data-card="m6" decoding="async" loading="lazy" src="/assets/img/cards/pt-BR/m6.webp"><figcaption class="sr-only"><span data-i18n="m3.who">Rafael · Florianópolis</span>. <span data-i18n="m6.title">A primeira neve</span>. <span data-i18n="m6.text">Subimos só para ver a neve cair. Duas horas de carro por dez minutos de silêncio.</span></figcaption></figure></div></div>
+<div class="wc"><div class="tl a"><figure class="shot"><img alt="" data-card="m4" decoding="async" loading="lazy" src="/assets/img/cards/pt-BR/m4.webp"><figcaption class="sr-only"><span data-i18n="m4.who">Ana · Belo Horizonte</span>. <span data-i18n="m4.title">As cartas da minha avó</span>. <span data-i18n="m4.text">Ela guardava todas amarradas com um barbante. Hoje li em voz alta, para que não se percam.</span></figcaption></figure></div></div>
+<div class="wc"><div class="tl b"><figure class="shot"><img alt="" data-card="m5" decoding="async" loading="lazy" src="/assets/img/cards/pt-BR/m5.webp"><figcaption class="sr-only"><span data-i18n="m5.who">Thiago · Porto Alegre</span>. <span data-i18n="m5.title">Anoto para o dia em que eu duvidar</span>. <span data-i18n="m5.text">Eu disse não a um projeto que não me deixava dormir. Ninguém ficou bravo.</span></figcaption></figure></div></div>
+<div class="wc"><div class="tl c"><figure class="shot"><img alt="" data-card="m7" decoding="async" loading="lazy" src="/assets/img/cards/pt-BR/m7.webp"><figcaption class="sr-only"><span data-i18n="m1.who">Juliana · Curitiba</span>. <span data-i18n="entry.coffee.title">O primeiro café ao ar livre</span>. <span data-i18n="entry.coffee.text">Hoje tomei café da manhã fora pela primeira vez em semanas. Ninguém estava com pressa, e dessa vez nem eu.</span></figcaption></figure></div></div>
+</div>
+</div>
+<p class="sample"><span data-i18n="moments.sample">Registros de exemplo.</span> <button hidden id="wall-stop" type="button"><span data-i18n="carousel.pause">Parar o movimento</span><span data-i18n="carousel.play" hidden>Retomar o movimento</span></button></p>
+</section>
+
+<section class="pn vi" id="ai" data-was="ia">
 <div class="wrap">
-<div class="head">
-<div class="t">
-<span class="eyebrow" data-i18n="moments.eyebrow">Histórias que inspiram</span>
-<h2 data-i18n="moments.title">Uma rede para <span class="grad-text">ler com calma</span></h2>
-<p class="sample" data-i18n="moments.sample">Registros de exemplo.</p>
+<div class="hd rv"><span class="eyebrow" data-i18n="nav.ai">Inteligência</span><h2 data-i18n="ai.title">Ajuda você a <span class="grad-text">entender o que sente</span></h2><p class="sub" data-i18n="ai.text">A voz e o entendimento continuam sendo seus.</p></div>
+<div class="q3 rv">
+<article>
+<div class="ch">
+<div class="ch-who"><svg aria-hidden="true" class="face"><use href="#sofia-mark"></use></svg><b>SofIA</b></div>
+<p class="bu"><span data-i18n="c1.1">Hoje tomei café da manhã ao ar livre.</span></p>
+<p class="bs"><span data-i18n="c1.2">O que dava para ver da mesa?</span></p>
+<p class="bu"><span data-i18n="c1.3">A rua, e ninguém com pressa.</span></p>
+<p class="bs"><span data-i18n="c1.4">Dá para continuar por aí. E você, estava com pressa?</span></p>
+<div aria-hidden="true" class="gl cm"><span data-i18n="chat.write">Escreva para a SofIA…</span><i><svg aria-hidden="true" class="ico"><use href="#i-up"></use></svg></i></div>
 </div>
-<div class="ctrl" data-for="car-moments">
-<button aria-label="Anterior" data-dir="-1" data-i18n-aria="carousel.prev" type="button"><svg aria-hidden="true" class="ico"><use href="#i-left"></use></svg></button>
-<button aria-label="Próximo" data-dir="1" data-i18n-aria="carousel.next" type="button"><svg aria-hidden="true" class="ico"><use href="#i-right"></use></svg></button>
+<div class="ai-t"><h3 data-i18n="ai.s1.title">A página em branco, resolvida</h3><p data-i18n="ai.s1.text">Sugere ideias para você escrever, a partir do que você lê ou com perguntas simples.</p></div>
+</article>
+<article>
+<div class="ch">
+<div class="ch-who"><svg aria-hidden="true" class="face"><use href="#sofia-mark"></use></svg><b>SofIA</b></div>
+<p class="bu note"><svg aria-hidden="true" class="ico"><use href="#i-mic"></use></svg><span aria-hidden="true" class="bars small"><i style="height:30%"></i><i style="height:55%"></i><i style="height:80%"></i><i style="height:45%"></i><i style="height:95%"></i><i style="height:60%"></i><i style="height:35%"></i><i style="height:75%"></i><i style="height:50%"></i><i style="height:90%"></i><i style="height:40%"></i><i style="height:65%"></i><i style="height:85%"></i><i style="height:30%"></i><i style="height:70%"></i><i style="height:50%"></i><i style="height:95%"></i><i style="height:45%"></i><i style="height:60%"></i><i style="height:80%"></i><i style="height:35%"></i><i style="height:55%"></i><i style="height:75%"></i><i style="height:40%"></i><i style="height:88%"></i><i style="height:52%"></i><i style="height:34%"></i><i style="height:68%"></i><i style="height:92%"></i><i style="height:46%"></i><i style="height:62%"></i><i style="height:38%"></i></span><span>1:42</span></p>
+<p class="bs"><small data-i18n="entry.voice.transcript">Transcrita palavra por palavra</small><span class="e" data-i18n="entry.voice.text">“…e no fim eu falei em voz alta, e soou muito menor do que eu vinha imaginando há semanas.”</span></p>
+<p class="bu"><span data-i18n="c2.q">O que mudou quando eu falei?</span></p>
+<p class="bs"><span data-i18n="c2.a">Parou de dar voltas: semanas pensando couberam em uma frase.</span></p>
+<div aria-hidden="true" class="gl cm"><span data-i18n="chat.write">Escreva para a SofIA…</span><i><svg aria-hidden="true" class="ico"><use href="#i-up"></use></svg></i></div>
 </div>
+<div class="ai-t"><h3 data-i18n="ai.s2.title">Ela te escuta</h3><p data-i18n="ai.s2.text">Grave sua voz ou um vídeo: a SofIA transcreve e coloca legendas.</p></div>
+</article>
+<article>
+<div class="ch">
+<div class="ch-who"><svg aria-hidden="true" class="face"><use href="#sofia-mark"></use></svg><b>SofIA</b></div>
+<p class="bu"><span data-i18n="c3.1">O que dá para perceber no que escrevi hoje?</span></p>
+<p class="bs"><span data-i18n="c3.2">Mais nervosismo do que cansaço: o emprego novo aparece três vezes.</span></p>
+<p class="bu"><span data-i18n="c3.3">Eu não tinha percebido.</span></p>
+<p class="bs"><span data-i18n="c3.4">Você também diz que dormiu melhor. O que foi diferente esta semana?</span></p>
+<div aria-hidden="true" class="gl cm"><span data-i18n="chat.write">Escreva para a SofIA…</span><i><svg aria-hidden="true" class="ico"><use href="#i-up"></use></svg></i></div>
 </div>
-<div class="carousel">
-<div aria-label="Registros de exemplo." aria-roledescription="carrusel" class="track" data-i18n-aria="moments.sample" id="car-moments" role="region" tabindex="0">
-<div class="moment"><figure class="shot"><img alt="" data-card="m1" decoding="async" loading="lazy" src="/assets/img/cards/pt-BR/m1.webp"><figcaption class="sr-only"><span data-i18n="m1.who">Juliana · Curitiba</span>. <span data-i18n="m1.when">Há 2 h</span>. <span data-i18n="m1.title">Voltar a correr</span>. <span data-i18n="m1.text">Cinco quilômetros, devagar, sem olhar o relógio. Tinha esquecido como isso faz bem.</span></figcaption></figure><span class="chip"><svg aria-hidden="true" class="ico"><use href="#i-world"></use></svg><span data-i18n="aud.3.chip">Para todos</span></span></div>
-<div class="moment b"><figure class="shot"><img alt="" data-card="m2" decoding="async" loading="lazy" src="/assets/img/cards/pt-BR/m2.webp"><figcaption class="sr-only"><span data-i18n="m2.who">Sem assinatura</span>. <span data-i18n="m2.when">Ontem</span>. <span data-i18n="m2.text">Hoje pedi ajuda pela primeira vez. Foi mais fácil do que eu imaginava.</span></figcaption></figure><span class="chip"><svg aria-hidden="true" class="ico"><use href="#i-mask"></use></svg><span data-i18n="m2.chip">Anônimo</span></span></div>
-<div class="moment c"><figure class="shot"><img alt="" data-card="m3" decoding="async" loading="lazy" src="/assets/img/cards/pt-BR/m3.webp"><figcaption class="sr-only"><span data-i18n="m3.who">Rafael · Recife</span>. <span data-i18n="m3.date">Hoje de manhã</span>. <span data-i18n="m3.text">O primeiro dia da minha filha na escola.</span></figcaption></figure><span class="chip"><svg aria-hidden="true" class="ico"><use href="#i-users"></use></svg><span data-i18n="aud.2.chip">Seguidores</span></span></div>
-<div class="moment"><figure class="shot"><img alt="" data-card="m4" decoding="async" loading="lazy" src="/assets/img/cards/pt-BR/m4.webp"><figcaption class="sr-only"><span data-i18n="m4.who">Ana · Belo Horizonte</span>. <span data-i18n="m4.when">Domingo</span>. <span data-i18n="m4.title">A receita da minha avó</span>. <span data-i18n="m4.text">Fiz pela primeira vez sem ligar pra ela. Ficou quase igual.</span> <span data-i18n="m4.tags">família, cozinha</span></figcaption></figure><span class="chip"><svg aria-hidden="true" class="ico"><use href="#i-world"></use></svg><span data-i18n="aud.3.chip">Para todos</span></span></div>
-<div class="moment b"><figure class="shot"><img alt="" data-card="m5" decoding="async" loading="lazy" src="/assets/img/cards/pt-BR/m5.webp"><figcaption class="sr-only"><span data-i18n="m5.who">Thiago · Porto Alegre</span>. <span data-i18n="m5.date">Hoje</span>. <span data-i18n="m5.text">Deixo anotado para o dia em que eu duvidar: hoje deu certo.</span></figcaption></figure><span class="chip"><svg aria-hidden="true" class="ico"><use href="#i-users"></use></svg><span data-i18n="aud.2.chip">Seguidores</span></span></div>
+<div class="ai-t"><h3 data-i18n="ai.s3.title">O que está por trás</h3><p data-i18n="ai.s3.text">Dê nome ao que você sente e perceba o que se repete nos seus dias.</p></div>
+</article>
 </div>
-<div class="dots" data-for="car-moments"></div>
-</div>
+<p class="sample" data-i18n="chat.sample">Conversas de exemplo.</p>
 </div>
 </section>
-<section class="section" id="ai" data-was="ia" style="padding-top:0">
+
+<section class="pn lt" id="wellbeing">
 <div class="wrap">
-<div class="ai">
-<div class="head"><div class="t">
-<span class="eyebrow" data-i18n="ai.eyebrow">Uma inteligência que te entende</span>
-<h2 data-i18n="ai.title">Ajuda você a <span class="grad-text">entender o que sente</span></h2>
-<p data-i18n="ai.text">A voz e o entendimento continuam sendo seus.</p>
-</div></div>
-<div class="ai-steps">
-<div class="ai-step"><span class="k" data-i18n="ai.s1.k">Para começar</span><h3 data-i18n="ai.s1.title">A página em branco, resolvida</h3><p data-i18n="ai.s1.text">Sugere ideias para você escrever, a partir do que você lê ou com perguntas simples.</p><div class="chips"><span data-i18n="ai.s1.c1">Ideias</span><span data-i18n="ai.s1.c2">Perguntas</span><span data-i18n="ai.s1.c3">Pensamentos rápidos</span></div></div>
-<div class="ai-step"><span class="k" data-i18n="ai.s2.k">Para contar</span><h3 data-i18n="ai.s2.title">Ela te escuta</h3><p data-i18n="ai.s2.text">Grave sua voz ou um vídeo: a SofIA transcreve e coloca legendas.</p><div class="chips"><span data-i18n="ai.s2.c1">Fala</span><span data-i18n="ai.s2.c2">Transcrição</span><span data-i18n="ai.s2.c3">Legendas</span></div></div>
-<div class="ai-step"><span class="k" data-i18n="ai.s3.k">Para entender</span><h3 data-i18n="ai.s3.title">O que está por trás</h3><p data-i18n="ai.s3.text">Dê nome ao que você sente e perceba o que se repete nos seus dias.</p><div class="chips"><span data-i18n="ai.s3.c1">Resumo</span><span data-i18n="ai.s3.c2">Temas</span><span data-i18n="ai.s3.c3">Humor</span></div></div>
-</div>
-</div>
-</div>
-</section>
-<section class="section" id="questions" data-was="preguntas" style="padding-top:0">
-<div class="wrap">
-<div class="head"><div class="t">
-<span class="eyebrow" data-i18n="faq.eyebrow">Perguntas</span>
-<h2 data-i18n="faq.title">O que <span class="grad-text">mais nos perguntam</span></h2>
-</div></div>
-<div class="faq">
-<details open=""><summary data-i18n="faq.q1">Quanto custa?</summary><div class="ans"><p data-i18n="faq.a1">Nada. A SofIA é gratuita e se mantém com anúncios, sempre identificados como publicidade: o diário, a rede e uma cota de inteligência artificial não custam nada. Para mais IA, ou para usar a SofIA sem anúncios, existem a SofIA Plus, Pro e Max, assinaturas mensais que podem ser canceladas a qualquer momento. Se os anúncios se adaptam aos seus interesses é definido em <span class="app-label" lang="es">Ajustes › Privacidad › Anuncios personalizados</span>. O que você escreve, seus interesses e seus dados de bem-estar nunca vão parar em um anúncio.</p></div></details>
-<details><summary data-i18n="faq.q2">Quem pode ler o que eu escrevo?</summary><div class="ans"><p data-i18n="faq.a2">Cada registro escolhe seu público: só você, seu círculo, quem te segue ou todo mundo. Também é possível publicar sem assinatura, agendar um registro para mais tarde e deixar o diário inteiro privado.</p></div></details>
-<details><summary data-i18n="faq.q3">O que a inteligência artificial faz com meus registros?</summary><div class="ans"><p data-i18n="faq.a3">Transcreve seus áudios, resume e organiza seus registros e ajuda a perceber o que se repete. Funciona nos servidores da SofIA e, em parte, no próprio aparelho. Seu diário nunca é usado para treinar modelos. Os detalhes estão no <a href="/ai">Consentimento de IA</a>.</p></div></details>
-<details><summary data-i18n="faq.q4">Em quais idiomas está o app?</summary><div class="ans"><p data-i18n="faq.a4">Hoje o app está em espanhol, e cada registro pode ser escrito em qualquer idioma. Os outros idiomas estão em preparação.</p></div></details>
-<details><summary data-i18n="faq.q5">Posso levar meu diário comigo ou apagá-lo?</summary><div class="ans"><p data-i18n="faq.a5">Sim, as duas coisas, a qualquer momento. Está tudo explicado em <a href="/pt/help">Ajuda</a> e em <a href="/pt/delete-account">Excluir sua conta</a>.</p></div></details>
+<div class="hd rv"><span class="eyebrow" data-i18n="well.eyebrow">Bem-estar</span><h2 data-i18n="well.title">Poucos minutos por dia já bastam.</h2><p class="sub" data-i18n="well.text">O tempo faz o resto.</p></div>
+<div class="bn">
+<article class="bt s4 rv"><h3 class="big" data-i18n="p5.title">Pensado para o seu bem-estar</h3><p><span data-i18n="p5.text">Contar o que acontece ajuda a entender, e entender ajuda a se cuidar.</span> <span data-i18n="well.check">Acompanhe como o seu humor evolui, com pequenos check-ins no seu ritmo.</span></p>
+<svg aria-hidden="true" class="mood-line" viewBox="0 12 640 126"><defs><linearGradient id="ml" x1="0" x2="1"><stop offset="0" stop-color="#3B7BFF"/><stop offset="1" stop-color="#8E6BFF"/></linearGradient></defs><path d="M8 128C70 118 96 60 150 72S232 132 290 110S380 36 436 46S530 96 580 62S620 30 632 26" fill="none" stroke="url(#ml)" stroke-width="7" stroke-linecap="round" stroke-dasharray="800"/><circle cx="290" cy="110" r="8" fill="#3B7BFF"/><circle class="pu" cx="436" cy="46" r="20" fill="#F2A93B" opacity=".28"/><circle cx="436" cy="46" r="10" fill="#F2A93B"/></svg></article>
+<article class="bt s2 brand-bg rv"><h3 class="big" data-i18n="p6.title">Uma rotina que pega</h3><p class="six" data-i18n="week.of"><b>6</b> de 7 dias</p><div aria-hidden="true" class="week"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="now"></i></div><p data-i18n="p6.b1">Metas do seu jeito e lembretes na hora certa</p></article>
+<article class="bt s2 sky-bg rv"><h3 data-i18n="goals.title">Metas do mês</h3><p data-i18n="goals.text">Sequência, minutos e registros, do jeito que você quiser.</p><div class="goals"><span><i class="ring" style="--p:86"><svg aria-hidden="true" class="ico"><use href="#i-flame"></use></svg></i><span data-i18n="goals.streak"><b>6</b> de 7<br>dias seguidos</span></span><span><i class="ring" style="--p:70"><svg aria-hidden="true" class="ico"><use href="#i-clock"></use></svg></i><span data-i18n="goals.minutes"><b>42</b> de 60<br>minutos</span></span><span><i class="ring" style="--p:67"><svg aria-hidden="true" class="ico"><use href="#i-book"></use></svg></i><span data-i18n="goals.entries"><b>4</b> de 6<br>registros</span></span></div></article>
+<article class="bt s2 night rv"><h3 data-i18n="repeat.title">O que se repete</h3><p data-i18n="repeat.text">Os temas que voltam nos seus registros, à vista.</p><div class="topics"><span data-i18n="repeat.t1">emprego novo</span><span data-i18n="repeat.t2">caminhar</span><span data-i18n="repeat.t3">café</span><span data-i18n="repeat.t4">primavera</span></div></article>
+<article class="bt s2 lilac-bg rv"><h3 data-i18n="check.title">Check-ins no seu ritmo</h3><p data-i18n="check.text">Pequenos check-ins de humor, quando for bom para você.</p><div class="ask"><b data-i18n="check.ask">Como você está hoje?</b><div aria-hidden="true" class="scale"><i></i><i></i><i></i><i></i><i></i></div><div class="moods"><span data-i18n="entry.memory.m1">Tranquilo</span><span data-i18n="entry.memory.m2">Grato</span><span data-i18n="entry.memory.m3">Animado</span></div></div></article>
+<article class="bt s2 rv"><span class="ib"><svg aria-hidden="true" class="ico"><use href="#i-lock"></use></svg></span><h3 data-i18n="privacy.lockTitle">A sete chaves</h3><p data-i18n="well.lockText">Bloqueie seu diário com a sua digital ou o seu rosto: ele só abre com você.</p></article>
+<article class="bt s2 rv"><span class="ib"><svg aria-hidden="true" class="ico"><use href="#i-download"></use></svg></span><h3 data-i18n="privacy.exportTitle">Leve com você</h3><p data-i18n="privacy.exportText">Exporte seu diário quando quiser, em HTML, texto ou Markdown.</p></article>
+<article class="bt s2 rv"><span class="ib"><svg aria-hidden="true" class="ico"><use href="#i-trash"></use></svg></span><h3 data-i18n="privacy.deleteTitle">E vai embora com você</h3><p data-i18n="privacy.deleteText">Se você excluir sua conta, seu diário vai junto. <a href="/pt/delete-account">Como funciona</a></p></article>
 </div>
 </div>
 </section>
-<section aria-labelledby="cta-title" class="wrap">
-<div class="cta">
-<svg aria-hidden="true" class="star-deco" viewbox="0 0 24 24"><use href="#i-star"></use></svg>
-<div>
-<h2 data-i18n="cta.title" id="cta-title">Sua história em alto e bom som.</h2>
-<p data-i18n="cta.health">A SofIA te acompanha e complementa, sem substituir, a ajuda de um profissional de saúde.</p>
-</div>
+
+<section aria-labelledby="cta-title" class="pn ob">
+<div aria-hidden="true" class="cta-sky"><span class="rings c"><i></i><i></i></span><svg aria-hidden="true" class="sp" style="left:18%;top:22%;width:22px;color:#fff" viewBox="0 0 24 24"><use href="#i-star"></use></svg><svg aria-hidden="true" class="sp" style="right:20%;top:60%;width:16px;color:#fff;animation-delay:-2.4s" viewBox="0 0 24 24"><use href="#i-star"></use></svg><svg aria-hidden="true" class="sp" style="right:27%;top:18%;width:12px;color:#FFB3D1;animation-delay:-3.6s" viewBox="0 0 24 24"><use href="#i-star"></use></svg></div>
+<div class="wrap cta-in">
+<svg aria-hidden="true" class="app-mark"><use href="#sofia-mark"></use></svg>
+<h2 data-i18n="hero.title" id="cta-title"><span class="grad-text">Sua história</span> em alto e bom som.</h2>
 <div class="stores">
 <span aria-disabled="true" class="store"><svg aria-hidden="true" class="ico"><use href="#i-apple"></use></svg><span><small data-i18n="store.soon">Em breve na</small><b>App Store</b></span></span>
 <span aria-disabled="true" class="store"><svg aria-hidden="true" class="ico"><use href="#i-play"></use></svg><span><small data-i18n="store.soon">Em breve na</small><b>Google Play</b></span></span>
 </div>
+<p data-i18n="cta.health">A SofIA te acompanha e complementa, sem substituir, a ajuda de um profissional de saúde.</p>
 </div>
 </section>
 
@@ -317,15 +325,17 @@
 <div class="about">
 <a class="brand" href="/pt/"><svg aria-hidden="true"><use href="#sofia-mark"></use></svg><span>SofIA</span></a>
 <p class="slogan"><span class="grad-text" data-i18n="cta.title">Sua história em alto e bom som.</span></p>
+<ul><li><a href="mailto:hello@sofia.ismx.app">hello@sofia.ismx.app</a></li><li><a href="mailto:legal@sofia.ismx.app">legal@sofia.ismx.app</a></li></ul>
 </div>
-<div><h4>SofIA</h4><ul><li><a data-i18n="nav.features" href="/pt/#features">Recursos</a></li><li><a data-i18n="nav.privacy" href="/pt/#privacy">Privacidade</a></li><li><a data-i18n="nav.faq" href="/pt/faq">Perguntas</a></li><li><a data-i18n="nav.help" href="/pt/help">Ajuda</a></li><li><a data-i18n="foot.delete" href="/pt/delete-account">Excluir a conta</a></li></ul></div>
-<div><h4 data-i18n="legal.eyebrow">Jurídico</h4><ul><li><a data-i18n="foot.documents" href="/documents/" hreflang="es">Todos os documentos</a></li><li><a data-i18n="foot.privacy" href="/pt/privacy">Política de privacidade</a></li><li><a data-i18n="foot.terms" href="/terms" hreflang="es">Termos</a></li><li><a data-i18n="foot.subscription" href="/pt/subscription" hreflang="pt">Condições da assinatura</a></li><li><a data-i18n="foot.rules" href="/guidelines" hreflang="es">Diretrizes da comunidade</a></li><li><a data-i18n="foot.ai" href="/ai" hreflang="es">Consentimento de IA</a></li><li><a data-i18n="foot.cookies" href="/cookies" hreflang="es">Cookies</a></li><li><a data-i18n="foot.consent-journal" href="/pt/consent-journal" hreflang="pt">Consentimento do diário</a></li><li><a data-i18n="foot.consent-health" href="/pt/consent-health" hreflang="pt">Consentimento de saúde</a></li><li><a data-i18n="foot.guardian" href="/pt/guardian" hreflang="pt">Declaração do responsável legal</a></li><li><a data-i18n="foot.crisis" href="/pt/crisis" hreflang="pt">Protocolo de crise</a></li><li><a data-i18n="foot.licenses" href="/licenses" hreflang="es">Licenças de código aberto</a></li><li><a data-i18n="legal.title" href="/legal" hreflang="es">Aviso legal</a></li><li><a data-i18n="foot.authorities" href="/en/authorities" hreflang="en">Guia para autoridades</a></li></ul></div>
-<div><h4 data-i18n="foot.contact">Contato</h4><ul><li><a href="mailto:hello@sofia.ismx.app">hello@sofia.ismx.app</a></li><li><a href="mailto:legal@sofia.ismx.app">legal@sofia.ismx.app</a></li></ul><h4 data-i18n="nav.language" style="margin-top:22px">Idioma</h4><nav class="foot-lang" aria-label="Idioma"><a href="/" hreflang="es" lang="es">Español</a><a href="/en/" hreflang="en" lang="en">English</a><a href="/ca/" hreflang="ca" lang="ca">Català</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/pt/" hreflang="pt" lang="pt-BR" aria-current="page">Português</a><a href="/de/" hreflang="de" lang="de">Deutsch</a><a href="/it/" hreflang="it" lang="it">Italiano</a></nav></div>
-<p class="foot-note"><svg class="ico" aria-hidden="true"><use href="#i-world"></use></svg><span data-i18n="legal.langnote">Este documento está em espanhol, o idioma do contrato.</span></p><div class="legal-line"><span data-i18n="foot.brand">A SofIA é uma marca da PROGRAMSAN, S.L.</span><span>© 2026 PROGRAMSAN, S.L. · NIF B40623829 · Valencia</span></div>
+<div><h4>SofIA</h4><ul><li><a data-i18n="nav.features" href="/pt/#features">Recursos</a></li><li><a data-i18n="nav.privacy" href="/pt/#privacy">Privacidade</a></li><li><a data-i18n="nav.help" href="/pt/help">Ajuda</a></li><li><a data-i18n="foot.delete" href="/pt/delete-account">Excluir a conta</a></li></ul></div>
+<div><h4 data-i18n="foot.groupTerms">Condições</h4><ul><li><a data-i18n="foot.terms" href="/terms" hreflang="es">Termos</a></li><li><a data-i18n="foot.subscription" href="/pt/subscription" hreflang="pt">Condições da assinatura</a></li><li><a data-i18n="foot.rules" href="/guidelines" hreflang="es">Diretrizes da comunidade</a></li><li><a data-i18n="legal.title" href="/legal" hreflang="es">Aviso legal</a></li><li><a data-i18n="foot.licenses" href="/licenses" hreflang="es">Licenças de código aberto</a></li></ul></div>
+<div><h4 data-i18n="foot.groupData">Seus dados</h4><ul><li><a data-i18n="foot.privacy" href="/pt/privacy">Política de privacidade</a></li><li><a data-i18n="foot.cookies" href="/cookies" hreflang="es">Cookies</a></li><li><a data-i18n="foot.consent-journal" href="/pt/consent-journal" hreflang="pt">Consentimento do diário</a></li><li><a data-i18n="foot.consent-health" href="/pt/consent-health" hreflang="pt">Consentimento de saúde</a></li><li><a data-i18n="foot.ai" href="/ai" hreflang="es">Consentimento de IA</a></li></ul></div>
+<div><h4 data-i18n="foot.groupCare">Proteção</h4><ul><li><a data-i18n="foot.guardian" href="/pt/guardian" hreflang="pt">Declaração do responsável legal</a></li><li><a data-i18n="foot.crisis" href="/pt/crisis" hreflang="pt">Protocolo de crise</a></li><li><a data-i18n="foot.authorities" href="/en/authorities" hreflang="en">Guia para autoridades</a></li><li><a data-i18n="foot.documents" href="/documents/" hreflang="es">Todos os documentos</a></li></ul></div>
+<p class="foot-note"><svg class="ico" aria-hidden="true"><use href="#i-world"></use></svg><span data-i18n="legal.langnote">Este documento está em espanhol, o idioma do contrato.</span></p><div class="legal-line"><span data-i18n="foot.brand">A SofIA é uma marca da PROGRAMSAN, S.L.</span><span>© 2026 PROGRAMSAN, S.L. · NIF B40623829 · Valencia</span><nav class="foot-lang" aria-label="Idioma" data-i18n-aria="nav.language"><a href="/" hreflang="es" lang="es">Español</a><a href="/en/" hreflang="en" lang="en">English</a><a href="/ca/" hreflang="ca" lang="ca">Català</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/pt/" hreflang="pt" lang="pt-BR" aria-current="page">Português</a><a href="/de/" hreflang="de" lang="de">Deutsch</a><a href="/it/" hreflang="it" lang="it">Italiano</a></nav></div>
 </div>
 </footer>
 <span hidden data-i18n-title="__title"></span>
-<script>window.SOFIA={"aud":[{"chip":"Só para você","text":"Ninguém mais vê. Nem aparece no seu perfil.","who":"Só você"},{"chip":"Seu círculo","text":"Só quem você colocou nesse círculo. O resto nem sabe que ele existe.","who":"As pessoas do seu círculo"},{"chip":"Seguidores","text":"Seus seguidores podem ler. Se o seu diário for privado, só quem você aceitou.","who":"Quem te segue"},{"chip":"Para todos","text":"Qualquer pessoa na SofIA pode ler, e o registro pode chegar a quem compartilha seus interesses ou está pertinho de você.","who":"Qualquer pessoa na SofIA"}],"variant":{"aud":[{"chip":"Só para ti","text":"Mais ninguém o vê. Também não aparece no teu perfil.","who":"Só tu"},{"chip":"O teu círculo","text":"Só quem puseste nesse círculo. Os restantes nem sabem que existe.","who":"As pessoas do teu círculo"},{"chip":"Seguidores","text":"Os teus seguidores podem lê-lo. Se o teu diário for privado, só quem aceitaste.","who":"Quem te segue"},{"chip":"Para todos","text":"Qualquer pessoa na SofIA o pode ler, e pode chegar a quem partilha os teus interesses ou está perto de ti.","who":"Qualquer pessoa na SofIA"}],"dict":{"__title":"SofIA · A tua história, alto e bom som","ai.eyebrow":"Uma inteligência que te percebe","ai.s1.c1":"Ideias","ai.s1.c2":"Perguntas","ai.s1.c3":"Pensamentos rápidos","ai.s1.k":"Para começar","ai.s1.text":"Propõe-te ideias sobre as quais escrever, a partir do que lês ou com perguntas simples.","ai.s1.title":"A página em branco, resolvida","ai.s2.c1":"Fala","ai.s2.c2":"Transcrição","ai.s2.c3":"Legendas","ai.s2.k":"Para contar","ai.s2.text":"Grava a tua voz ou um vídeo: a SofIA transcreve-o e põe-lhe legendas.","ai.s2.title":"Ouve-te","ai.s3.c1":"Resumo","ai.s3.c2":"Temas","ai.s3.c3":"Humor","ai.s3.k":"Para perceber","ai.s3.text":"Dá nome ao que sentes e repara no que se repete nos teus dias.","ai.s3.title":"O que está por trás","ai.text":"A voz e a compreensão continuam a ser tuas.","ai.title":"Ajuda-te a \u003cspan class=\"grad-text\">perceber o que sentes\u003c/span>","aud.0.chip":"Só para ti","aud.0.label":"Só tu","aud.0.text":"Mais ninguém o vê. Também não aparece no teu perfil.","aud.0.who":"Só tu","aud.1.label":"O teu círculo","aud.2.chip":"Seguidores","aud.2.label":"Quem te segue","aud.3.chip":"Para todos","aud.3.label":"Todos","carousel.next":"Seguinte","carousel.prev":"Anterior","cta.health":"A SofIA acompanha-te e complementa, sem substituir, a ajuda de um profissional de saúde.","cta.title":"A tua história, alto e bom som.","entry.coffee.tags":"outono, café","entry.coffee.text":"Hoje tomei o pequeno-almoço fora pela primeira vez desde que chegou o frio. Ninguém tinha pressa, e por uma vez eu também não.","entry.coffee.title":"O primeiro café na esplanada","entry.memory.m1":"Tranquilo","entry.memory.m2":"Grato","entry.memory.m3":"Entusiasmado","entry.memory.meta":"Há um ano, neste mesmo dia","entry.memory.moodAria":"Humor do mês","entry.memory.t1":"Primeiro dia no emprego novo.","entry.memory.text":"Nervos dos bons. À saída fiquei um bocado no banco da praça, sem pressa de voltar.","entry.voice.meta":"Nota de voz · 1:42","entry.voice.text":"«…e no fim disse-o em voz alta, e soou muito mais pequeno do que andava a pensar há semanas.»","entry.voice.title":"Disse-o em voz alta","entry.voice.transcript":"Transcrita palavra a palavra","faq.a1":"Nada. A SofIA é gratuita e vive de anúncios, sempre identificados como publicidade: o diário, a rede e uma quota de inteligência artificial não custam nada. Para mais IA, ou para usar a SofIA sem anúncios, existem a SofIA Plus, Pro e Max, subscrições mensais que se cancelam a qualquer momento. Se os anúncios se adaptam aos teus interesses decide-se em \u003cspan class=\"app-label\" lang=\"es\">Ajustes › Privacidad › Anuncios personalizados\u003c/span>. O que escreves, os teus interesses e os teus dados de bem-estar nunca viajam num anúncio.","faq.a2":"Cada registo escolhe o seu público: só tu, o teu círculo, quem te segue ou toda a gente. Também é possível publicar sem assinatura, agendar um registo para mais tarde e tornar privado o diário inteiro.","faq.a3":"Transcreve os teus áudios, resume e organiza os teus registos e ajuda a ver o que se repete. Funciona nos servidores da SofIA e, em parte, no próprio dispositivo. O teu diário nunca é usado para treinar modelos. Está tudo explicado no \u003ca href=\"/ai\">Consentimento de IA\u003c/a>.","faq.a4":"Para já, a app está em espanhol, e cada registo pode ser escrito em qualquer língua. As restantes línguas estão em preparação.","faq.a5":"Sim, as duas coisas, a qualquer momento. Está tudo explicado em \u003ca href=\"/pt/help\">Ajuda\u003c/a> e em \u003ca href=\"/pt/delete-account\">Eliminar a tua conta\u003c/a>.","faq.eyebrow":"Perguntas","faq.q1":"Quanto custa?","faq.q2":"Quem pode ler o que escrevo?","faq.q3":"O que faz a inteligência artificial com os meus registos?","faq.q4":"Em que línguas está a app?","faq.q5":"Posso levar o meu diário ou apagá-lo?","faq.title":"O que \u003cspan class=\"grad-text\">mais nos perguntam\u003c/span>","float.private":"Só para ti","float.privateSub":"Privado","float.streak":"6 dias escritos","float.streakSub":"Esta semana","float.transcribed":"Transcrito","float.transcribedSub":"A tua voz, em texto","foot.ai":"Consentimento de IA","foot.authorities":"Guia para as autoridades","foot.brand":"A SofIA é uma marca da PROGRAMSAN, S.L.","foot.consent-health":"Consentimento de saúde","foot.consent-journal":"Consentimento do diário","foot.contact":"Contacto","foot.cookies":"Cookies","foot.crisis":"Protocolo de crise","foot.delete":"Eliminar a conta","foot.documents":"Todos os documentos","foot.guardian":"Declaração do responsável legal","foot.licenses":"Licenças de código aberto","foot.privacy":"Política de privacidade","foot.rules":"Regras da comunidade","foot.subscription":"Condições da subscrição","foot.terms":"Termos","hero.lede":"Escreve, fala ou simplesmente desabafa. A SofIA arruma o que vives, guarda-o e ajuda-te a percebê-lo.","hero.stageAria":"Ilustração da app","hero.title":"\u003cspan class=\"grad-text\">A tua história\u003c/span>, alto e bom som.","legal.eyebrow":"Legal","legal.langnote":"Este documento está em espanhol, a língua do contrato.","legal.title":"Aviso legal","m1.text":"Cinco quilómetros, devagar, sem olhar para o relógio. Já me tinha esquecido de como sabe bem.","m1.title":"Voltar a correr","m1.when":"Há 2 h","m1.who":"Inês · Braga","m2.chip":"Anónimo","m2.text":"Hoje pedi ajuda pela primeira vez. Foi mais fácil do que pensava.","m2.when":"Ontem","m2.who":"Sem assinatura","m3.date":"Esta manhã","m3.text":"O primeiro dia da minha filha na escola.","m3.who":"Tiago · Coimbra","m4.tags":"família, cozinha","m4.text":"Fi-la pela primeira vez sem lhe telefonar. Ficou quase igual.","m4.title":"A receita da minha avó","m4.when":"Domingo","m4.who":"Ana · Faro","m5.date":"Hoje","m5.text":"Fica aqui escrito para o dia em que duvidar: hoje correu bem.","m5.who":"Rui · Porto","modes.eyebrow":"Três formas de começar","modes.remember":"Recorda","modes.rememberText":"Volta aos teus dias, vê como muda o teu humor e repara no que se repete.","modes.talk":"Fala","modes.talkText":"Conta em voz alta: a SofIA transcreve e podes ouvir como um podcast.","modes.title":"Como te der jeito: \u003cspan class=\"grad-text\">escrito, falado ou recordado\u003c/span>","modes.write":"Escreve","modes.writeText":"Páginas que se leem como um livro, com o tipo de letra que escolheres.","moments.eyebrow":"Histórias que inspiram","moments.sample":"Registos de exemplo.","moments.title":"Uma rede para \u003cspan class=\"grad-text\">ler com calma\u003c/span>","nav.ai":"Inteligência","nav.download":"Descarregar","nav.faq":"Perguntas","nav.features":"Funcionalidades","nav.help":"Ajuda","nav.home":"SofIA, início","nav.language":"Idioma","nav.main":"Principal","nav.menu":"Abrir o menu","nav.privacy":"Privacidade","p1.b1":"Páginas que se leem como um livro","p1.b2":"Registos que se ouvem como um podcast","p1.b3":"A tua voz, as tuas imagens e a tua música, tudo no mesmo sítio","p1.text":"Há dias que se escrevem e dias que se contam em voz alta.","p1.title":"O teu diário, em todos os formatos","p2.b1":"Só tu, o teu círculo, quem te segue ou toda a gente","p2.b2":"Histórias sem assinatura, quando o que importa é o que contas","p2.b3":"O teu diário fechado a sete chaves com a tua impressão digital ou a tua cara","p2.text":"Cada registo escolhe o seu público, e a última palavra é sempre tua.","p2.title":"Privacidade à tua medida","p3.b1":"Dá nome ao que sentes","p3.b2":"Repara no que se repete nos teus dias","p3.b3":"Olha para a tua história com outros olhos","p3.text":"Dá-te um empurrãozinho quando a página está em branco, ouve-te quando preferes falar e ajuda-te a perceber o que está por trás das tuas palavras.","p3.title":"Uma inteligência que te percebe","p4.b1":"Descobre histórias de acordo com o que te interessa","p4.b2":"Conhece pessoas que estão mesmo aqui ao lado","p4.b3":"Partilha o que quiseres para fazer companhia a alguém","p4.text":"Por trás de cada diário há uma pessoa. Uma rede feita para ser lida com calma.","p4.title":"Histórias que inspiram","p5.b1":"Acompanha como evolui o teu humor","p5.b2":"Pequenos check-ins de bem-estar, ao teu ritmo","p5.b3":"Ligado à app de saúde do teu telemóvel","p5.text":"Contar o que te acontece ajuda a perceber, e perceber ajuda a cuidares de ti.","p5.title":"Pensado para o teu bem-estar","p6.b1":"Objetivos à tua medida e lembretes à tua hora","p6.b2":"Os teus dias escritos, num relance","p6.b3":"Escreve num abrir e fechar de olhos a partir do ecrã principal ou com um pensamento rápido","p6.text":"Bastam uns minutos por dia; o tempo faz o resto.","p6.title":"Uma rotina que fica","phone.cardMeta":"Lisboa · 08:42","phone.cardText":"Ninguém tinha pressa, e por uma vez eu também não.","phone.date":"terça-feira, 6 de outubro","phone.today":"Hoje","pillars.aria":"Seis razões para usar a SofIA","pillars.eyebrow":"O que cabe na SofIA","pillars.text":"Bastam uns minutos por dia. O tempo faz o resto.","pillars.title":"Um diário que se escreve, \u003cspan class=\"grad-text\">se ouve e se percebe\u003c/span>","privacy.anonText":"Publica de forma anónima quando o que importa é o que contas.","privacy.anonTitle":"Sem assinatura","privacy.deleteText":"Se eliminares a tua conta, o teu diário vai com ela. \u003ca href=\"/pt/delete-account\">Como funciona\u003c/a>","privacy.deleteTitle":"E vai-se contigo","privacy.entryText":"Há coisas que primeiro preciso de perceber eu.","privacy.entryTitle":"O que ainda não contei a ninguém","privacy.exportText":"Exporta o teu diário quando quiseres.","privacy.exportTitle":"Leva-o contigo","privacy.eyebrow":"Privacidade à tua medida","privacy.formatText":"Texto","privacy.lockText":"Abre o teu diário com a tua impressão digital ou a tua cara.","privacy.lockTitle":"A sete chaves","privacy.pickerAria":"Escolhe quem lê este registo","privacy.schedText":"Registos que esperam pelo momento certo para serem lidos.","privacy.schedTitle":"Agendado","privacy.text":"Tu pões o limite, e mudas quando quiseres.","privacy.title":"Cada registo escolhe \u003cspan class=\"grad-text\">o seu público\u003c/span>","privacy.whoReads":"Quem o lê","store.soon":"Brevemente na"},"lang":"pt-PT"},"words":{"card":"Ir para o cartão","carousel":"carrossel"}};</script>
+<script>window.SOFIA={"aud":[{"chip":"Só para você","more":"Mais ninguém","text":"Ninguém mais vê. Nem aparece no seu perfil.","who":"Só você"},{"chip":"Seu círculo","more":"3 pessoas","text":"Só quem você colocou nesse círculo. O resto nem sabe que ele existe.","who":"As pessoas do seu círculo"},{"chip":"Seguidores","more":"e quem te segue","text":"Seus seguidores podem ler. Se o seu diário for privado, só quem você aceitou.","who":"Quem te segue"},{"chip":"Para todos","more":"e qualquer pessoa na SofIA","text":"Qualquer pessoa na SofIA pode ler, e o registro pode chegar a quem compartilha seus interesses ou está pertinho de você.","who":"Qualquer pessoa na SofIA"}],"variant":{"aud":[{"chip":"Só para ti","more":"Mais ninguém","text":"Mais ninguém o vê. Também não aparece no teu perfil.","who":"Só tu"},{"chip":"O teu círculo","more":"3 pessoas","text":"Só quem puseste nesse círculo. Os restantes nem sabem que existe.","who":"As pessoas do teu círculo"},{"chip":"Seguidores","more":"e quem te segue","text":"Os teus seguidores podem lê-lo. Se o teu diário for privado, só quem aceitaste.","who":"Quem te segue"},{"chip":"Para todos","more":"e qualquer pessoa na SofIA","text":"Qualquer pessoa na SofIA o pode ler, e pode chegar a quem partilha os teus interesses ou está perto de ti.","who":"Qualquer pessoa na SofIA"}],"dict":{"__title":"SofIA · A tua história, alto e bom som","ai.s1.text":"Propõe-te ideias sobre as quais escrever, a partir do que lês ou com perguntas simples.","ai.s1.title":"A página em branco, resolvida","ai.s2.text":"Grava a tua voz ou um vídeo: a SofIA transcreve-o e põe-lhe legendas.","ai.s2.title":"Ouve-te","ai.s3.text":"Dá nome ao que sentes e repara no que se repete nos teus dias.","ai.s3.title":"O que está por trás","ai.text":"A voz e a compreensão continuam a ser tuas.","ai.title":"Ajuda-te a \u003cspan class=\"grad-text\">perceber o que sentes\u003c/span>","aud.0.chip":"Só para ti","aud.0.label":"Só tu","aud.1.chip":"O teu círculo","aud.1.label":"O teu círculo","aud.1.more":"3 pessoas","aud.1.text":"Só quem puseste nesse círculo. Os restantes nem sabem que existe.","aud.1.who":"As pessoas do teu círculo","aud.2.label":"Quem te segue","aud.3.label":"Todos","aud.you":"Tu","c1.1":"Hoje tomei o pequeno-almoço na esplanada.","c1.2":"O que vias da mesa?","c1.3":"A rua, e ninguém com pressa.","c1.4":"Tens aí por onde continuar. E tu, tinhas pressa?","c2.a":"Deixou de andar às voltas: semanas a pensar couberam numa frase.","c2.q":"O que mudou quando o disse?","c3.1":"O que se nota no que escrevi hoje?","c3.2":"Mais nervos do que cansaço: o emprego novo aparece três vezes.","c3.3":"Não tinha reparado.","c3.4":"Também dizes que dormiste melhor. O que foi diferente esta semana?","carousel.pause":"Parar o movimento","carousel.play":"Retomar o movimento","chat.a":"Ias nervosa e foste na mesma. O que dirias hoje àquela Inês?","chat.q":"O que achas do que me aconteceu?","chat.sample":"Conversas de exemplo.","chat.write":"Escreve à SofIA…","check.ask":"Como estás hoje?","check.text":"Pequenos check-ins de humor, quando te der jeito.","check.title":"Check-ins ao teu ritmo","claim":"Há dias que se escrevem e dias que se contam em voz alta. \u003cspan class=\"grad-text\">A SofIA arruma o que vives,\u003c/span> guarda-o e ajuda-te a percebê-lo.","cta.health":"A SofIA acompanha-te e complementa, sem substituir, a ajuda de um profissional de saúde.","cta.title":"A tua história, alto e bom som.","demo.audio":"Áudio","demo.count":"\u003cb>27\u003c/b> registos · \u003cb>5\u003c/b> seguidores","demo.d1":"6 de outubro","demo.d2":"3 de outubro","demo.d3":"1 de outubro","demo.entries":"Registos","demo.explore":"Explorar","demo.hello":"Olá, Inês","demo.home":"Início","demo.journal":"Diário","demo.month":"Outubro de 2026","demo.name":"Inês","demo.past":"6 de outubro de 2025","demo.podcast":"Podcast","demo.start":"Começa uma história","demo.text":"Texto","entry.coffee.more":"Fiquei a olhar para a rua até o café arrefecer.","entry.coffee.text":"Hoje tomei o pequeno-almoço fora pela primeira vez desde que chegou o frio. Ninguém tinha pressa, e por uma vez eu também não.","entry.coffee.title":"O primeiro café na esplanada","entry.memory.m1":"Tranquilo","entry.memory.m2":"Grato","entry.memory.m3":"Entusiasmado","entry.memory.t1":"Primeiro dia no emprego novo.","entry.voice.meta":"Nota de voz · 1:42","entry.voice.text":"«…e no fim disse-o em voz alta, e soou muito mais pequeno do que andava a pensar há semanas.»","entry.voice.title":"Disse-o em voz alta","entry.voice.transcript":"Transcrita palavra a palavra","features.text":"Escrito, falado ou recordado.","features.title":"Como te sair.","foot.ai":"Consentimento de IA","foot.authorities":"Guia para as autoridades","foot.brand":"A SofIA é uma marca da PROGRAMSAN, S.L.","foot.consent-health":"Consentimento de saúde","foot.consent-journal":"Consentimento do diário","foot.cookies":"Cookies","foot.crisis":"Protocolo de crise","foot.delete":"Eliminar a conta","foot.documents":"Todos os documentos","foot.groupCare":"Proteção","foot.groupData":"Os teus dados","foot.groupTerms":"Condições","foot.guardian":"Declaração do responsável legal","foot.licenses":"Licenças de código aberto","foot.privacy":"Política de privacidade","foot.rules":"Regras da comunidade","foot.subscription":"Condições da subscrição","foot.terms":"Termos","goals.entries":"\u003cb>4\u003c/b> de 6\u003cbr>registos","goals.minutes":"\u003cb>42\u003c/b> de 60\u003cbr>minutos","goals.streak":"\u003cb>6\u003c/b> de 7\u003cbr>dias seguidos","goals.text":"Sequência, minutos e registos, à tua medida.","goals.title":"Objetivos do mês","hero.stageAria":"SofIA num iPad, num iPhone e num dobrável: o diário que se lê como um livro, uma nota de voz transcrita e o início com os objetivos do mês","hero.title":"\u003cspan class=\"grad-text\">A tua história\u003c/span>, alto e bom som.","hero.w1":"Escreve,","hero.w2":"conta,","hero.w3":"recorda.","legal.langnote":"Este documento está em espanhol, a língua do contrato.","legal.title":"Aviso legal","m1.text":"Cinco quilómetros, devagar, sem olhar para o relógio. Já me tinha esquecido de como sabe bem. Obrigada por insistires, @tiago.coimbra.","m1.title":"Voltar a caminhar","m1.who":"Inês · Braga","m2.title":"Hoje pedi ajuda pela primeira vez","m2.who":"Sem assinatura","m3.text":"O primeiro dia da minha filha na escola.","m3.who":"Tiago · Coimbra","m4.text":"Guardava-as atadas com um cordel. Hoje li-as em voz alta, para que não se percam.","m4.title":"As cartas da minha avó","m4.who":"Ana · Faro","m5.text":"Disse que não a um projeto que não me deixava dormir. Ninguém se zangou.","m5.title":"Fica apontado para o dia em que duvidar","m5.who":"Rui · Porto","m6.text":"Subimos só para ver a neve cair. Duas horas de carro por dez minutos de silêncio.","m6.title":"O primeiro nevão","modes.remember":"Recorda","modes.rememberText":"Volta ao que escreveste há um ano e vê o quanto mudaste.","modes.talk":"Fala","modes.talkText":"Conta em voz alta: a SofIA transcreve e podes ouvir como um podcast.","modes.write":"Escreve","modes.writeText":"Páginas que se leem como um livro, com o tipo de letra que escolheres.","moments.eyebrow":"Comunidade","moments.sample":"Registos de exemplo.","moments.text":"Por trás de cada diário há uma pessoa.","moments.title":"Uma rede para \u003cspan class=\"grad-text\">ler com calma\u003c/span>","nav.ai":"Inteligência","nav.download":"Descarregar","nav.features":"Funcionalidades","nav.help":"Ajuda","nav.home":"SofIA, início","nav.language":"Idioma","nav.main":"Principal","nav.menu":"Abrir o menu","nav.privacy":"Privacidade","p5.text":"Contar o que te acontece ajuda a perceber, e perceber ajuda a cuidares de ti.","p5.title":"Pensado para o teu bem-estar","p6.b1":"Objetivos à tua medida e lembretes à tua hora","p6.title":"Uma rotina que fica","phone.date":"terça-feira, 6 de outubro","privacy.anonText":"Publica de forma anónima quando o que importa é o que contas.","privacy.anonTitle":"Sem assinatura","privacy.deleteText":"Se eliminares a tua conta, o teu diário vai com ela. \u003ca href=\"/pt/delete-account\">Como funciona\u003c/a>","privacy.deleteTitle":"E vai-se contigo","privacy.exportText":"Exporta o teu diário quando quiseres, em HTML, texto ou Markdown.","privacy.exportTitle":"Leva-o contigo","privacy.lockText":"Abre o teu diário com a tua impressão digital ou a tua cara.","privacy.lockTitle":"A sete chaves","privacy.pickerAria":"Escolhe quem lê este registo","privacy.privText":"Podes tornar o diário inteiro privado: só o lê quem aceitares.","privacy.privTitle":"Diário privado","privacy.schedText":"Registos que esperam pelo momento certo para serem lidos.","privacy.schedTitle":"Agendado","privacy.text":"Tu pões o limite, e mudas quando quiseres.","privacy.title":"Cada registo escolhe \u003cspan class=\"grad-text\">o seu público\u003c/span>","privacy.whoReads":"Quem o lê","repeat.t1":"emprego novo","repeat.t2":"caminhar","repeat.t3":"café","repeat.t4":"outono","repeat.text":"Os temas que voltam nos teus registos, à vista.","repeat.title":"O que se repete","store.soon":"Brevemente na","week.of":"\u003cb>6\u003c/b> de 7 dias","well.check":"Acompanha como evolui o teu humor, com pequenos check-ins ao teu ritmo.","well.eyebrow":"Bem-estar","well.lockText":"Bloqueia o teu diário com a impressão digital ou a cara: só se abre contigo.","well.text":"O tempo faz o resto.","well.title":"Bastam uns minutos por dia."},"lang":"pt-PT"}};</script>
 <script src="/assets/site.js" defer></script>
 </body>
 </html>

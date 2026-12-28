@@ -73,6 +73,8 @@
   <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M11 4h2"/><path d="M12 17v.01"/></symbol>
   <symbol id="i-apple" viewBox="0 0 24 24"><path d="M8.286 7.008c-3.216 0 -4.286 3.23 -4.286 5.92c0 3.229 2.143 8.072 4.286 8.072c1.165 -.05 1.799 -.538 3.214 -.538c1.406 0 1.607 .538 3.214 .538s4.286 -3.229 4.286 -5.381c-.03 -.011 -2.649 -.434 -2.679 -3.23c-.02 -2.335 2.589 -3.179 2.679 -3.228c-1.096 -1.606 -3.162 -2.113 -3.75 -2.153c-1.535 -.12 -3.032 1.077 -3.75 1.077c-.729 0 -2.036 -1.077 -3.214 -1.077z"/><path d="M12 4a2 2 0 0 0 2 -2a2 2 0 0 0 -2 2"/></symbol>
   <symbol id="i-play" viewBox="0 0 24 24"><path d="M4 3.71v16.58a.7 .7 0 0 0 1.05 .606l14.622 -8.42a.55 .55 0 0 0 0 -.953l-14.622 -8.419a.7 .7 0 0 0 -1.05 .607z"/><path d="M15 9l-10.5 11.5"/><path d="M4.5 3.5l10.5 11.5"/></symbol>
+  <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 12c2 -2.96 0 -7 -1 -8c0 3.038 -1.773 4.741 -3 6c-1.226 1.26 -2 3.24 -2 5a6 6 0 1 0 12 0c0 -1.532 -1.056 -3.94 -2 -5c-1.786 3 -2.791 3 -4 2z"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="M18 11l-6 -6l-6 6"/></symbol>
   <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 0 Q 13.4 10.6 24 12 Q 13.4 13.4 12 24 Q 10.6 13.4 0 12 Q 10.6 10.6 12 0 Z"/></symbol>
 </svg>
 <header class="site-head">
@@ -83,7 +85,6 @@
 <a data-i18n="nav.features" href="/de/#features">Funktionen</a>
 <a data-i18n="nav.privacy" href="/de/#privacy">Datenschutz</a>
 <a data-i18n="nav.ai" href="/de/#ai">KI</a>
-<a data-i18n="nav.faq" href="/de/faq">Fragen</a>
 <a data-i18n="nav.help" href="/de/help">Hilfe</a>
 </nav>
 <div style="display:flex;align-items:center;gap:8px">
@@ -98,7 +99,6 @@
 <a data-i18n="nav.features" href="/de/#features">Funktionen</a>
 <a data-i18n="nav.privacy" href="/de/#privacy">Datenschutz</a>
 <a data-i18n="nav.ai" href="/de/#ai">KI</a>
-<a data-i18n="nav.faq" href="/de/faq">Fragen</a>
 <a data-i18n="nav.help" href="/de/help">Hilfe</a>
 <a class="btn" data-i18n="nav.download" href="/de/#download">Download</a>
 </div>
@@ -108,25 +108,27 @@
 </div>
 </header>
 <main>
-<section class="page-hero" id="delete" data-was="borrar">
+<section class="page-hero center" id="delete" data-was="borrar">
 <div aria-hidden="true" class="mesh"><i></i><i></i><i></i></div>
 <div class="wrap">
 <span class="eyebrow" data-i18n="delete.eyebrow">Dein Konto</span>
 <h1 data-i18n="delete.title">Dein <span class="grad-text">SofIA-Konto</span> löschen</h1>
 <p class="lede" data-i18n="delete.lede">Jederzeit und ohne Begründung. Vorher empfiehlt es sich, das Tagebuch zu sichern: Die Löschung ist endgültig.</p>
-<p class="lede" data-i18n="delete.who" style="margin-top:8px;font-size:16px">SofIA ist eine App der PROGRAMSAN, S.L. Hier steht, wie sich das Konto und seine Daten löschen lassen.</p>
+<p class="who" data-i18n="delete.who">SofIA ist eine App der PROGRAMSAN, S.L. Hier steht, wie sich das Konto und seine Daten löschen lassen.</p>
 </div>
 </section>
-<div class="wrap" style="display:grid;gap:18px">
+<div class="wrap">
+<div class="panel-lt account">
 <div class="cards-2">
-<section class="cell"><span class="ic"><svg aria-hidden="true" class="ico"><use href="#i-phone"></use></svg></span><h3 data-i18n="delete.appTitle">In der App</h3><ol class="steps" data-path="settingsTitle,settingsOptionLegal,settingsLegalErase"><li lang="es">Ajustes</li><li lang="es">Legal</li><li lang="es">Borrar cuenta</li></ol><p data-i18n="delete.appText">Die App zeigt, was gelöscht wird, bietet an, das Tagebuch zu exportieren, und bittet um eine Bestätigung. Danach bestätigt eine E-Mail die Löschung.</p><p data-i18n="delete.subscription">Bei SofIA Plus, Pro oder Max muss das Abo vorher im App Store oder bei Google Play gekündigt werden: Das Löschen des Kontos kündigt es nicht.</p></section>
-<section class="cell"><span class="ic"><svg aria-hidden="true" class="ico"><use href="#i-mail"></use></svg></span><h3 data-i18n="delete.mailTitle">Ohne die App</h3><p data-i18n="delete.mailText">Schreib von der E-Mail-Adresse deines Kontos an <b>hello@sofia.ismx.app</b> mit dem Betreff „Mein Konto löschen“. SofIA prüft, ob die Anfrage von dir stammt, und löscht das Konto innerhalb von höchstens 30 Tagen.</p></section>
+<section class="cell"><span class="ic"><svg aria-hidden="true" class="ico"><use href="#i-phone"></use></svg></span><h3 data-i18n="delete.appTitle">In der App</h3><ol class="steps num" data-path="settingsTitle,settingsOptionLegal,settingsLegalErase"><li lang="es">Ajustes</li><li lang="es">Legal</li><li lang="es">Borrar cuenta</li></ol><p data-i18n="delete.appText">Die App zeigt, was gelöscht wird, bietet an, das Tagebuch zu exportieren, und bittet um eine Bestätigung. Danach bestätigt eine E-Mail die Löschung.</p><p class="warn" data-i18n="delete.subscription">Bei SofIA Plus, Pro oder Max muss das Abo vorher im App Store oder bei Google Play gekündigt werden: Das Löschen des Kontos kündigt es nicht.</p></section>
+<section class="cell"><span class="ic"><svg aria-hidden="true" class="ico"><use href="#i-mail"></use></svg></span><h3 data-i18n="delete.mailTitle">Ohne die App</h3><p data-i18n="delete.mailText">Schreib von der E-Mail-Adresse deines Kontos an <b>hello@sofia.ismx.app</b> mit dem Betreff „Mein Konto löschen“. SofIA prüft, ob die Anfrage von dir stammt, und löscht das Konto innerhalb von höchstens 30 Tagen.</p><div class="mail-field"><code id="mail-hello">hello@sofia.ismx.app</code><button class="copy" data-copy="mail-hello" data-i18n="help.copy" type="button">Kopieren</button><span hidden id="copied" data-i18n="help.copied">Kopiert</span></div></section>
 </div>
 <div class="cards-2">
-<section class="cell"><h3 data-i18n="delete.goneTitle">Was gelöscht wird</h3><ul style="margin:0;padding-left:20px;display:grid;gap:6px;color:var(--ink-2)"><li data-i18n="delete.gone1">Dein Tagebuch: Einträge, Fotos, Videos und Sprachaufnahmen</li><li data-i18n="delete.gone2">Dein Profil, deine Follower und wem du folgst</li><li data-i18n="delete.gone3">Deine Daten zu Gesundheit und Wohlbefinden</li><li data-i18n="delete.gone4">Deine Unterhaltungen, auch für die andere Person</li></ul></section>
-<section class="cell keep"><h3 data-i18n="delete.keptTitle">Was bleibt, und wie lange</h3><ul style="margin:0;padding-left:20px;display:grid;gap:6px;color:var(--ink-2)"><li data-i18n="delete.kept1">Welche Texte du wann akzeptiert oder gelesen hast, die Sicherheitsprotokolle und das Protokoll deiner Exporte: <b>3 Jahre</b>, gesperrt und nur für Gerichte, Staatsanwaltschaft und Datenschutzbehörden zugänglich (Art. 32 LOPDGDD, spanisches Datenschutzgesetz)</li><li data-i18n="delete.kept2">Was Teil eines offenen Moderationsfalls ist: bis dessen Frist abläuft</li><li data-i18n="delete.kept3">Zum Schutz anderer: Sperren, die andere gegen dich eingerichtet haben, 3 Jahre lang, und der Text deiner Kommentare, die der Inhaber eines Eintrags entfernt oder eine Sperre ausgeblendet hat, 180 Tage lang</li></ul></section>
+<section class="cell gone"><h3 data-i18n="delete.goneTitle">Was gelöscht wird</h3><ul class="marks"><li data-i18n="delete.gone1">Dein Tagebuch: Einträge, Fotos, Videos und Sprachaufnahmen</li><li data-i18n="delete.gone2">Dein Profil, deine Follower und wem du folgst</li><li data-i18n="delete.gone3">Deine Daten zu Gesundheit und Wohlbefinden</li><li data-i18n="delete.gone4">Deine Unterhaltungen, auch für die andere Person</li></ul></section>
+<section class="cell keep"><h3 data-i18n="delete.keptTitle">Was bleibt, und wie lange</h3><ul class="marks"><li data-i18n="delete.kept1">Welche Texte du wann akzeptiert oder gelesen hast, die Sicherheitsprotokolle und das Protokoll deiner Exporte: <b>3 Jahre</b>, gesperrt und nur für Gerichte, Staatsanwaltschaft und Datenschutzbehörden zugänglich (Art. 32 LOPDGDD, spanisches Datenschutzgesetz)</li><li data-i18n="delete.kept2">Was Teil eines offenen Moderationsfalls ist: bis dessen Frist abläuft</li><li data-i18n="delete.kept3">Zum Schutz anderer: Sperren, die andere gegen dich eingerichtet haben, 3 Jahre lang, und der Text deiner Kommentare, die der Inhaber eines Eintrags entfernt oder eine Sperre ausgeblendet hat, 180 Tage lang</li></ul></section>
 </div>
-<p data-i18n="delete.partial" style="color:var(--ink-2);max-width:68ch">Um nur einen Teil der Daten zu löschen, ohne das Konto zu schließen: Einzelne Einträge werden über ihr Menü gelöscht, der Wohlbefindensverlauf unter <span class="app-label" lang="es">Ajustes › Salud y bienestar</span>.</p>
+<p class="partial" data-i18n="delete.partial">Um nur einen Teil der Daten zu löschen, ohne das Konto zu schließen: Einzelne Einträge werden über ihr Menü gelöscht, der Wohlbefindensverlauf unter <span class="app-label" lang="es">Ajustes › Salud y bienestar</span>.</p>
+</div>
 </div>
 
 </main>
@@ -135,15 +137,17 @@
 <div class="about">
 <a class="brand" href="/de/"><svg aria-hidden="true"><use href="#sofia-mark"></use></svg><span>SofIA</span></a>
 <p class="slogan"><span class="grad-text" data-i18n="cta.title">Deine Geschichte. Laut gesagt.</span></p>
+<ul><li><a href="mailto:hello@sofia.ismx.app">hello@sofia.ismx.app</a></li><li><a href="mailto:legal@sofia.ismx.app">legal@sofia.ismx.app</a></li></ul>
 </div>
-<div><h4>SofIA</h4><ul><li><a data-i18n="nav.features" href="/de/#features">Funktionen</a></li><li><a data-i18n="nav.privacy" href="/de/#privacy">Datenschutz</a></li><li><a data-i18n="nav.faq" href="/de/faq">Fragen</a></li><li><a data-i18n="nav.help" href="/de/help">Hilfe</a></li><li><a data-i18n="foot.delete" href="/de/delete-account">Konto löschen</a></li></ul></div>
-<div><h4 data-i18n="legal.eyebrow">Rechtliches</h4><ul><li><a data-i18n="foot.documents" href="/documents/" hreflang="es">Alle Dokumente</a></li><li><a data-i18n="foot.privacy" href="/de/privacy">Datenschutzerklärung</a></li><li><a data-i18n="foot.terms" href="/terms" hreflang="es">Nutzungsbedingungen</a></li><li><a data-i18n="foot.subscription" href="/de/subscription" hreflang="de">Abobedingungen</a></li><li><a data-i18n="foot.rules" href="/guidelines" hreflang="es">Community-Richtlinien</a></li><li><a data-i18n="foot.ai" href="/ai" hreflang="es">Einwilligung zur KI</a></li><li><a data-i18n="foot.cookies" href="/cookies" hreflang="es">Cookies</a></li><li><a data-i18n="foot.consent-journal" href="/de/consent-journal" hreflang="de">Einwilligung Tagebuch</a></li><li><a data-i18n="foot.consent-health" href="/de/consent-health" hreflang="de">Einwilligung Gesundheit</a></li><li><a data-i18n="foot.guardian" href="/de/guardian" hreflang="de">Erklärung der sorgeberechtigten Person</a></li><li><a data-i18n="foot.crisis" href="/de/crisis" hreflang="de">Krisenprotokoll</a></li><li><a data-i18n="foot.licenses" href="/licenses" hreflang="es">Open-Source-Lizenzen</a></li><li><a data-i18n="legal.title" href="/legal" hreflang="es">Impressum</a></li><li><a data-i18n="foot.authorities" href="/en/authorities" hreflang="en">Leitfaden für Behörden</a></li></ul></div>
-<div><h4 data-i18n="foot.contact">Kontakt</h4><ul><li><a href="mailto:hello@sofia.ismx.app">hello@sofia.ismx.app</a></li><li><a href="mailto:legal@sofia.ismx.app">legal@sofia.ismx.app</a></li></ul><h4 data-i18n="nav.language" style="margin-top:22px">Sprache</h4><nav class="foot-lang" aria-label="Sprache"><a href="/delete-account" hreflang="es" lang="es">Español</a><a href="/en/delete-account" hreflang="en" lang="en">English</a><a href="/ca/delete-account" hreflang="ca" lang="ca">Català</a><a href="/fr/delete-account" hreflang="fr" lang="fr">Français</a><a href="/pt/delete-account" hreflang="pt" lang="pt-BR">Português</a><a href="/de/delete-account" hreflang="de" lang="de" aria-current="page">Deutsch</a><a href="/it/delete-account" hreflang="it" lang="it">Italiano</a></nav></div>
-<p class="foot-note"><svg class="ico" aria-hidden="true"><use href="#i-world"></use></svg><span data-i18n="legal.langnote">Dieses Dokument ist auf Spanisch verfasst, der Sprache des Vertrags.</span></p><div class="legal-line"><span data-i18n="foot.brand">SofIA ist eine Marke der PROGRAMSAN, S.L.</span><span>© 2026 PROGRAMSAN, S.L. · NIF B40623829 · Valencia</span></div>
+<div><h4>SofIA</h4><ul><li><a data-i18n="nav.features" href="/de/#features">Funktionen</a></li><li><a data-i18n="nav.privacy" href="/de/#privacy">Datenschutz</a></li><li><a data-i18n="nav.help" href="/de/help">Hilfe</a></li><li><a data-i18n="foot.delete" href="/de/delete-account">Konto löschen</a></li></ul></div>
+<div><h4 data-i18n="foot.groupTerms">Bedingungen</h4><ul><li><a data-i18n="foot.terms" href="/terms" hreflang="es">Nutzungsbedingungen</a></li><li><a data-i18n="foot.subscription" href="/de/subscription" hreflang="de">Abobedingungen</a></li><li><a data-i18n="foot.rules" href="/guidelines" hreflang="es">Community-Richtlinien</a></li><li><a data-i18n="legal.title" href="/legal" hreflang="es">Impressum</a></li><li><a data-i18n="foot.licenses" href="/licenses" hreflang="es">Open-Source-Lizenzen</a></li></ul></div>
+<div><h4 data-i18n="foot.groupData">Deine Daten</h4><ul><li><a data-i18n="foot.privacy" href="/de/privacy">Datenschutzerklärung</a></li><li><a data-i18n="foot.cookies" href="/cookies" hreflang="es">Cookies</a></li><li><a data-i18n="foot.consent-journal" href="/de/consent-journal" hreflang="de">Einwilligung Tagebuch</a></li><li><a data-i18n="foot.consent-health" href="/de/consent-health" hreflang="de">Einwilligung Gesundheit</a></li><li><a data-i18n="foot.ai" href="/ai" hreflang="es">Einwilligung zur KI</a></li></ul></div>
+<div><h4 data-i18n="foot.groupCare">Schutz</h4><ul><li><a data-i18n="foot.guardian" href="/de/guardian" hreflang="de">Erklärung der sorgeberechtigten Person</a></li><li><a data-i18n="foot.crisis" href="/de/crisis" hreflang="de">Krisenprotokoll</a></li><li><a data-i18n="foot.authorities" href="/en/authorities" hreflang="en">Leitfaden für Behörden</a></li><li><a data-i18n="foot.documents" href="/documents/" hreflang="es">Alle Dokumente</a></li></ul></div>
+<p class="foot-note"><svg class="ico" aria-hidden="true"><use href="#i-world"></use></svg><span data-i18n="legal.langnote">Dieses Dokument ist auf Spanisch verfasst, der Sprache des Vertrags.</span></p><div class="legal-line"><span data-i18n="foot.brand">SofIA ist eine Marke der PROGRAMSAN, S.L.</span><span>© 2026 PROGRAMSAN, S.L. · NIF B40623829 · Valencia</span><nav class="foot-lang" aria-label="Sprache" data-i18n-aria="nav.language"><a href="/delete-account" hreflang="es" lang="es">Español</a><a href="/en/delete-account" hreflang="en" lang="en">English</a><a href="/ca/delete-account" hreflang="ca" lang="ca">Català</a><a href="/fr/delete-account" hreflang="fr" lang="fr">Français</a><a href="/pt/delete-account" hreflang="pt" lang="pt-BR">Português</a><a href="/de/delete-account" hreflang="de" lang="de" aria-current="page">Deutsch</a><a href="/it/delete-account" hreflang="it" lang="it">Italiano</a></nav></div>
 </div>
 </footer>
 
-<script>window.SOFIA={"aud":[{"chip":"Nur für dich","text":"Niemand sonst sieht ihn. Auch in deinem Profil taucht er nicht auf.","who":"Nur du"},{"chip":"Dein Kreis","text":"Nur die Menschen, die du in diesen Kreis geholt hast. Alle anderen wissen gar nicht, dass es ihn gibt.","who":"Die Menschen in deinem Kreis"},{"chip":"Follower","text":"Deine Follower können ihn lesen. Ist dein Tagebuch privat, nur die, die du bestätigt hast.","who":"Deine Follower"},{"chip":"Für alle","text":"Alle auf SofIA können ihn lesen, und er kann Menschen erreichen, die deine Interessen teilen oder in deiner Nähe sind.","who":"Alle auf SofIA"}],"words":{"card":"Zur Karte","carousel":"Karussell"}};</script>
+<script>window.SOFIA={"aud":[{"chip":"Nur für dich","more":"Sonst niemand","text":"Niemand sonst sieht ihn. Auch in deinem Profil taucht er nicht auf.","who":"Nur du"},{"chip":"Dein Kreis","more":"3 Personen","text":"Nur die Menschen, die du in diesen Kreis geholt hast. Alle anderen wissen gar nicht, dass es ihn gibt.","who":"Die Menschen in deinem Kreis"},{"chip":"Follower","more":"und alle, die dir folgen","text":"Deine Follower können ihn lesen. Ist dein Tagebuch privat, nur die, die du bestätigt hast.","who":"Deine Follower"},{"chip":"Für alle","more":"und alle auf SofIA","text":"Alle auf SofIA können ihn lesen, und er kann Menschen erreichen, die deine Interessen teilen oder in deiner Nähe sind.","who":"Alle auf SofIA"}]};</script>
 <script src="/assets/site.js" defer></script>
 </body>
 </html>

@@ -73,6 +73,8 @@
   <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M11 4h2"/><path d="M12 17v.01"/></symbol>
   <symbol id="i-apple" viewBox="0 0 24 24"><path d="M8.286 7.008c-3.216 0 -4.286 3.23 -4.286 5.92c0 3.229 2.143 8.072 4.286 8.072c1.165 -.05 1.799 -.538 3.214 -.538c1.406 0 1.607 .538 3.214 .538s4.286 -3.229 4.286 -5.381c-.03 -.011 -2.649 -.434 -2.679 -3.23c-.02 -2.335 2.589 -3.179 2.679 -3.228c-1.096 -1.606 -3.162 -2.113 -3.75 -2.153c-1.535 -.12 -3.032 1.077 -3.75 1.077c-.729 0 -2.036 -1.077 -3.214 -1.077z"/><path d="M12 4a2 2 0 0 0 2 -2a2 2 0 0 0 -2 2"/></symbol>
   <symbol id="i-play" viewBox="0 0 24 24"><path d="M4 3.71v16.58a.7 .7 0 0 0 1.05 .606l14.622 -8.42a.55 .55 0 0 0 0 -.953l-14.622 -8.419a.7 .7 0 0 0 -1.05 .607z"/><path d="M15 9l-10.5 11.5"/><path d="M4.5 3.5l10.5 11.5"/></symbol>
+  <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 12c2 -2.96 0 -7 -1 -8c0 3.038 -1.773 4.741 -3 6c-1.226 1.26 -2 3.24 -2 5a6 6 0 1 0 12 0c0 -1.532 -1.056 -3.94 -2 -5c-1.786 3 -2.791 3 -4 2z"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="M18 11l-6 -6l-6 6"/></symbol>
   <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 0 Q 13.4 10.6 24 12 Q 13.4 13.4 12 24 Q 10.6 13.4 0 12 Q 10.6 10.6 12 0 Z"/></symbol>
 </svg>
 <header class="site-head">
@@ -83,7 +85,6 @@
 <a data-i18n="nav.features" href="/ca/#features">Funcions</a>
 <a data-i18n="nav.privacy" href="/ca/#privacy">Privacitat</a>
 <a data-i18n="nav.ai" href="/ca/#ai">Intel·ligència</a>
-<a data-i18n="nav.faq" href="/ca/faq">Preguntes</a>
 <a data-i18n="nav.help" href="/ca/help">Ajuda</a>
 </nav>
 <div style="display:flex;align-items:center;gap:8px">
@@ -98,7 +99,6 @@
 <a data-i18n="nav.features" href="/ca/#features">Funcions</a>
 <a data-i18n="nav.privacy" href="/ca/#privacy">Privacitat</a>
 <a data-i18n="nav.ai" href="/ca/#ai">Intel·ligència</a>
-<a data-i18n="nav.faq" href="/ca/faq">Preguntes</a>
 <a data-i18n="nav.help" href="/ca/help">Ajuda</a>
 <a class="btn" data-i18n="nav.download" href="/ca/#download">Descarregar</a>
 </div>
@@ -109,204 +109,212 @@
 </header>
 <main>
 <section class="hero" id="home" data-was="inicio">
-<div aria-hidden="true" class="mesh"><i></i><i></i><i></i></div>
-<div aria-hidden="true" class="grid-bg"></div>
-<div class="wrap hero-grid">
-<div>
-<h1 data-i18n="hero.title">La teva <span class="grad-text">història</span>, en veu alta.</h1>
-<p class="lede" data-i18n="hero.lede">Escriu, parla o simplement explica-ho. SofIA endreça el que vius, ho guarda i t'ajuda a entendre-ho.</p>
-<div class="actions" id="download" data-was="descargar">
+<div aria-hidden="true" class="sky"><i></i><i></i><i></i><i></i><span class="rings a"><i></i><i></i><i></i></span><span class="rings b"><i></i><i></i></span><svg aria-hidden="true" class="sp" style="left:13%;top:23%;width:26px;color:#fff" viewBox="0 0 24 24"><use href="#i-star"></use></svg><svg aria-hidden="true" class="sp" style="right:17%;top:34%;width:16px;color:#fff;animation-delay:-2.2s" viewBox="0 0 24 24"><use href="#i-star"></use></svg><svg aria-hidden="true" class="sp" style="left:22%;top:44%;width:14px;color:var(--star);animation-delay:-3.4s" viewBox="0 0 24 24"><use href="#i-star"></use></svg></div>
+<div class="wrap hero-t">
+<h1 class="in" data-i18n="hero.title">La teva <span class="grad-text">història</span>, en veu alta.</h1>
+<p class="lede in"><span data-i18n="hero.w1">Escriu-ho,</span> <span data-i18n="hero.w2">explica-ho,</span> <span data-i18n="hero.w3">recorda-ho.</span></p>
+<div class="in" id="download" data-was="descargar">
 <div class="stores">
 <span aria-disabled="true" class="store"><svg aria-hidden="true" class="ico"><use href="#i-apple"></use></svg><span><small data-i18n="store.soon">Molt aviat a</small><b>App Store</b></span></span>
 <span aria-disabled="true" class="store"><svg aria-hidden="true" class="ico"><use href="#i-play"></use></svg><span><small data-i18n="store.soon">Molt aviat a</small><b>Google Play</b></span></span>
 </div>
 </div>
 </div>
-<div aria-label="Il·lustració de l&#x27;app" class="stage" data-i18n-aria="hero.stageAria">
-<svg aria-hidden="true" class="star-deco" viewbox="0 0 24 24"><use href="#i-star"></use></svg>
-<div class="phone">
-<div class="screen">
+<div aria-label="SofIA en un iPad, un iPhone i un plegable: el diari que es llegeix com un llibre, una nota de veu transcrita i l&#x27;inici amb els objectius del mes" class="stage-box in" data-i18n-aria="hero.stageAria" role="img">
+<div class="stage">
+<div class="dv pad">
+<div class="col">
+<div class="me"><span class="av" data-i18n="demo.name">Laia</span><b data-i18n="demo.name">Laia</b></div>
+<small data-i18n="demo.count"><b>27</b> entrades · <b>5</b> seguidors</small>
+<span class="gl month" data-i18n="demo.month">Octubre 2026</span>
+<div class="row on"><b data-i18n="entry.coffee.title">El primer cafè a la terrassa</b><small data-i18n="demo.d1">6 d'octubre</small></div>
+<div class="gl row"><b data-i18n="m1.title">Tornar a caminar</b><small data-i18n="demo.d2">3 d'octubre</small></div>
+<div class="gl row"><b data-i18n="entry.voice.title">Ho vaig dir en veu alta</b><small data-i18n="demo.d3">1 d'octubre</small></div>
+<div class="gl tabs"><span><svg aria-hidden="true" class="ico"><use href="#i-search"></use></svg><span data-i18n="demo.explore">Explora</span></span><span><svg aria-hidden="true" class="ico"><use href="#i-home"></use></svg><span data-i18n="demo.home">Inici</span></span><span class="on"><svg aria-hidden="true" class="ico"><use href="#i-book"></use></svg><span data-i18n="demo.journal">Diari</span></span></div>
+</div>
+<div class="page">
+<small data-i18n="phone.date">dimarts, 6 d'octubre</small>
+<p class="t" data-i18n="entry.coffee.title">El primer cafè a la terrassa</p>
+<p class="e" data-i18n="entry.coffee.text">Avui he esmorzat fora per primer cop des que va arribar el fred. Ningú no tenia pressa, i per una vegada jo tampoc.</p>
+<p class="e" data-i18n="entry.coffee.more">M'he quedat mirant el carrer fins que se m'ha refredat el cafè.</p>
+<div class="only"><svg aria-hidden="true" class="ico"><use href="#i-lock"></use></svg><span data-i18n="aud.0.chip">Només per a tu</span></div>
+</div>
+</div>
+<div class="dv phone">
 <span class="island"></span>
-<div class="scr-head"><b data-i18n="phone.today">Avui</b><span data-i18n="phone.date">dimarts, 6 d'octubre</span></div>
-<div aria-hidden="true" class="streak"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
-<div class="scr-card">
-<div class="m"><span data-i18n="phone.cardMeta">Tarragona · 08:42</span></div>
-<h5 data-i18n="entry.coffee.title">El primer cafè a la terrassa</h5>
-<p data-i18n="phone.cardText">Ningú no tenia pressa, i per una vegada jo tampoc.</p>
+<div class="back"><span class="gl round"><svg aria-hidden="true" class="ico"><use href="#i-left"></use></svg></span><small data-i18n="entry.voice.meta">Nota de veu · 1:42</small></div>
+<p class="t" data-i18n="entry.voice.title">Ho vaig dir en veu alta</p>
+<div class="gl wave"><span aria-hidden="true" class="bars"><i style="height:30%"></i><i style="height:55%"></i><i style="height:80%"></i><i style="height:45%"></i><i style="height:95%"></i><i style="height:60%"></i><i style="height:35%"></i><i style="height:75%"></i><i style="height:50%"></i><i style="height:90%"></i><i style="height:40%"></i><i style="height:65%"></i><i style="height:85%"></i><i style="height:30%"></i><i style="height:70%"></i><i style="height:50%"></i><i style="height:95%"></i><i style="height:45%"></i><i style="height:60%"></i><i style="height:80%"></i><i style="height:35%"></i><i style="height:55%"></i><i style="height:75%"></i><i style="height:40%"></i><i style="height:88%"></i><i style="height:52%"></i><i style="height:34%"></i><i style="height:68%"></i><i style="height:92%"></i><i style="height:46%"></i><i style="height:62%"></i><i style="height:38%"></i></span></div>
+<div class="said"><svg aria-hidden="true" class="ico"><use href="#i-text"></use></svg><span data-i18n="entry.voice.transcript">Transcrita paraula per paraula</span></div>
+<p class="e" data-i18n="entry.voice.text">«…i al final ho vaig dir en veu alta, i va sonar molt més petit del que feia setmanes que em rondava pel cap.»</p>
+<div class="gl tabs"><span><svg aria-hidden="true" class="ico"><use href="#i-text"></use></svg><span data-i18n="demo.text">Text</span></span><span class="on"><svg aria-hidden="true" class="ico"><use href="#i-mic"></use></svg><span data-i18n="demo.audio">Àudio</span></span><span><svg aria-hidden="true" class="ico"><use href="#i-book"></use></svg><span data-i18n="demo.podcast">Pòdcast</span></span></div>
 </div>
-<div class="scr-card">
-<div class="m"><span data-i18n="entry.voice.meta">Nota de veu · 1:42</span></div>
-<div aria-hidden="true" class="mini-wave"><i style="height:30%"></i><i style="height:70%"></i><i style="height:45%"></i><i style="height:90%"></i><i style="height:60%"></i><i style="height:35%"></i><i style="height:80%"></i><i style="height:50%"></i><i style="height:65%"></i><i style="height:30%"></i><i style="height:75%"></i><i style="height:40%"></i><i style="height:55%"></i><i style="height:25%"></i></div>
+<div class="dv fold">
+<span class="hinge"></span>
+<div class="col">
+<div class="back"><span class="gl round"><svg aria-hidden="true" class="ico"><use href="#i-bell"></use></svg></span><b data-i18n="demo.hello">Hola, Laia</b></div>
+<div class="count"><i></i><i></i><span><b>27</b><small data-i18n="demo.entries">Entrades</small></span></div>
+<div class="gl tabs"><span><svg aria-hidden="true" class="ico"><use href="#i-search"></use></svg><span data-i18n="demo.explore">Explora</span></span><span class="on"><svg aria-hidden="true" class="ico"><use href="#i-home"></use></svg><span data-i18n="demo.home">Inici</span></span><span><svg aria-hidden="true" class="ico"><use href="#i-book"></use></svg><span data-i18n="demo.journal">Diari</span></span></div>
 </div>
-<div aria-hidden="true" class="tabbar">
-<svg class="ico"><use href="#i-home"></use></svg><svg class="ico"><use href="#i-search"></use></svg>
-<span class="fab"><svg class="ico"><use href="#i-plus"></use></svg></span>
-<svg class="ico"><use href="#i-book"></use></svg><svg class="ico"><use href="#i-bell"></use></svg>
+<div class="col">
+<b class="gt" data-i18n="goals.title">Objectius del mes</b>
+<div class="goals"><span><i class="ring" style="--p:86"><svg aria-hidden="true" class="ico"><use href="#i-flame"></use></svg></i><span data-i18n="goals.streak"><b>6</b> de 7<br>dies de ratxa</span></span><span><i class="ring" style="--p:70"><svg aria-hidden="true" class="ico"><use href="#i-clock"></use></svg></i><span data-i18n="goals.minutes"><b>42</b> de 60<br>minuts</span></span><span><i class="ring" style="--p:67"><svg aria-hidden="true" class="ico"><use href="#i-book"></use></svg></i><span data-i18n="goals.entries"><b>4</b> de 6<br>entrades</span></span></div>
+<div class="gl past"><small data-i18n="demo.past">6 d'octubre de 2025</small><p class="e" data-i18n="entry.memory.t1">Primer dia a la feina nova.</p></div>
+<div class="gl start"><svg aria-hidden="true" class="ico"><use href="#i-pencil"></use></svg><span data-i18n="demo.start">Comença una història</span></div>
 </div>
-</div>
-</div>
-<span class="float f1"><span class="dot"><svg aria-hidden="true" class="ico"><use href="#i-lock"></use></svg></span><span><span data-i18n="float.private">Només per a tu</span><small data-i18n="float.privateSub">Privada</small></span></span>
-<span class="float f2"><span class="dot"><svg aria-hidden="true" class="ico"><use href="#i-mic"></use></svg></span><span><span data-i18n="float.transcribed">Transcrita</span><small data-i18n="float.transcribedSub">La teva veu, en text</small></span></span>
-<span class="float f3"><span class="dot"><svg aria-hidden="true" class="ico"><use href="#i-calendar"></use></svg></span><span><span data-i18n="float.streak">6 dies escrits</span><small data-i18n="float.streakSub">Aquesta setmana</small></span></span>
-</div>
-</div>
-</section>
-<section class="section" id="start" data-was="empezar" style="padding-top:0">
-<div class="wrap">
-<div class="head"><div class="t">
-<span class="eyebrow" data-i18n="modes.eyebrow">Tres maneres de començar</span>
-<h2 data-i18n="modes.title">Com et vagi millor: <span class="grad-text">escrit, parlat o recordat</span></h2>
-</div></div>
-<div class="modes">
-<div aria-label="Tres maneres de començar" class="seg" data-i18n-aria="modes.eyebrow" role="tablist">
-<button aria-controls="panel-write" aria-selected="true" id="tab-write" role="tab"><svg aria-hidden="true" class="ico"><use href="#i-pencil"></use></svg><b data-i18n="modes.write">Escriu</b><span data-i18n="modes.writeText">Pàgines que es llegeixen com un llibre, amb la tipografia que triïs.</span></button>
-<button aria-controls="panel-talk" aria-selected="false" id="tab-talk" role="tab" tabindex="-1"><svg aria-hidden="true" class="ico"><use href="#i-mic"></use></svg><b data-i18n="modes.talk">Parla</b><span data-i18n="modes.talkText">Explica-ho en veu alta: SofIA ho transcriu i ho pots escoltar com un pòdcast.</span></button>
-<button aria-controls="panel-remember" aria-selected="false" id="tab-remember" role="tab" tabindex="-1"><svg aria-hidden="true" class="ico"><use href="#i-history"></use></svg><b data-i18n="modes.remember">Recorda</b><span data-i18n="modes.rememberText">Torna als teus dies, mira com canvia el teu estat d'ànim i reconeix el que es repeteix.</span></button>
-</div>
-<div class="mode-stage">
-<div aria-labelledby="tab-write" class="panel" id="panel-write" role="tabpanel">
-<figure class="shot"><img alt="" data-card="write" decoding="async" loading="lazy" src="/assets/img/cards/ca/write.webp"><figcaption class="sr-only"><span data-i18n="entry.coffee.title">El primer cafè a la terrassa</span>. <span data-i18n="entry.coffee.text">Avui he esmorzat fora per primer cop des que va arribar el fred. Ningú no tenia pressa, i per una vegada jo tampoc.</span> <span data-i18n="entry.coffee.tags">tardor, cafè</span></figcaption></figure>
-</div>
-<div aria-labelledby="tab-talk" class="panel" hidden="" id="panel-talk" role="tabpanel">
-<figure class="shot"><img alt="" data-card="talk" decoding="async" loading="lazy" src="/assets/img/cards/ca/talk.webp"><figcaption class="sr-only"><span data-i18n="entry.voice.title">Ho vaig dir en veu alta</span>.</figcaption></figure>
-<div class="transcript"><svg aria-hidden="true" class="ico"><use href="#i-text"></use></svg><p><b data-i18n="entry.voice.transcript">Transcrita paraula per paraula</b> <span data-i18n="entry.voice.text">«…i al final ho vaig dir en veu alta, i va sonar molt més petit del que feia setmanes que em rondava pel cap.»</span></p></div>
-</div>
-<div aria-labelledby="tab-remember" class="panel" hidden="" id="panel-remember" role="tabpanel">
-<p class="chip on-brand"><svg aria-hidden="true" class="ico"><use href="#i-history"></use></svg><span data-i18n="entry.memory.meta">Fa un any, tal dia com avui</span></p>
-<figure class="shot"><img alt="" data-card="remember" decoding="async" loading="lazy" src="/assets/img/cards/ca/remember.webp"><figcaption class="sr-only"><span data-i18n="entry.memory.t1">Primer dia a la feina nova.</span> <span data-i18n="entry.memory.text">Nervis dels bons. En sortir m'he quedat una estona al banc de la plaça, sense pressa per tornar.</span></figcaption></figure>
-<div aria-label="Estat d&#x27;ànim del mes" class="mood" data-i18n-aria="entry.memory.moodAria"><span data-i18n="entry.memory.m1">Tranquil</span><span data-i18n="entry.memory.m2">Agraït</span><span data-i18n="entry.memory.m3">Amb ganes</span></div>
 </div>
 </div>
 </div>
 </section>
-<section class="section" id="features" data-was="funciones" style="background:linear-gradient(180deg,transparent,var(--bg-2) 30%,var(--bg-2) 70%,transparent)">
+
+<section class="claim"><div class="wrap"><p data-i18n="claim">Hi ha dies que s'escriuen i dies que s'expliquen en veu alta. <span class="grad-text">SofIA endreça el que vius,</span> ho guarda i t'ajuda a entendre-ho.</p></div></section>
+
+<section class="pn lt" id="features" data-was="funciones empezar start">
 <div class="wrap">
-<div class="head">
-<div class="t">
-<span class="eyebrow" data-i18n="pillars.eyebrow">Tot el que hi cap, a SofIA</span>
-<h2 data-i18n="pillars.title">Un diari que s'escriu, <span class="grad-text">s'escolta i s'entén</span></h2>
-<p data-i18n="pillars.text">Amb uns minuts al dia n'hi ha prou. El temps fa la resta.</p>
+<div class="hd rv"><span class="eyebrow" data-i18n="nav.features">Funcions</span><h2 data-i18n="features.title">Tal com et surti.</h2><p class="sub" data-i18n="features.text">Escrit, parlat o recordat.</p></div>
+<div class="t3">
+<article class="bt rv">
+<span class="tag"><svg aria-hidden="true" class="ico"><use href="#i-pencil"></use></svg><span data-i18n="modes.write">Escriu</span></span>
+<h3 data-i18n="modes.writeText">Pàgines que es llegeixen com un llibre, amb la tipografia que triïs.</h3>
+<div class="leaf"><p class="t" data-i18n="entry.coffee.title">El primer cafè a la terrassa</p><p class="e"><span data-i18n="entry.coffee.text">Avui he esmorzat fora per primer cop des que va arribar el fred. Ningú no tenia pressa, i per una vegada jo tampoc.</span><i aria-hidden="true" class="caret"></i></p><p class="e" data-i18n="entry.coffee.more">M'he quedat mirant el carrer fins que se m'ha refredat el cafè.</p></div>
+</article>
+<article class="bt night rv">
+<span class="tag"><svg aria-hidden="true" class="ico"><use href="#i-mic"></use></svg><span data-i18n="modes.talk">Parla</span></span>
+<h3 data-i18n="modes.talkText">Explica-ho en veu alta: SofIA ho transcriu i ho pots escoltar com un pòdcast.</h3>
+<div class="talk"><span aria-hidden="true" class="bars"><i style="height:30%"></i><i style="height:55%"></i><i style="height:80%"></i><i style="height:45%"></i><i style="height:95%"></i><i style="height:60%"></i><i style="height:35%"></i><i style="height:75%"></i><i style="height:50%"></i><i style="height:90%"></i><i style="height:40%"></i><i style="height:65%"></i><i style="height:85%"></i><i style="height:30%"></i><i style="height:70%"></i><i style="height:50%"></i><i style="height:95%"></i><i style="height:45%"></i><i style="height:60%"></i><i style="height:80%"></i><i style="height:35%"></i><i style="height:55%"></i><i style="height:75%"></i><i style="height:40%"></i><i style="height:88%"></i><i style="height:52%"></i><i style="height:34%"></i><i style="height:68%"></i><i style="height:92%"></i><i style="height:46%"></i><i style="height:62%"></i><i style="height:38%"></i></span><p class="e" data-i18n="entry.voice.text">«…i al final ho vaig dir en veu alta, i va sonar molt més petit del que feia setmanes que em rondava pel cap.»</p></div>
+</article>
+<article class="bt brand-bg rv">
+<span class="tag"><svg aria-hidden="true" class="ico"><use href="#i-history"></use></svg><span data-i18n="modes.remember">Recorda</span></span>
+<h3 data-i18n="modes.rememberText">Torna al que vas escriure fa un any i mira com has canviat.</h3>
+<div class="ch">
+<div class="ch-who"><svg aria-hidden="true" class="face"><use href="#sofia-mark"></use></svg><b>SofIA</b></div>
+<p class="bs"><small data-i18n="demo.past">6 d'octubre de 2025</small><span class="e" data-i18n="entry.memory.t1">Primer dia a la feina nova.</span></p>
+<p class="bu"><span data-i18n="chat.q">Què en penses, del que em va passar?</span></p>
+<p class="bs"><span data-i18n="chat.a">Que tenies nervis i hi vas anar igualment. Què li diries avui a aquella Laia?</span></p>
 </div>
-<div class="ctrl" data-for="car-pillars">
-<button aria-label="Anterior" data-dir="-1" data-i18n-aria="carousel.prev" type="button"><svg aria-hidden="true" class="ico"><use href="#i-left"></use></svg></button>
-<button aria-label="Següent" data-dir="1" data-i18n-aria="carousel.next" type="button"><svg aria-hidden="true" class="ico"><use href="#i-right"></use></svg></button>
-</div>
-</div>
-<div class="carousel">
-<div aria-label="Sis raons per fer servir SofIA" aria-roledescription="carrusel" class="track" data-i18n-aria="pillars.aria" id="car-pillars" role="region" tabindex="0">
-<article class="feature"><span class="num">01 / 06</span><span class="tile"><svg aria-hidden="true" class="ico"><use href="#i-book"></use></svg></span><h3 data-i18n="p1.title">El teu diari, en tots els formats</h3><p data-i18n="p1.text">Hi ha dies que s'escriuen i dies que s'expliquen en veu alta.</p><ul><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p1.b1">Pàgines que es llegeixen com un llibre</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p1.b2">Entrades que s'escolten com un pòdcast</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p1.b3">La teva veu, les teves imatges i la teva música, juntes</span></li></ul></article>
-<article class="feature"><span class="num">02 / 06</span><span class="tile"><svg aria-hidden="true" class="ico"><use href="#i-lock"></use></svg></span><h3 data-i18n="p2.title">Privacitat a la teva mida</h3><p data-i18n="p2.text">Cada entrada tria el seu propi públic, i l'última paraula sempre és teva.</p><ul><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p2.b1">Només tu, el teu cercle, qui et segueix o tothom</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p2.b2">Històries sense signar, quan el que compta és el que expliques</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p2.b3">El teu diari, tancat amb pany i clau amb la teva empremta o la teva cara</span></li></ul></article>
-<article class="feature"><span class="num">03 / 06</span><span class="tile"><svg aria-hidden="true" class="ico"><use href="#i-sparkles"></use></svg></span><h3 data-i18n="p3.title">Una intel·ligència que t'entén</h3><p data-i18n="p3.text">T'ajuda a arrencar, t'escolta quan prefereixes parlar i t'ajuda a entendre què hi ha darrere de les teves paraules.</p><ul><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p3.b1">Posa nom al que sents</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p3.b2">Reconeix el que es repeteix en els teus dies</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p3.b3">Mira la teva història amb més perspectiva</span></li></ul></article>
-<article class="feature"><span class="num">04 / 06</span><span class="tile"><svg aria-hidden="true" class="ico"><use href="#i-world"></use></svg></span><h3 data-i18n="p4.title">Històries que inspiren</h3><p data-i18n="p4.text">Darrere de cada diari hi ha una persona. Una xarxa pensada per llegir-se amb calma.</p><ul><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p4.b1">Descobreix històries segons el que t'interessa</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p4.b2">Coneix gent que viu a prop teu</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p4.b3">Comparteix el que vulguis que faci companyia a d'altres</span></li></ul></article>
-<article class="feature"><span class="num">05 / 06</span><span class="tile"><svg aria-hidden="true" class="ico"><use href="#i-seedling"></use></svg></span><h3 data-i18n="p5.title">Pensat per al teu benestar</h3><p data-i18n="p5.text">Explicar el que et passa ajuda a entendre-ho, i entendre-ho ajuda a cuidar-te.</p><ul><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p5.b1">Observa com evoluciona el teu estat d'ànim</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p5.b2">Petits xequejos de benestar, al teu ritme</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p5.b3">Connectat amb l'app de salut del mòbil</span></li></ul></article>
-<article class="feature"><span class="num">06 / 06</span><span class="tile"><svg aria-hidden="true" class="ico"><use href="#i-calendar"></use></svg></span><h3 data-i18n="p6.title">Una rutina que arrela</h3><p data-i18n="p6.text">Amb uns minuts al dia n'hi ha prou; el temps fa la resta.</p><ul><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p6.b1">Objectius a la teva mida i recordatoris a la teva hora</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p6.b2">Els teus dies escrits, d'un cop d'ull</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p6.b3">Escriu en un tres i no res des de la pantalla d'inici o amb un pensament ràpid</span></li></ul></article>
-</div>
-<div class="dots" data-for="car-pillars"></div>
+</article>
 </div>
 </div>
 </section>
-<section class="section" id="privacy" data-was="privacidad">
+
+<section class="pn dk" id="privacy" data-was="privacidad">
 <div class="wrap">
-<div class="head"><div class="t">
-<span class="eyebrow" data-i18n="privacy.eyebrow">Privacitat a la teva mida</span>
-<h2 data-i18n="privacy.title">Cada entrada tria <span class="grad-text">el seu propi públic</span></h2>
-<p data-i18n="privacy.text">Tu poses el límit, i el canvies quan vulguis.</p>
-</div></div>
-<div class="bento">
-<div class="cell c-aud">
+<div class="hd rv"><span class="eyebrow" data-i18n="nav.privacy">Privacitat</span><h2 data-i18n="privacy.title">Cada entrada tria <span class="grad-text">el seu propi públic</span></h2><p class="sub" data-i18n="privacy.text">Tu poses el límit, i el canvies quan vulguis.</p></div>
+<div class="aud">
+<div aria-live="polite" class="who rv">
+<span class="k" data-i18n="privacy.whoReads">Qui la llegeix</span>
+<b data-i18n="aud.1.who" id="aud-who">Les persones del teu cercle</b>
+<p data-i18n="aud.1.text" id="aud-text">Només qui has posat en aquest cercle. La resta no sap ni que existeix.</p>
+<div class="avatars" data-n="1" id="aud-avatars"><span data-i18n="aud.you">Tu</span><i></i><i></i><i></i><i></i><i></i><em data-i18n="aud.1.more" id="aud-more">3 persones</em></div>
+<span class="chip" id="aud-chip"><svg aria-hidden="true" class="ico"><use href="#i-heart-users"></use></svg><span data-i18n="aud.1.chip">El teu cercle</span></span>
+</div>
+<div class="orbits-box rv">
+<div aria-hidden="true" class="orbits" data-n="1" id="aud-orbits">
+<span class="rg r3"><em data-i18n="aud.3.label">Tothom</em></span><span class="rg r2"><em data-i18n="aud.2.label">Qui et segueix</em></span><span class="rg r1"><em data-i18n="aud.1.label">El teu cercle</em></span>
+<span class="dots l3"><i style="left:97.0%;top:67.1%"></i><i style="left:6.7%;top:75.0%"></i><i style="left:9.0%;top:21.3%"></i><i style="left:88.3%;top:17.9%"></i><i style="left:75.0%;top:93.3%"></i><i style="left:28.9%;top:95.3%"></i><i style="left:25.0%;top:6.7%"></i><i style="left:98.3%;top:37.1%"></i></span><span class="dots l2"><i style="left:79.5%;top:70.6%"></i><i style="left:43.7%;top:85.5%"></i><i style="left:15.2%;top:59.3%"></i><i style="left:24.5%;top:24.5%"></i><i style="left:75.5%;top:24.5%"></i></span><span class="dots l1"><i style="left:69.1%;top:61.0%"></i><i style="left:30.9%;top:61.0%"></i><i style="left:32.0%;top:37.4%"></i></span>
+<span class="core" data-i18n="aud.you">Tu</span>
+</div>
 <div aria-label="Tria qui llegeix aquesta entrada" class="aud-picker" data-i18n-aria="privacy.pickerAria" role="group">
-<button aria-pressed="true" data-aud="0" type="button"><svg aria-hidden="true" class="ico"><use href="#i-lock"></use></svg><span data-i18n="aud.0.label">Només tu</span></button>
-<button aria-pressed="false" data-aud="1" type="button"><svg aria-hidden="true" class="ico"><use href="#i-heart-users"></use></svg><span data-i18n="aud.1.label">El teu cercle</span></button>
+<button aria-pressed="false" data-aud="0" type="button"><svg aria-hidden="true" class="ico"><use href="#i-lock"></use></svg><span data-i18n="aud.0.label">Només tu</span></button>
+<button aria-pressed="true" data-aud="1" type="button"><svg aria-hidden="true" class="ico"><use href="#i-heart-users"></use></svg><span data-i18n="aud.1.label">El teu cercle</span></button>
 <button aria-pressed="false" data-aud="2" type="button"><svg aria-hidden="true" class="ico"><use href="#i-users"></use></svg><span data-i18n="aud.2.label">Qui et segueix</span></button>
 <button aria-pressed="false" data-aud="3" type="button"><svg aria-hidden="true" class="ico"><use href="#i-world"></use></svg><span data-i18n="aud.3.label">Tothom</span></button>
 </div>
-<div class="aud-view">
-<div class="aud-card">
-<span class="chip" id="aud-chip"><svg aria-hidden="true" class="ico"><use href="#i-lock"></use></svg><span data-i18n="aud.0.chip">Només per a tu</span></span>
-<figure class="shot"><img alt="" data-card="audience" decoding="async" loading="lazy" src="/assets/img/cards/ca/audience.webp"><figcaption class="sr-only"><span data-i18n="privacy.entryTitle">El que no he explicat a ningú</span>. <span data-i18n="privacy.entryText">Hi ha coses que primer les he d'entendre jo.</span></figcaption></figure>
-</div>
-<div aria-live="polite" class="who-sees">
-<b data-i18n="privacy.whoReads">Qui la llegeix</b>
-<div class="avatars" id="aud-avatars"><i></i><em data-i18n="aud.0.who">Només tu</em></div>
-<p data-i18n="aud.0.text" id="aud-text">Ningú més la veu. Tampoc no surt al teu perfil.</p>
 </div>
 </div>
-</div>
-<div class="cell c-1"><span class="ic"><svg aria-hidden="true" class="ico"><use href="#i-mask"></use></svg></span><h3 data-i18n="privacy.anonTitle">Sense signar</h3><p data-i18n="privacy.anonText">Publica de manera anònima quan el que compta és el que expliques.</p></div>
-<div class="cell c-2"><span class="ic"><svg aria-hidden="true" class="ico"><use href="#i-clock"></use></svg></span><h3 data-i18n="privacy.schedTitle">Programada</h3><p data-i18n="privacy.schedText">Entrades que esperen el seu moment per ser llegides.</p></div>
-<div class="cell c-3 c-dark"><span class="ic"><svg aria-hidden="true" class="ico"><use href="#i-faceid"></use></svg></span><h3 data-i18n="privacy.lockTitle">Amb pany i clau</h3><p data-i18n="privacy.lockText">Obre el teu diari amb la teva empremta o la teva cara.</p></div>
-<div class="cell c-4"><span class="ic"><svg aria-hidden="true" class="ico"><use href="#i-download"></use></svg></span><h3 data-i18n="privacy.exportTitle">Endú-te'l</h3><p data-i18n="privacy.exportText">Exporta el teu diari quan vulguis.</p><div class="fmt"><span>HTML</span><span data-i18n="privacy.formatText">Text</span><span>Markdown</span></div></div>
-<div class="cell c-5"><span class="ic"><svg aria-hidden="true" class="ico"><use href="#i-trash"></use></svg></span><h3 data-i18n="privacy.deleteTitle">I se'n va amb tu</h3><p data-i18n="privacy.deleteText">Si esborres el compte, el teu diari s'esborra amb ell. <a href="/ca/delete-account">Com funciona</a></p></div>
+<div class="q4 rv">
+<div class="op"><span class="ib"><svg aria-hidden="true" class="ico"><use href="#i-mask"></use></svg></span><h3 data-i18n="privacy.anonTitle">Sense signar</h3><p data-i18n="privacy.anonText">Publica de manera anònima quan el que compta és el que expliques.</p></div>
+<div class="op"><span class="ib"><svg aria-hidden="true" class="ico"><use href="#i-clock"></use></svg></span><h3 data-i18n="privacy.schedTitle">Programada</h3><p data-i18n="privacy.schedText">Entrades que esperen el seu moment per ser llegides.</p></div>
+<div class="op"><span class="ib"><svg aria-hidden="true" class="ico"><use href="#i-faceid"></use></svg></span><h3 data-i18n="privacy.lockTitle">Amb pany i clau</h3><p data-i18n="privacy.lockText">Obre el teu diari amb la teva empremta o la teva cara.</p></div>
+<div class="op"><span class="ib"><svg aria-hidden="true" class="ico"><use href="#i-users"></use></svg></span><h3 data-i18n="privacy.privTitle">Diari privat</h3><p data-i18n="privacy.privText">Pots fer privat tot el diari: només el llegeix qui acceptes.</p></div>
 </div>
 </div>
 </section>
-<section class="section" id="moments" data-was="momentos" style="padding-top:0">
+
+<section class="wall-box" id="moments" data-was="momentos">
+<div class="wrap"><div class="hd rv"><span class="eyebrow" data-i18n="moments.eyebrow">Comunitat</span><h2 data-i18n="moments.title">Una xarxa per <span class="grad-text">llegir-se amb calma</span></h2><p class="sub" data-i18n="moments.text">Darrere de cada diari hi ha una persona.</p></div></div>
+<div class="wall" id="wall" role="region" tabindex="0" aria-label="Entrades d&#x27;exemple." data-i18n-aria="moments.sample">
+<div class="wall-set">
+<div class="wc"><div class="tl a"><figure class="shot"><img alt="" data-card="m1" decoding="async" loading="lazy" src="/assets/img/cards/ca/m1.webp"><figcaption class="sr-only"><span data-i18n="m1.who">Laia · Tarragona</span>. <span data-i18n="m1.title">Tornar a caminar</span>. <span data-i18n="m1.text">Cinc quilòmetres, a poc a poc, sense mirar el rellotge. Ja no recordava que bé que prova. Gràcies per insistir, @marc.girona.</span></figcaption></figure></div></div>
+<div class="wc"><div class="tl b"><figure class="shot"><img alt="" data-card="m2" decoding="async" loading="lazy" src="/assets/img/cards/ca/m2.webp"><figcaption class="sr-only"><span data-i18n="m2.who">Sense signar</span>. <span data-i18n="m2.title">Avui he demanat ajuda per primer cop</span>.</figcaption></figure></div><div class="tl c"><figure class="shot"><img alt="" data-card="m3" decoding="async" loading="lazy" src="/assets/img/cards/ca/m3.webp"><figcaption class="sr-only"><span data-i18n="m3.who">Marc · Girona</span>. <span data-i18n="m3.text">El primer dia de la meva filla a l'escola.</span></figcaption></figure></div></div>
+<div class="wc"><div class="tl c"><figure class="shot"><img alt="" data-card="m6" decoding="async" loading="lazy" src="/assets/img/cards/ca/m6.webp"><figcaption class="sr-only"><span data-i18n="m3.who">Marc · Girona</span>. <span data-i18n="m6.title">La primera nevada</span>. <span data-i18n="m6.text">Hem pujat només per veure-la caure. Dues hores de cotxe per deu minuts de silenci.</span></figcaption></figure></div></div>
+<div class="wc"><div class="tl a"><figure class="shot"><img alt="" data-card="m4" decoding="async" loading="lazy" src="/assets/img/cards/ca/m4.webp"><figcaption class="sr-only"><span data-i18n="m4.who">Núria · Lleida</span>. <span data-i18n="m4.title">Les cartes de l'àvia</span>. <span data-i18n="m4.text">Les guardava lligades amb un cordill. Avui les he llegides en veu alta, perquè no es perdin.</span></figcaption></figure></div></div>
+<div class="wc"><div class="tl b"><figure class="shot"><img alt="" data-card="m5" decoding="async" loading="lazy" src="/assets/img/cards/ca/m5.webp"><figcaption class="sr-only"><span data-i18n="m5.who">Jordi · Barcelona</span>. <span data-i18n="m5.title">M'ho apunto per al dia que dubti</span>. <span data-i18n="m5.text">He dit que no a un projecte que no em deixava dormir. Ningú no s'ha enfadat.</span></figcaption></figure></div></div>
+<div class="wc"><div class="tl c"><figure class="shot"><img alt="" data-card="m7" decoding="async" loading="lazy" src="/assets/img/cards/ca/m7.webp"><figcaption class="sr-only"><span data-i18n="m1.who">Laia · Tarragona</span>. <span data-i18n="entry.coffee.title">El primer cafè a la terrassa</span>. <span data-i18n="entry.coffee.text">Avui he esmorzat fora per primer cop des que va arribar el fred. Ningú no tenia pressa, i per una vegada jo tampoc.</span></figcaption></figure></div></div>
+</div>
+</div>
+<p class="sample"><span data-i18n="moments.sample">Entrades d'exemple.</span> <button hidden id="wall-stop" type="button"><span data-i18n="carousel.pause">Atura el moviment</span><span data-i18n="carousel.play" hidden>Reprèn el moviment</span></button></p>
+</section>
+
+<section class="pn vi" id="ai" data-was="ia">
 <div class="wrap">
-<div class="head">
-<div class="t">
-<span class="eyebrow" data-i18n="moments.eyebrow">Històries que inspiren</span>
-<h2 data-i18n="moments.title">Una xarxa per <span class="grad-text">llegir-se amb calma</span></h2>
-<p class="sample" data-i18n="moments.sample">Entrades d'exemple.</p>
+<div class="hd rv"><span class="eyebrow" data-i18n="nav.ai">Intel·ligència</span><h2 data-i18n="ai.title">T'ajuda a <span class="grad-text">entendre el que sents</span></h2><p class="sub" data-i18n="ai.text">La veu i la comprensió continuen sent teves.</p></div>
+<div class="q3 rv">
+<article>
+<div class="ch">
+<div class="ch-who"><svg aria-hidden="true" class="face"><use href="#sofia-mark"></use></svg><b>SofIA</b></div>
+<p class="bu"><span data-i18n="c1.1">Avui he esmorzat a la terrassa.</span></p>
+<p class="bs"><span data-i18n="c1.2">Què veies des de la taula?</span></p>
+<p class="bu"><span data-i18n="c1.3">El carrer, i ningú amb pressa.</span></p>
+<p class="bs"><span data-i18n="c1.4">Aquí tens per on continuar. I tu, en tenies?</span></p>
+<div aria-hidden="true" class="gl cm"><span data-i18n="chat.write">Escriu a SofIA…</span><i><svg aria-hidden="true" class="ico"><use href="#i-up"></use></svg></i></div>
 </div>
-<div class="ctrl" data-for="car-moments">
-<button aria-label="Anterior" data-dir="-1" data-i18n-aria="carousel.prev" type="button"><svg aria-hidden="true" class="ico"><use href="#i-left"></use></svg></button>
-<button aria-label="Següent" data-dir="1" data-i18n-aria="carousel.next" type="button"><svg aria-hidden="true" class="ico"><use href="#i-right"></use></svg></button>
+<div class="ai-t"><h3 data-i18n="ai.s1.title">Adeu a la pàgina en blanc</h3><p data-i18n="ai.s1.text">Et proposa idees sobre les quals escriure, a partir del que llegeixes o amb preguntes senzilles.</p></div>
+</article>
+<article>
+<div class="ch">
+<div class="ch-who"><svg aria-hidden="true" class="face"><use href="#sofia-mark"></use></svg><b>SofIA</b></div>
+<p class="bu note"><svg aria-hidden="true" class="ico"><use href="#i-mic"></use></svg><span aria-hidden="true" class="bars small"><i style="height:30%"></i><i style="height:55%"></i><i style="height:80%"></i><i style="height:45%"></i><i style="height:95%"></i><i style="height:60%"></i><i style="height:35%"></i><i style="height:75%"></i><i style="height:50%"></i><i style="height:90%"></i><i style="height:40%"></i><i style="height:65%"></i><i style="height:85%"></i><i style="height:30%"></i><i style="height:70%"></i><i style="height:50%"></i><i style="height:95%"></i><i style="height:45%"></i><i style="height:60%"></i><i style="height:80%"></i><i style="height:35%"></i><i style="height:55%"></i><i style="height:75%"></i><i style="height:40%"></i><i style="height:88%"></i><i style="height:52%"></i><i style="height:34%"></i><i style="height:68%"></i><i style="height:92%"></i><i style="height:46%"></i><i style="height:62%"></i><i style="height:38%"></i></span><span>1:42</span></p>
+<p class="bs"><small data-i18n="entry.voice.transcript">Transcrita paraula per paraula</small><span class="e" data-i18n="entry.voice.text">«…i al final ho vaig dir en veu alta, i va sonar molt més petit del que feia setmanes que em rondava pel cap.»</span></p>
+<p class="bu"><span data-i18n="c2.q">Què va canviar quan ho vaig dir?</span></p>
+<p class="bs"><span data-i18n="c2.a">Que va deixar de donar voltes: setmanes pensant-hi van cabre en una frase.</span></p>
+<div aria-hidden="true" class="gl cm"><span data-i18n="chat.write">Escriu a SofIA…</span><i><svg aria-hidden="true" class="ico"><use href="#i-up"></use></svg></i></div>
 </div>
+<div class="ai-t"><h3 data-i18n="ai.s2.title">T'escolta</h3><p data-i18n="ai.s2.text">Grava la teva veu o un vídeo: SofIA ho transcriu i hi posa subtítols.</p></div>
+</article>
+<article>
+<div class="ch">
+<div class="ch-who"><svg aria-hidden="true" class="face"><use href="#sofia-mark"></use></svg><b>SofIA</b></div>
+<p class="bu"><span data-i18n="c3.1">Què es nota en el que he escrit avui?</span></p>
+<p class="bs"><span data-i18n="c3.2">Més nervis que cansament: la feina nova hi surt tres vegades.</span></p>
+<p class="bu"><span data-i18n="c3.3">No me n'havia adonat.</span></p>
+<p class="bs"><span data-i18n="c3.4">També dius que has dormit millor. Què ha estat diferent aquesta setmana?</span></p>
+<div aria-hidden="true" class="gl cm"><span data-i18n="chat.write">Escriu a SofIA…</span><i><svg aria-hidden="true" class="ico"><use href="#i-up"></use></svg></i></div>
 </div>
-<div class="carousel">
-<div aria-label="Entrades d&#x27;exemple." aria-roledescription="carrusel" class="track" data-i18n-aria="moments.sample" id="car-moments" role="region" tabindex="0">
-<div class="moment"><figure class="shot"><img alt="" data-card="m1" decoding="async" loading="lazy" src="/assets/img/cards/ca/m1.webp"><figcaption class="sr-only"><span data-i18n="m1.who">Laia · Tarragona</span>. <span data-i18n="m1.when">Fa 2 h</span>. <span data-i18n="m1.title">Tornar a córrer</span>. <span data-i18n="m1.text">Cinc quilòmetres, a poc a poc, sense mirar el rellotge. Ja no me'n recordava, de com prova de bé.</span></figcaption></figure><span class="chip"><svg aria-hidden="true" class="ico"><use href="#i-world"></use></svg><span data-i18n="aud.3.chip">Per a tothom</span></span></div>
-<div class="moment b"><figure class="shot"><img alt="" data-card="m2" decoding="async" loading="lazy" src="/assets/img/cards/ca/m2.webp"><figcaption class="sr-only"><span data-i18n="m2.who">Sense signar</span>. <span data-i18n="m2.when">Ahir</span>. <span data-i18n="m2.text">Avui he demanat ajuda per primer cop. No ha estat tan difícil com em pensava.</span></figcaption></figure><span class="chip"><svg aria-hidden="true" class="ico"><use href="#i-mask"></use></svg><span data-i18n="m2.chip">Anònima</span></span></div>
-<div class="moment c"><figure class="shot"><img alt="" data-card="m3" decoding="async" loading="lazy" src="/assets/img/cards/ca/m3.webp"><figcaption class="sr-only"><span data-i18n="m3.who">Marc · Girona</span>. <span data-i18n="m3.date">Aquest matí</span>. <span data-i18n="m3.text">El primer dia de la meva filla a l'escola.</span></figcaption></figure><span class="chip"><svg aria-hidden="true" class="ico"><use href="#i-users"></use></svg><span data-i18n="aud.2.chip">Seguidors</span></span></div>
-<div class="moment"><figure class="shot"><img alt="" data-card="m4" decoding="async" loading="lazy" src="/assets/img/cards/ca/m4.webp"><figcaption class="sr-only"><span data-i18n="m4.who">Núria · Lleida</span>. <span data-i18n="m4.when">Diumenge</span>. <span data-i18n="m4.title">La recepta de la meva àvia</span>. <span data-i18n="m4.text">L'he feta per primer cop sense trucar-li. M'ha sortit gairebé igual.</span> <span data-i18n="m4.tags">família, cuina</span></figcaption></figure><span class="chip"><svg aria-hidden="true" class="ico"><use href="#i-world"></use></svg><span data-i18n="aud.3.chip">Per a tothom</span></span></div>
-<div class="moment b"><figure class="shot"><img alt="" data-card="m5" decoding="async" loading="lazy" src="/assets/img/cards/ca/m5.webp"><figcaption class="sr-only"><span data-i18n="m5.who">Jordi · Barcelona</span>. <span data-i18n="m5.date">Avui</span>. <span data-i18n="m5.text">M'ho apunto per al dia que dubti: avui m'ha sortit bé.</span></figcaption></figure><span class="chip"><svg aria-hidden="true" class="ico"><use href="#i-users"></use></svg><span data-i18n="aud.2.chip">Seguidors</span></span></div>
+<div class="ai-t"><h3 data-i18n="ai.s3.title">El que hi ha darrere</h3><p data-i18n="ai.s3.text">Posa nom al que sents i reconeix el que es repeteix en els teus dies.</p></div>
+</article>
 </div>
-<div class="dots" data-for="car-moments"></div>
-</div>
+<p class="sample" data-i18n="chat.sample">Converses d'exemple.</p>
 </div>
 </section>
-<section class="section" id="ai" data-was="ia" style="padding-top:0">
+
+<section class="pn lt" id="wellbeing">
 <div class="wrap">
-<div class="ai">
-<div class="head"><div class="t">
-<span class="eyebrow" data-i18n="ai.eyebrow">Una intel·ligència que t'entén</span>
-<h2 data-i18n="ai.title">T'ajuda a <span class="grad-text">entendre el que sents</span></h2>
-<p data-i18n="ai.text">La veu i la comprensió continuen sent teves.</p>
-</div></div>
-<div class="ai-steps">
-<div class="ai-step"><span class="k" data-i18n="ai.s1.k">Per començar</span><h3 data-i18n="ai.s1.title">Adeu a la pàgina en blanc</h3><p data-i18n="ai.s1.text">Et proposa idees sobre les quals escriure, a partir del que llegeixes o amb preguntes senzilles.</p><div class="chips"><span data-i18n="ai.s1.c1">Idees</span><span data-i18n="ai.s1.c2">Preguntes</span><span data-i18n="ai.s1.c3">Pensaments ràpids</span></div></div>
-<div class="ai-step"><span class="k" data-i18n="ai.s2.k">Per explicar</span><h3 data-i18n="ai.s2.title">T'escolta</h3><p data-i18n="ai.s2.text">Grava la teva veu o un vídeo: SofIA ho transcriu i hi posa subtítols.</p><div class="chips"><span data-i18n="ai.s2.c1">Parla</span><span data-i18n="ai.s2.c2">Transcripció</span><span data-i18n="ai.s2.c3">Subtítols</span></div></div>
-<div class="ai-step"><span class="k" data-i18n="ai.s3.k">Per entendre</span><h3 data-i18n="ai.s3.title">El que hi ha darrere</h3><p data-i18n="ai.s3.text">Posa nom al que sents i reconeix el que es repeteix en els teus dies.</p><div class="chips"><span data-i18n="ai.s3.c1">Resum</span><span data-i18n="ai.s3.c2">Temes</span><span data-i18n="ai.s3.c3">Estat d'ànim</span></div></div>
-</div>
-</div>
-</div>
-</section>
-<section class="section" id="questions" data-was="preguntas" style="padding-top:0">
-<div class="wrap">
-<div class="head"><div class="t">
-<span class="eyebrow" data-i18n="faq.eyebrow">Preguntes</span>
-<h2 data-i18n="faq.title">El que <span class="grad-text">més ens pregunteu</span></h2>
-</div></div>
-<div class="faq">
-<details open=""><summary data-i18n="faq.q1">Quant costa?</summary><div class="ans"><p data-i18n="faq.a1">Res. SofIA és gratuïta i es manté amb anuncis, sempre indicats com a publicitat: el diari, la xarxa i una quota d'intel·ligència artificial no costen res. Per a més IA, o per fer servir SofIA sense anuncis, hi ha SofIA Plus, Pro i Max, subscripcions mensuals que es cancel·len en qualsevol moment. Si els anuncis s'adapten als teus interessos es decideix a <span class="app-label" lang="es">Ajustes › Privacidad › Anuncios personalizados</span>. El que escrius, els teus interessos i les teves dades de benestar mai no viatgen en un anunci.</p></div></details>
-<details><summary data-i18n="faq.q2">Qui pot llegir el que escric?</summary><div class="ans"><p data-i18n="faq.a2">Cada entrada tria el seu públic: només tu, el teu cercle, qui et segueix o tothom. També es pot publicar sense signar, programar una entrada per a més endavant i fer privat tot el diari.</p></div></details>
-<details><summary data-i18n="faq.q3">Què fa la intel·ligència artificial amb les meves entrades?</summary><div class="ans"><p data-i18n="faq.a3">Transcriu els teus àudios, resumeix i ordena les teves entrades i ajuda a veure el que es repeteix. Funciona als servidors de SofIA i, en part, al mateix dispositiu. El teu diari mai no s'utilitza per entrenar models. Ho explica amb detall el <a href="/ai">Consentiment d'IA</a>.</p></div></details>
-<details><summary data-i18n="faq.q4">En quins idiomes és l'app?</summary><div class="ans"><p data-i18n="faq.a4">Ara per ara l'app és en castellà, i cada entrada s'escriu en la llengua que es prefereixi. La resta d'idiomes és en preparació.</p></div></details>
-<details><summary data-i18n="faq.q5">Puc endur-me el meu diari o esborrar-lo?</summary><div class="ans"><p data-i18n="faq.a5">Sí, les dues coses i en qualsevol moment. S'explica a <a href="/ca/help">Ajuda</a> i a <a href="/ca/delete-account">Esborrar el teu compte</a>.</p></div></details>
+<div class="hd rv"><span class="eyebrow" data-i18n="well.eyebrow">Benestar</span><h2 data-i18n="well.title">Amb uns minuts al dia n'hi ha prou.</h2><p class="sub" data-i18n="well.text">El temps fa la resta.</p></div>
+<div class="bn">
+<article class="bt s4 rv"><h3 class="big" data-i18n="p5.title">Pensat per al teu benestar</h3><p><span data-i18n="p5.text">Explicar el que et passa ajuda a entendre-ho, i entendre-ho ajuda a cuidar-te.</span> <span data-i18n="well.check">Observa com evoluciona el teu estat d'ànim, amb petits xequejos al teu ritme.</span></p>
+<svg aria-hidden="true" class="mood-line" viewBox="0 12 640 126"><defs><linearGradient id="ml" x1="0" x2="1"><stop offset="0" stop-color="#3B7BFF"/><stop offset="1" stop-color="#8E6BFF"/></linearGradient></defs><path d="M8 128C70 118 96 60 150 72S232 132 290 110S380 36 436 46S530 96 580 62S620 30 632 26" fill="none" stroke="url(#ml)" stroke-width="7" stroke-linecap="round" stroke-dasharray="800"/><circle cx="290" cy="110" r="8" fill="#3B7BFF"/><circle class="pu" cx="436" cy="46" r="20" fill="#F2A93B" opacity=".28"/><circle cx="436" cy="46" r="10" fill="#F2A93B"/></svg></article>
+<article class="bt s2 brand-bg rv"><h3 class="big" data-i18n="p6.title">Una rutina que arrela</h3><p class="six" data-i18n="week.of"><b>6</b> de 7 dies</p><div aria-hidden="true" class="week"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="now"></i></div><p data-i18n="p6.b1">Objectius a la teva mida i recordatoris a la teva hora</p></article>
+<article class="bt s2 sky-bg rv"><h3 data-i18n="goals.title">Objectius del mes</h3><p data-i18n="goals.text">Ratxa, minuts i entrades, a la mida que triïs.</p><div class="goals"><span><i class="ring" style="--p:86"><svg aria-hidden="true" class="ico"><use href="#i-flame"></use></svg></i><span data-i18n="goals.streak"><b>6</b> de 7<br>dies de ratxa</span></span><span><i class="ring" style="--p:70"><svg aria-hidden="true" class="ico"><use href="#i-clock"></use></svg></i><span data-i18n="goals.minutes"><b>42</b> de 60<br>minuts</span></span><span><i class="ring" style="--p:67"><svg aria-hidden="true" class="ico"><use href="#i-book"></use></svg></i><span data-i18n="goals.entries"><b>4</b> de 6<br>entrades</span></span></div></article>
+<article class="bt s2 night rv"><h3 data-i18n="repeat.title">El que es repeteix</h3><p data-i18n="repeat.text">Els temes que tornen a les teves entrades, a la vista.</p><div class="topics"><span data-i18n="repeat.t1">feina nova</span><span data-i18n="repeat.t2">caminar</span><span data-i18n="repeat.t3">cafè</span><span data-i18n="repeat.t4">tardor</span></div></article>
+<article class="bt s2 lilac-bg rv"><h3 data-i18n="check.title">Xequejos al teu ritme</h3><p data-i18n="check.text">Petits xequejos d'ànim, quan a tu et vagi bé.</p><div class="ask"><b data-i18n="check.ask">Com estàs avui?</b><div aria-hidden="true" class="scale"><i></i><i></i><i></i><i></i><i></i></div><div class="moods"><span data-i18n="entry.memory.m1">Tranquil</span><span data-i18n="entry.memory.m2">Agraït</span><span data-i18n="entry.memory.m3">Amb ganes</span></div></div></article>
+<article class="bt s2 rv"><span class="ib"><svg aria-hidden="true" class="ico"><use href="#i-lock"></use></svg></span><h3 data-i18n="privacy.lockTitle">Amb pany i clau</h3><p data-i18n="well.lockText">Bloqueja el diari amb l'empremta o la cara: només s'obre amb tu.</p></article>
+<article class="bt s2 rv"><span class="ib"><svg aria-hidden="true" class="ico"><use href="#i-download"></use></svg></span><h3 data-i18n="privacy.exportTitle">Endú-te'l</h3><p data-i18n="privacy.exportText">Exporta el teu diari quan vulguis, en HTML, text o Markdown.</p></article>
+<article class="bt s2 rv"><span class="ib"><svg aria-hidden="true" class="ico"><use href="#i-trash"></use></svg></span><h3 data-i18n="privacy.deleteTitle">I se'n va amb tu</h3><p data-i18n="privacy.deleteText">Si esborres el compte, el teu diari s'esborra amb ell. <a href="/ca/delete-account">Com funciona</a></p></article>
 </div>
 </div>
 </section>
-<section aria-labelledby="cta-title" class="wrap">
-<div class="cta">
-<svg aria-hidden="true" class="star-deco" viewbox="0 0 24 24"><use href="#i-star"></use></svg>
-<div>
-<h2 data-i18n="cta.title" id="cta-title">La teva història, en veu alta.</h2>
-<p data-i18n="cta.health">SofIA t'acompanya i complementa, sense substituir-la, l'ajuda d'un professional de la salut.</p>
-</div>
+
+<section aria-labelledby="cta-title" class="pn ob">
+<div aria-hidden="true" class="cta-sky"><span class="rings c"><i></i><i></i></span><svg aria-hidden="true" class="sp" style="left:18%;top:22%;width:22px;color:#fff" viewBox="0 0 24 24"><use href="#i-star"></use></svg><svg aria-hidden="true" class="sp" style="right:20%;top:60%;width:16px;color:#fff;animation-delay:-2.4s" viewBox="0 0 24 24"><use href="#i-star"></use></svg><svg aria-hidden="true" class="sp" style="right:27%;top:18%;width:12px;color:#FFB3D1;animation-delay:-3.6s" viewBox="0 0 24 24"><use href="#i-star"></use></svg></div>
+<div class="wrap cta-in">
+<svg aria-hidden="true" class="app-mark"><use href="#sofia-mark"></use></svg>
+<h2 data-i18n="hero.title" id="cta-title">La teva <span class="grad-text">història</span>, en veu alta.</h2>
 <div class="stores">
 <span aria-disabled="true" class="store"><svg aria-hidden="true" class="ico"><use href="#i-apple"></use></svg><span><small data-i18n="store.soon">Molt aviat a</small><b>App Store</b></span></span>
 <span aria-disabled="true" class="store"><svg aria-hidden="true" class="ico"><use href="#i-play"></use></svg><span><small data-i18n="store.soon">Molt aviat a</small><b>Google Play</b></span></span>
 </div>
+<p data-i18n="cta.health">SofIA t'acompanya i complementa, sense substituir-la, l'ajuda d'un professional de la salut.</p>
 </div>
 </section>
 
@@ -316,15 +324,17 @@
 <div class="about">
 <a class="brand" href="/ca/"><svg aria-hidden="true"><use href="#sofia-mark"></use></svg><span>SofIA</span></a>
 <p class="slogan"><span class="grad-text" data-i18n="cta.title">La teva història, en veu alta.</span></p>
+<ul><li><a href="mailto:hello@sofia.ismx.app">hello@sofia.ismx.app</a></li><li><a href="mailto:legal@sofia.ismx.app">legal@sofia.ismx.app</a></li></ul>
 </div>
-<div><h4>SofIA</h4><ul><li><a data-i18n="nav.features" href="/ca/#features">Funcions</a></li><li><a data-i18n="nav.privacy" href="/ca/#privacy">Privacitat</a></li><li><a data-i18n="nav.faq" href="/ca/faq">Preguntes</a></li><li><a data-i18n="nav.help" href="/ca/help">Ajuda</a></li><li><a data-i18n="foot.delete" href="/ca/delete-account">Esborrar el compte</a></li></ul></div>
-<div><h4 data-i18n="legal.eyebrow">Legal</h4><ul><li><a data-i18n="foot.documents" href="/documents/" hreflang="es">Tots els documents</a></li><li><a data-i18n="foot.privacy" href="/ca/privacy">Política de privacitat</a></li><li><a data-i18n="foot.terms" href="/terms" hreflang="es">Condicions</a></li><li><a data-i18n="foot.subscription" href="/ca/subscription" hreflang="ca">Condicions de la subscripció</a></li><li><a data-i18n="foot.rules" href="/guidelines" hreflang="es">Normes de la comunitat</a></li><li><a data-i18n="foot.ai" href="/ai" hreflang="es">Consentiment d'IA</a></li><li><a data-i18n="foot.cookies" href="/cookies" hreflang="es">Galetes</a></li><li><a data-i18n="foot.consent-journal" href="/ca/consent-journal" hreflang="ca">Consentiment del diari</a></li><li><a data-i18n="foot.consent-health" href="/ca/consent-health" hreflang="ca">Consentiment de salut</a></li><li><a data-i18n="foot.guardian" href="/ca/guardian" hreflang="ca">Declaració del responsable legal</a></li><li><a data-i18n="foot.crisis" href="/ca/crisis" hreflang="ca">Protocol de crisi</a></li><li><a data-i18n="foot.licenses" href="/licenses" hreflang="es">Llicències de codi obert</a></li><li><a data-i18n="legal.title" href="/legal" hreflang="es">Avís legal</a></li><li><a data-i18n="foot.authorities" href="/en/authorities" hreflang="en">Guia per a les autoritats</a></li></ul></div>
-<div><h4 data-i18n="foot.contact">Contacte</h4><ul><li><a href="mailto:hello@sofia.ismx.app">hello@sofia.ismx.app</a></li><li><a href="mailto:legal@sofia.ismx.app">legal@sofia.ismx.app</a></li></ul><h4 data-i18n="nav.language" style="margin-top:22px">Idioma</h4><nav class="foot-lang" aria-label="Idioma"><a href="/" hreflang="es" lang="es">Español</a><a href="/en/" hreflang="en" lang="en">English</a><a href="/ca/" hreflang="ca" lang="ca" aria-current="page">Català</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/pt/" hreflang="pt" lang="pt-BR">Português</a><a href="/de/" hreflang="de" lang="de">Deutsch</a><a href="/it/" hreflang="it" lang="it">Italiano</a></nav></div>
-<p class="foot-note"><svg class="ico" aria-hidden="true"><use href="#i-world"></use></svg><span data-i18n="legal.langnote">Aquest document és en castellà, la llengua del contracte.</span></p><div class="legal-line"><span data-i18n="foot.brand">SofIA és una marca de PROGRAMSAN, S.L.</span><span>© 2026 PROGRAMSAN, S.L. · NIF B40623829 · Valencia</span></div>
+<div><h4>SofIA</h4><ul><li><a data-i18n="nav.features" href="/ca/#features">Funcions</a></li><li><a data-i18n="nav.privacy" href="/ca/#privacy">Privacitat</a></li><li><a data-i18n="nav.help" href="/ca/help">Ajuda</a></li><li><a data-i18n="foot.delete" href="/ca/delete-account">Esborrar el compte</a></li></ul></div>
+<div><h4 data-i18n="foot.groupTerms">Condicions</h4><ul><li><a data-i18n="foot.terms" href="/terms" hreflang="es">Condicions</a></li><li><a data-i18n="foot.subscription" href="/ca/subscription" hreflang="ca">Condicions de la subscripció</a></li><li><a data-i18n="foot.rules" href="/guidelines" hreflang="es">Normes de la comunitat</a></li><li><a data-i18n="legal.title" href="/legal" hreflang="es">Avís legal</a></li><li><a data-i18n="foot.licenses" href="/licenses" hreflang="es">Llicències de codi obert</a></li></ul></div>
+<div><h4 data-i18n="foot.groupData">Les teves dades</h4><ul><li><a data-i18n="foot.privacy" href="/ca/privacy">Política de privacitat</a></li><li><a data-i18n="foot.cookies" href="/cookies" hreflang="es">Galetes</a></li><li><a data-i18n="foot.consent-journal" href="/ca/consent-journal" hreflang="ca">Consentiment del diari</a></li><li><a data-i18n="foot.consent-health" href="/ca/consent-health" hreflang="ca">Consentiment de salut</a></li><li><a data-i18n="foot.ai" href="/ai" hreflang="es">Consentiment d'IA</a></li></ul></div>
+<div><h4 data-i18n="foot.groupCare">Protecció</h4><ul><li><a data-i18n="foot.guardian" href="/ca/guardian" hreflang="ca">Declaració del responsable legal</a></li><li><a data-i18n="foot.crisis" href="/ca/crisis" hreflang="ca">Protocol de crisi</a></li><li><a data-i18n="foot.authorities" href="/en/authorities" hreflang="en">Guia per a les autoritats</a></li><li><a data-i18n="foot.documents" href="/documents/" hreflang="es">Tots els documents</a></li></ul></div>
+<p class="foot-note"><svg class="ico" aria-hidden="true"><use href="#i-world"></use></svg><span data-i18n="legal.langnote">Aquest document és en castellà, la llengua del contracte.</span></p><div class="legal-line"><span data-i18n="foot.brand">SofIA és una marca de PROGRAMSAN, S.L.</span><span>© 2026 PROGRAMSAN, S.L. · NIF B40623829 · Valencia</span><nav class="foot-lang" aria-label="Idioma" data-i18n-aria="nav.language"><a href="/" hreflang="es" lang="es">Español</a><a href="/en/" hreflang="en" lang="en">English</a><a href="/ca/" hreflang="ca" lang="ca" aria-current="page">Català</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/pt/" hreflang="pt" lang="pt-BR">Português</a><a href="/de/" hreflang="de" lang="de">Deutsch</a><a href="/it/" hreflang="it" lang="it">Italiano</a></nav></div>
 </div>
 </footer>
 
-<script>window.SOFIA={"aud":[{"chip":"Només per a tu","text":"Ningú més la veu. Tampoc no surt al teu perfil.","who":"Només tu"},{"chip":"El teu cercle","text":"Només qui has posat en aquest cercle. La resta no sap ni que existeix.","who":"Les persones del teu cercle"},{"chip":"Seguidors","text":"La poden llegir els teus seguidors. Si el teu diari és privat, només els que has acceptat.","who":"Qui et segueix"},{"chip":"Per a tothom","text":"Qualsevol persona a SofIA la pot llegir, i pot arribar a qui comparteix els teus interessos o viu a prop teu.","who":"Qualsevol persona a SofIA"}],"words":{"card":"Ves a la targeta","carousel":"carrusel"}};</script>
+<script>window.SOFIA={"aud":[{"chip":"Només per a tu","more":"Ningú més","text":"Ningú més la veu. Tampoc no surt al teu perfil.","who":"Només tu"},{"chip":"El teu cercle","more":"3 persones","text":"Només qui has posat en aquest cercle. La resta no sap ni que existeix.","who":"Les persones del teu cercle"},{"chip":"Seguidors","more":"i qui et segueixi","text":"La poden llegir els teus seguidors. Si el teu diari és privat, només els que has acceptat.","who":"Qui et segueix"},{"chip":"Per a tothom","more":"i qualsevol persona a SofIA","text":"Qualsevol persona a SofIA la pot llegir, i pot arribar a qui comparteix els teus interessos o viu a prop teu.","who":"Qualsevol persona a SofIA"}]};</script>
 <script src="/assets/site.js" defer></script>
 </body>
 </html>

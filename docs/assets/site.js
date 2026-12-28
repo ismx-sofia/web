@@ -1,5 +1,5 @@
 /* SofIA website behaviour. Pages are prerendered per language by tools/build.py; this script only adds
-   interaction (carousels, tabs, audience picker, copy), the Portuguese variant switch, the language
+   interaction (the wall of entries, audience picker, copy, filters), the Portuguese variant switch, the language
    suggestion on the Spanish root and the deep-link router of 404.html. Everything it needs arrives in
    window.SOFIA, written by the build. */
 (function () {
@@ -75,6 +75,10 @@
       applyDict(S.dicts[chosen]); html.lang = S.langTags[chosen] || chosen; S.aud = null;
       /* The language button says the language the page is in now. */
       document.querySelectorAll('.lang-code').forEach(function (el) { el.textContent = chosen.slice(0, 2).toUpperCase(); });
+      document.querySelectorAll('.lang-panel a, .foot-lang a').forEach(function (a) {
+        var mine = a.lang === html.lang || (a.closest('.foot-lang') && a.lang.slice(0, 2) === chosen.slice(0, 2));
+        if (mine) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+      });
     }
 
     /* Same rule as DeeplinkBusiness.resolve: empty segments dropped, first matching route wins. A
@@ -97,7 +101,6 @@
         document.getElementById('shared-sub').innerHTML = document.getElementById('t-opensub').innerHTML;
       }
       if (action !== 'entry') {
-        document.getElementById('shared-preview').hidden = true;
         document.getElementById('hint-mobile').innerHTML = document.getElementById('t-hint').innerHTML;
       }
       /* The link of a friend's code (`/referral?code=`): whoever has no SofIA yet types the code when creating
@@ -136,7 +139,16 @@
         open.hidden = false;
       } else if (!ios) {
         document.getElementById('hint-mobile').hidden = true;
-        document.getElementById('hint-desktop').hidden = false;
+        document.getElementById('handoff').hidden = false;
+        /* The computer hands the link to the phone as a QR code, drawn here (qr.js). A recovery link carries a
+           one-use token, so it is never shown. */
+        var qr = action === 'recovery' || !window.SofiaQR ? null : window.SofiaQR.path(location.href);
+        if (qr) {
+          var pic = document.getElementById('shared-qr'), dots = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+          pic.setAttribute('viewBox', '0 0 ' + qr.size + ' ' + qr.size); pic.setAttribute('shape-rendering', 'crispEdges');
+          dots.setAttribute('d', qr.d); dots.setAttribute('fill', '#0D114F');
+          pic.appendChild(dots); pic.removeAttribute('hidden');
+        }
       }
       document.title = (document.querySelector('#shared h1') || {}).textContent || document.title;
     } else {
@@ -144,99 +156,66 @@
     }
   }
 
-  /* ---------- carousels ---------- */
-  function cards(track) { return Array.prototype.slice.call(track.children); }
-  function step(track) { var c = cards(track); return c.length > 1 ? c[1].offsetLeft - c[0].offsetLeft : track.clientWidth; }
-  function update(track) {
-    var max = track.scrollWidth - track.clientWidth - 2;
-    document.querySelectorAll('.ctrl[data-for="' + track.id + '"] button').forEach(function (b) {
-      b.disabled = (+b.dataset.dir < 0 && track.scrollLeft <= 2) || (+b.dataset.dir > 0 && track.scrollLeft >= max);
-    });
-    var dots = document.querySelector('.dots[data-for="' + track.id + '"]');
-    if (!dots || !track.clientWidth) return;
-    var s = Math.max(1, step(track));
-    var visible = Math.max(1, Math.round(track.clientWidth / s));
-    var pages = Math.max(1, cards(track).length - visible + 1);
-    if (dots.children.length !== pages) {
-      dots.innerHTML = '';
-      for (var i = 0; i < pages; i++) {
-        var d = document.createElement('button'); d.type = 'button'; d.setAttribute('aria-label', (S.words ? S.words.card : 'Ir a la tarjeta') + ' ' + (i + 1));
-        (function (n) { d.addEventListener('click', function () { track.scrollTo({ left: n * step(track), behavior: 'smooth' }); }); })(i);
-        dots.appendChild(d);
-      }
-    }
-    var at = Math.min(pages - 1, Math.round(track.scrollLeft / s));
-    if (track.scrollLeft >= max) at = pages - 1;
-    Array.prototype.forEach.call(dots.children, function (d, i) { d.setAttribute('aria-current', i === at ? 'true' : 'false'); });
-  }
-  document.querySelectorAll('.track').forEach(function (track) {
-    if (S.words) track.setAttribute('aria-roledescription', S.words.carousel);
-    var raf; track.addEventListener('scroll', function () { cancelAnimationFrame(raf); raf = requestAnimationFrame(function () { update(track); }); }, { passive: true });
-    track.addEventListener('keydown', function (e) {
-      if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); track.scrollBy({ left: (e.key === 'ArrowRight' ? 1 : -1) * step(track), behavior: 'smooth' }); }
-    });
-    var down = false, sx = 0, sl = 0, moved = false;
-    track.addEventListener('pointerdown', function (e) { if (e.pointerType !== 'mouse') return; down = true; moved = false; sx = e.clientX; sl = track.scrollLeft; track.style.scrollSnapType = 'none'; });
-    window.addEventListener('pointermove', function (e) { if (!down) return; var dx = e.clientX - sx; if (Math.abs(dx) > 4) moved = true; track.scrollLeft = sl - dx; });
-    window.addEventListener('pointerup', function () { if (!down) return; down = false; track.style.scrollSnapType = ''; var s = step(track); track.scrollTo({ left: Math.round(track.scrollLeft / s) * s, behavior: 'smooth' }); });
-    track.addEventListener('click', function (e) { if (moved) { e.preventDefault(); e.stopPropagation(); } }, true);
-    update(track);
-  });
-  document.querySelectorAll('.ctrl button').forEach(function (b) {
-    b.addEventListener('click', function () { var tr = document.getElementById(b.parentNode.dataset.for); tr.scrollBy({ left: +b.dataset.dir * step(tr), behavior: 'smooth' }); });
-  });
-  window.addEventListener('resize', function () { document.querySelectorAll('.track').forEach(update); });
-
-  /* ---------- tabs: write / talk / remember ---------- */
-  var tabs = Array.prototype.slice.call(document.querySelectorAll('.seg [role="tab"]'));
-  function select(btn) {
-    tabs.forEach(function (b) {
-      var on = b === btn; b.setAttribute('aria-selected', on); b.tabIndex = on ? 0 : -1;
-      document.getElementById(b.getAttribute('aria-controls')).hidden = !on;
+  /* ---------- the wall of example entries: doubled and set going, unless less motion is asked for ---------- */
+  var wall = document.getElementById('wall');
+  if (wall && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    var again = wall.firstElementChild.cloneNode(true), stop = document.getElementById('wall-stop');
+    again.setAttribute('aria-hidden', 'true');
+    wall.appendChild(again); wall.classList.add('moving');
+    stop.hidden = false;
+    stop.addEventListener('click', function () {
+      wall.classList.toggle('paused');
+      Array.prototype.forEach.call(stop.children, function (word) { word.hidden = !word.hidden; });
     });
   }
-  tabs.forEach(function (b, i) {
-    b.addEventListener('click', function () { select(b); });
-    b.addEventListener('keydown', function (e) {
-      var d = e.key === 'ArrowRight' || e.key === 'ArrowDown' ? 1 : e.key === 'ArrowLeft' || e.key === 'ArrowUp' ? -1 : 0;
-      if (!d) return; e.preventDefault(); var n = tabs[(i + d + tabs.length) % tabs.length]; select(n); n.focus();
-    });
-  });
 
   /* ---------- audience picker ---------- */
   var chip = document.getElementById('aud-chip');
   if (chip && S.aud) {
-    var ICON = ['i-lock', 'i-heart-users', 'i-users', 'i-world'], PEOPLE = [1, 3, 4, 4];
-    var av = document.getElementById('aud-avatars'), txt = document.getElementById('aud-text');
+    var ICON = ['i-lock', 'i-heart-users', 'i-users', 'i-world'];
     document.querySelectorAll('[data-aud]').forEach(function (b) {
       b.addEventListener('click', function () {
         var n = +b.dataset.aud, a = S.aud[n];
         document.querySelectorAll('[data-aud]').forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
         chip.querySelector('use').setAttribute('href', '#' + ICON[n]);
         chip.querySelector('span').innerHTML = a.chip;
-        av.innerHTML = new Array(PEOPLE[n] + 1).join('<i></i>') + '<em>' + a.who + '</em>';
-        txt.innerHTML = a.text;
+        ['who', 'text', 'more'].forEach(function (k) { document.getElementById('aud-' + k).innerHTML = a[k]; });
+        document.getElementById('aud-avatars').dataset.n = document.getElementById('aud-orbits').dataset.n = n;
       });
     });
   }
 
   /* ---------- copy ---------- */
   document.querySelectorAll('[data-copy]').forEach(function (b) {
+    var said = document.createElement('span'); said.className = 'sr-only'; said.setAttribute('role', 'status'); b.after(said);
+    var timer = 0, label = '';
     b.addEventListener('click', function () {
-      var el = document.getElementById(b.getAttribute('data-copy')), label = b.innerHTML;
-      var done = function () { b.textContent = '✓'; setTimeout(function () { b.innerHTML = label; }, 1600); };
+      var el = document.getElementById(b.getAttribute('data-copy')), word = document.getElementById('copied');
+      var done = function () {
+        var text = word ? word.textContent : '✓';
+        if (!timer) label = b.innerHTML; else clearTimeout(timer);
+        b.textContent = text; said.textContent = text;
+        timer = setTimeout(function () { b.innerHTML = label; said.textContent = ''; timer = 0; }, 2000);
+      };
       var sel = function () { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); };
       if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(el.textContent).then(done, sel); else sel();
     });
   });
 
-  /* ---------- a link to a closed <details> opens it ---------- */
-  var openTarget = function () {
-    var id = decodeURIComponent(location.hash.slice(1)), el = id && document.getElementById(id);
-    if (el && el.tagName === 'DETAILS' && !el.open) { el.open = true; el.scrollIntoView(); }
-  };
-  window.addEventListener('hashchange', openTarget);
-  openTarget();
+  /* ---------- help: the filters over the questions (they ship hidden: without this script every question shows) ---------- */
+  var filters = document.getElementById('filters'), showAll = function () {};
+  if (filters) {
+    var tabs = [].slice.call(filters.querySelectorAll('[data-filter]')), questions = [].slice.call(document.querySelectorAll('[data-group]'));
+    var filter = function (group) {
+      var n = 0;
+      tabs.forEach(function (t) { t.setAttribute('aria-pressed', String(t.getAttribute('data-filter') === group)); });
+      questions.forEach(function (q) { q.hidden = !!group && q.getAttribute('data-group') !== group; if (!q.hidden) n++; });
+      document.getElementById('filters-status').textContent = document.getElementById('filters-shown').textContent.replace('{n}', n);
+    };
+    tabs.forEach(function (t) { t.addEventListener('click', function () { filter(t.getAttribute('data-filter')); }); });
+    showAll = function () { filter(''); };
+    filters.hidden = false;
+  }
 
   /* ---------- a link to a section by the name it had before (data-was) lands on it ---------- */
   var renamedTarget = function () {
@@ -248,10 +227,36 @@
   window.addEventListener('hashchange', renamedTarget);
   renamedTarget();
 
+  /* ---------- a link to a closed <details> opens it, and brings it back if a filter hides it ---------- */
+  var openTarget = function () {
+    var id = decodeURIComponent(location.hash.slice(1)), el = id && document.getElementById(id);
+    if (!el || el.tagName !== 'DETAILS' || (el.open && !el.hidden)) return;
+    if (el.hidden) showAll();
+    el.open = true; el.scrollIntoView();
+  };
+  window.addEventListener('hashchange', openTarget);
+  openTarget();
+
   /* ---------- menus close when a link inside is followed ---------- */
   document.querySelectorAll('details.menu a, details.lang a').forEach(function (a) {
     a.addEventListener('click', function () { var d = a.closest('details'); if (d) d.open = false; });
   });
+  /* ---------- contents of a document: the section being read ---------- */
+  var toc = [].slice.call(document.querySelectorAll('.toc a[href^="#"]')).map(function (a) {
+    return { a: a, el: document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1))) };
+  }).filter(function (t) { return t.el; });
+  if (toc.length) {
+    var spying = false;
+    var spy = function () {
+      spying = false;
+      var now = toc[0];
+      toc.forEach(function (t) { if (t.el.getBoundingClientRect().top <= 140) now = t; });
+      toc.forEach(function (t) { if (t === now) t.a.setAttribute('aria-current', 'location'); else t.a.removeAttribute('aria-current'); });
+    };
+    window.addEventListener('scroll', function () { if (!spying) { spying = true; requestAnimationFrame(spy); } }, { passive: true });
+    spy();
+  }
+
   /* ---------- /documents: which version is in force, decided with today's date ---------- */
   (function () {
     var docs = window.SOFIA && window.SOFIA.documents;
