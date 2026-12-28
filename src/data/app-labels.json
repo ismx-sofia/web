@@ -1,124 +1,40 @@
 {
-  "_source": "core.parameter_i18n, read 2026-10-06; the report, block, erase, password and helplines labels, 2026-12-28. Settings labels the app shows; a missing locale falls back to es_es for the whole path.",
+  "_source": "core.parameter_i18n, read 2026-12-28. Settings labels the app shows; a missing locale falls back to es_es for the whole path.",
   "labels": {
-    "settingsTitle": {
-      "es_es": "Ajustes"
-    },
-    "settingsOptionLegal": {
-      "es_es": "Legal"
-    },
-    "settingsLegalSources": {
-      "es_es": "Licencias de código abierto",
-      "en_us": "Open-source licenses"
-    },
-    "settingsLegalErase": {
-      "es_es": "Borrar cuenta",
-      "en_us": "Delete Account"
-    },
-    "settingsLegalModeration": {
-      "es_es": "Estado de mi cuenta",
-      "en_us": "My account status"
-    },
-    "settingsOptionStorage": {
-      "es_es": "Almacenamiento"
-    },
-    "settingsStorageExport": {
-      "es_es": "Exportar mis datos"
-    },
-    "settingsOptionPrivacy": {
-      "es_es": "Privacidad"
-    },
-    "settingsPrivacyAds": {
-      "es_es": "Anuncios personalizados"
-    },
-    "settingsOptionHealth": {
-      "es_es": "Salud y bienestar"
-    },
-    "userLegalModerationReportMenu": {
-      "es_es": "Reportar",
-      "en_us": "Report"
-    },
-    "profileMenuBlock": {
-      "es_es": "Bloquear",
-      "en_us": "Block"
-    },
-    "settingsOptionIntelligence": {
-      "es_es": "Inteligencia"
-    },
-    "settingsOptionPreferences": {
-      "es_es": "Preferencias"
-    },
-    "settingsPreferencesInterests": {
-      "es_es": "Temas e intereses"
-    },
-    "settingsPreferencesInterestsPersonalize": {
-      "es_es": "Usar mis intereses para ordenar"
-    },
-    "settingsPreferencesInterestsReset": {
-      "es_es": "Restablecer intereses"
-    },
-    "settingsPreferencesSensitive": {
-      "es_es": "Contenidos sensibles"
-    },
-    "settingsPrivacyChat": {
-      "es_es": "Mensajes",
-      "en_us": "Messages"
-    },
-    "settingsPrivacyComment": {
-      "es_es": "Comentarios",
-      "en_us": "Comments"
-    },
-    "settingsPrivacyMentions": {
-      "es_es": "Pueden mencionarme"
-    },
-    "settingsPrivacyNearby": {
-      "es_es": "Aparecer en Cerca de ti"
-    },
-    "settingsPrivacyForyou": {
-      "es_es": "Aparecer en Para ti"
-    },
-    "settingsPrivacyPrivate": {
-      "es_es": "Perfil privado"
-    },
-    "settingsLegalData": {
-      "es_es": "Pedir mis datos"
-    },
-    "settingsOptionJournal": {
-      "es_es": "Personalizar"
-    },
-    "settingsJournalSummary": {
-      "es_es": "Mostrar resumen"
-    },
-    "settingsPrivacyMentionsScreen": {
-      "es_es": "Menciones"
-    },
-    "settingsPrivacySuggestions": {
-      "es_es": "Activar recomendaciones"
-    },
-    "settingsPrivacySessions": {
-      "es_es": "Ver sesiones abiertas"
-    },
-    "settingsPreferencesSpotlight": {
-      "es_es": "Buscar en el móvil"
-    },
-    "settingsOptionNotifications": {
-      "es_es": "Notificaciones"
-    },
-    "settingsOptionFamily": {
-      "es_es": "Familia",
-      "en_us": "Family"
-    },
-    "settingsIntelligenceProviders": {
-      "es_es": "Proveedores de inteligencia",
-      "en_us": "Intelligence providers"
-    },
-    "loginForgotPassword": {
-      "es_es": "He olvidado mi contraseña",
-      "en_us": "I Forgot My Password"
-    },
-    "settingsHealthCrisis": {
-      "es_es": "Necesito ayuda ahora",
-      "en_us": "I Need Help Now"
-    }
+    "settingsTitle": {"es_es": "Ajustes", "en_us": "Settings"},
+    "settingsOptionLegal": {"es_es": "Legal", "en_us": "Legal"},
+    "settingsLegalSources": {"es_es": "Licencias de código abierto", "en_us": "Open-Source Licenses"},
+    "settingsLegalErase": {"es_es": "Borrar cuenta", "en_us": "Delete Account"},
+    "settingsLegalModeration": {"es_es": "Ver estado de mi cuenta", "en_us": "View My Account Status"},
+    "settingsOptionStorage": {"es_es": "Almacenamiento", "en_us": "Storage"},
+    "settingsStorageExport": {"es_es": "Exportar mis datos", "en_us": "Export My Data"},
+    "settingsOptionPrivacy": {"es_es": "Privacidad", "en_us": "Privacy"},
+    "settingsPrivacyAds": {"es_es": "Ver anuncios personalizados", "en_us": "Show Personalized Ads"},
+    "settingsOptionHealth": {"es_es": "Salud y bienestar", "en_us": "Health and Wellbeing"},
+    "userLegalModerationReportMenu": {"es_es": "Reportar", "en_us": "Report"},
+    "profileMenuBlock": {"es_es": "Bloquear", "en_us": "Block"},
+    "settingsOptionIntelligence": {"es_es": "Inteligencia", "en_us": "Intelligence"},
+    "settingsOptionPreferences": {"es_es": "Preferencias", "en_us": "Preferences"},
+    "settingsPreferencesInterests": {"es_es": "Ajustar mi algoritmo", "en_us": "Tune My Algorithm"},
+    "settingsPreferencesInterestsPersonalize": {"es_es": "Usar mis intereses para ordenar", "en_us": "Use My Interests to Sort"},
+    "settingsPreferencesInterestsReset": {"es_es": "Restablecer intereses", "en_us": "Reset Interests"},
+    "settingsPreferencesSensitive": {"es_es": "Gestionar contenidos sensibles", "en_us": "Manage Sensitive Content"},
+    "settingsPrivacyChat": {"es_es": "Mensajes", "en_us": "Messages"},
+    "settingsPrivacyComment": {"es_es": "Comentarios", "en_us": "Comments"},
+    "settingsPrivacyMentions": {"es_es": "Permitir menciones", "en_us": "Allow Mentions"},
+    "settingsPrivacyNearby": {"es_es": "Aparecer en Cerca de ti", "en_us": "Appear in Nearby"},
+    "settingsPrivacyForyou": {"es_es": "Aparecer en Para ti", "en_us": "Appear in For You"},
+    "settingsPrivacyPrivate": {"es_es": "Usar perfil privado", "en_us": "Use Private Profile"},
+    "settingsOptionJournal": {"es_es": "Personalizar", "en_us": "Customize"},
+    "settingsJournalSummary": {"es_es": "Mostrar resumen", "en_us": "Show Summary"},
+    "settingsPrivacyMentionsScreen": {"es_es": "Menciones", "en_us": "Mentions"},
+    "settingsPrivacySuggestions": {"es_es": "Activar recomendaciones", "en_us": "Turn On Suggestions"},
+    "settingsPrivacySessions": {"es_es": "Ver sesiones abiertas", "en_us": "View Open Sessions"},
+    "settingsPreferencesSpotlight": {"es_es": "Buscar en el dispositivo", "en_us": "Search on Your Device"},
+    "settingsOptionNotifications": {"es_es": "Notificaciones", "en_us": "Notifications"},
+    "settingsOptionFamily": {"es_es": "Familia", "en_us": "Family"},
+    "settingsIntelligenceProviders": {"es_es": "Proveedores de inteligencia", "en_us": "Intelligence providers"},
+    "loginForgotPassword": {"es_es": "He olvidado mi contraseña", "en_us": "I Forgot My Password"},
+    "settingsHealthCrisis": {"es_es": "Necesito ayuda ahora", "en_us": "I Need Help Now"}
   }
 }
