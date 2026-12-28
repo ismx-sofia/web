@@ -71,7 +71,11 @@
       if (/^pt-pt/i.test(l) && S.dicts['pt-PT']) chosen = 'pt-PT';
       else if (S.dicts[l.slice(0, 2).toLowerCase()]) chosen = l.slice(0, 2).toLowerCase();
     }
-    if (chosen && chosen !== 'es') { applyDict(S.dicts[chosen]); html.lang = S.langTags[chosen] || chosen; S.aud = null; }
+    if (chosen && chosen !== 'es') {
+      applyDict(S.dicts[chosen]); html.lang = S.langTags[chosen] || chosen; S.aud = null;
+      /* The language button says the language the page is in now. */
+      document.querySelectorAll('.lang-code').forEach(function (el) { el.textContent = chosen.slice(0, 2).toUpperCase(); });
+    }
 
     /* Same rule as DeeplinkBusiness.resolve: empty segments dropped, first matching route wins. A
        webless route, or a route without its required parameters, is a link nobody can share. */

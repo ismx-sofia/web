@@ -852,6 +852,12 @@ class BuildTest(unittest.TestCase):
         for tag, attr, url in parse(text).refs:
             self.assertTrue(url.startswith(("/", "#", "mailto:", "https://")), f"relative {tag} {attr}={url}")
 
+    # 16b. `hidden` wins over any `display` of the stylesheet: what the build ships hidden stays out of sight until
+    #      site.js shows it (the friend's code and «Open in SofIA» of a shared link, the views of 404.html).
+    def test_hidden_attribute_wins(self):
+        css = (self.out / "assets" / "site.css").read_text(encoding="utf-8")
+        self.assertRegex(css, r"(?m)^\[hidden\]\s*\{\s*display:\s*none\s*!important;?\s*\}")
+
     # 13b. same output under another hash seed, in another process
     def test_deterministic_across_processes(self):
         import subprocess
@@ -1071,6 +1077,33 @@ class BrowserTest(unittest.TestCase):
         self.assertFalse(p2.is_visible("#suggest"), "dismissal is remembered")
         p3, _ = self.page("/", "es-ES")
         self.assertFalse(p3.is_visible("#suggest"))
+
+    def test_shared_link_shows_only_what_applies(self):
+        # On a computer there is no app to open and no friend's code to copy: neither shows.
+        p, err = self.page("/entry?code=K7Q2M9X")
+        self.assertTrue(p.is_visible("#shared"))
+        self.assertFalse(p.is_visible("#shared-code")); self.assertFalse(p.is_visible("#open-app"))
+        self.assertTrue(p.is_visible("#hint-desktop"))
+        p2, _ = self.page("/referral?code=abcd-1234")
+        self.assertTrue(p2.is_visible("#shared-code")); self.assertEqual(p2.inner_text("#referral-code"), "ABCD-1234")
+        self.assertFalse(p2.is_visible("#open-app"))
+        self.assertEqual(err, [])
+
+    def test_language_button_says_the_language_of_the_page(self):
+        # 404.html is written in Spanish and site.js puts it in the browser's language: the button follows.
+        p, err = self.page("/entry?code=K7Q2M9X", "de-DE")
+        self.assertEqual(p.evaluate("document.documentElement.lang"), "de")
+        self.assertEqual(p.inner_text(".lang-code"), "DE")
+        p2, _ = self.page("/entry?code=K7Q2M9X", "pt-PT")
+        self.assertEqual(p2.inner_text(".lang-code"), "PT")
+        p3, _ = self.page("/entry?code=K7Q2M9X", "ja-JP")
+        self.assertEqual(p3.inner_text(".lang-code"), "ES")
+        self.assertEqual(err, [])
+
+    def test_help_contact_icon_keeps_its_size(self):
+        p, err = self.page("/help")
+        self.assertLessEqual(p.evaluate("document.querySelector('.contact .ic').getBoundingClientRect().width"), 64)
+        self.assertEqual(err, [])
 
     def test_router(self):
         android = "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Mobile Safari/537.36"

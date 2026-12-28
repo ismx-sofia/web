@@ -58,6 +58,8 @@
   color-scheme: dark;
 }
 * { box-sizing: border-box; }
+/* `hidden` wins over any `display` below: what the build ships hidden shows only when site.js says so. */
+[hidden] { display: none !important; }
 html { scroll-behavior: smooth; }
 body { background: var(--bg); color: var(--ink); font-family: var(--font-ui); font-size: 17px; line-height: 1.6; -webkit-font-smoothing: antialiased; overflow-x: clip; }
 a { color: var(--accent-strong); text-underline-offset: 3px; }
@@ -351,7 +353,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible, [tabindex]:focus-v
 .contact .ic { width: 48px; height: 48px; border-radius: 16px; background: rgba(255,255,255,.18); display: grid; place-items: center; }
 .contact code { font-family: var(--font-ui); font-weight: 700; font-size: clamp(18px, 2vw, 22px); user-select: all; overflow-wrap: anywhere; }
 .contact .copy { border: 0; background: #fff; color: #0D114F; border-radius: 999px; padding: 8px 16px; font-weight: 700; cursor: pointer; }
-.contact span { color: rgba(255,255,255,.9); font-size: 15px; flex-basis: 100%; }
+.contact > span:not(.ic) { color: rgba(255,255,255,.9); font-size: 15px; flex-basis: 100%; }
 .keep { background: var(--grad-soft); }
 
 /* ---------- shared link ---------- */
