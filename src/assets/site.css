@@ -294,11 +294,11 @@ a:focus-visible, button:focus-visible, summary:focus-visible, [tabindex]:focus-v
 
 /* ---------- home: who reads an entry ---------- */
 .aud { display: grid; grid-template-columns: minmax(0, 440px) minmax(0, 560px); justify-content: center; align-items: center; gap: clamp(20px, 3vw, 44px); }
-.who { display: grid; gap: 10px; padding: 26px; border-radius: 28px; background: rgba(255,255,255,.07); box-shadow: inset 0 0 0 1px rgba(255,255,255,.12); }
-.who .k { font-size: 12.5px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #B9CCFF; }
-.who > b { font-size: clamp(21px, 2.1vw, 26px); letter-spacing: -.02em; line-height: 1.15; }
-.who p { min-height: 70px; font-size: 15.5px; line-height: 1.45; color: rgba(255,255,255,.82); }
-.who .chip { margin-top: 8px; background: rgba(110,155,255,.22); color: #D5E0FF; }
+.reads { display: grid; gap: 10px; padding: 26px; border-radius: 28px; background: rgba(255,255,255,.07); box-shadow: inset 0 0 0 1px rgba(255,255,255,.12); }
+.reads .k { font-size: 12.5px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #B9CCFF; }
+.reads > b { font-size: clamp(21px, 2.1vw, 26px); letter-spacing: -.02em; line-height: 1.15; }
+.reads p { min-height: 70px; font-size: 15.5px; line-height: 1.45; color: rgba(255,255,255,.82); }
+.reads .chip { margin-top: 8px; background: rgba(110,155,255,.22); color: #D5E0FF; }
 .avatars { display: flex; align-items: center; min-height: 38px; }
 .avatars span, .avatars i { flex: none; width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; font-size: 12.5px; font-weight: 700; box-shadow: 0 0 0 3px #1D2160; background: linear-gradient(140deg, #3B7BFF, #8E6BFF); }
 .avatars span { position: relative; z-index: 1; }
@@ -460,6 +460,10 @@ a:focus-visible, button:focus-visible, summary:focus-visible, [tabindex]:focus-v
 /* ---------- the head of a page: documents, help, account, information ---------- */
 .page-hero { position: relative; isolation: isolate; padding-block: clamp(36px, 5vw, 64px) clamp(24px, 3.6vw, 44px); }
 /* Two soft lights and the rings of the brand behind the title; they fade out before the content begins. */
+.mesh { position: absolute; inset: -140px 0 0; z-index: -1; overflow: hidden; pointer-events: none; }
+.mesh i { position: absolute; border-radius: 50%; filter: blur(70px); }
+.mesh i:nth-child(1) { width: 46vw; height: 46vw; max-width: 620px; max-height: 620px; left: -8vw; top: 40px; }
+.mesh i:nth-child(2) { width: 40vw; height: 40vw; max-width: 560px; max-height: 560px; right: -6vw; top: 0; }
 .page-hero .mesh { -webkit-mask-image: linear-gradient(to bottom, #000 45%, transparent 100%); mask-image: linear-gradient(to bottom, #000 45%, transparent 100%); }
 .page-hero .mesh i:nth-child(1) { background: #9DB8FF; opacity: var(--glow); }
 .page-hero .mesh i:nth-child(2) { background: #C3B0F7; opacity: var(--glow); }
@@ -549,6 +553,8 @@ a:focus-visible, button:focus-visible, summary:focus-visible, [tabindex]:focus-v
 
 /* ---------- shared link ---------- */
 /* Who receives a link sees the same panel as who receives the shared picture: gradient, arcs, rings and stars. */
+.star-deco { position: absolute; width: 44px; height: 44px; fill: var(--star); filter: drop-shadow(0 8px 14px rgba(255,87,152,.45)); }
+@media (prefers-reduced-motion: no-preference) { .star-deco { animation: twinkle 5s ease-in-out infinite; } }
 .shared { padding-top: 16px; }
 .shared-card { position: relative; isolation: isolate; overflow: hidden; min-height: min(620px, calc(100svh - 130px)); display: grid; align-content: center; justify-items: center; gap: 18px; padding: clamp(40px, 6vw, 72px) clamp(20px, 5vw, 56px); border-radius: var(--radius-panel); background: var(--orbit); color: #fff; text-align: center; }
 .arcs i { position: absolute; z-index: -1; border-radius: 50%; border: 26px solid rgba(255,255,255,.09); }

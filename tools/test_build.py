@@ -1170,6 +1170,17 @@ class BrowserTest(unittest.TestCase):
         self.assertLessEqual(p.evaluate("document.querySelector('.contact .ic').getBoundingClientRect().width"), 64)
         self.assertEqual(err, [])
 
+    def test_the_rings_of_a_page_head_stay_behind_it(self):
+        box = """(() => { const m = document.querySelector('.page-hero .mesh'), c = getComputedStyle(m), r = m.getBoundingClientRect();
+            return [c.position, c.overflow, r.height > 200, m.firstElementChild.getBoundingClientRect().width > 100]; })()"""
+        for url in ("/help", "/delete-account", "/documents", "/terms", "/documents/terms/original/261104"):
+            p, err = self.page(url)
+            self.assertEqual(p.evaluate(box), ["absolute", "hidden", True, True], url)
+            self.assertEqual(p.evaluate("document.documentElement.scrollWidth - innerWidth"), 0, url)
+            self.assertEqual(err, [])
+        p, _ = self.page("/entry?code=K7Q2M9X")
+        self.assertEqual(p.evaluate("[...document.querySelectorAll('.star-deco')].map(s => getComputedStyle(s).position)"), ["absolute"] * 2)
+
     def test_home_audience_and_wall(self):
         for url, everyone in (("/", "y cualquier persona en SofIA"), ("/pt/?v=pt", "e qualquer pessoa na SofIA")):
             p, err = self.page(url)
