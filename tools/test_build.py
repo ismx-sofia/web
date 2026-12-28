@@ -98,7 +98,9 @@ class BuildTest(unittest.TestCase):
         used = set()
         for f in list((SRC / "pages").glob("*.html")) + list((SRC / "templates").glob("*.html")):
             used |= set(re.findall(r"\{\{[ta]:([^}]+)\}\}", f.read_text(encoding="utf-8")))
-        used |= {f"aud.{n}.{k}" for n in range(4) for k in ("chip", "who", "text")}
+        used |= {f"aud.{n}.{k}" for n in range(4) for k in ("chip", "who", "text", "more")}
+        cards = json.loads((SRC / "data" / "cards.json").read_text(encoding="utf-8"))["cards"]
+        used |= {k for c in cards for v in c.values() for k in (v if isinstance(v, list) else [v]) if isinstance(k, str) and re.fullmatch(r"[a-z]\w*(\.\w+)+", k)}
         used |= {"suggest.text", "suggest.go", "suggest.close", "legal.langnote", "legal.translated"}
         used |= {f"legal.{k}" for k in build.Site.LEGAL_WORDS}  # the frame of a translated legal text
         for f in (SRC / "pages").glob("*.html"):
@@ -108,6 +110,16 @@ class BuildTest(unittest.TestCase):
             d = json.loads((SRC / "i18n" / f"{name}.json").read_text(encoding="utf-8"))
             self.assertEqual(sorted(used - set(d)), [], f"{name}: missing keys")
             self.assertEqual(sorted(set(d) - used), [], f"{name}: keys no template uses")
+
+    # 1b. every photo of an example entry says where it comes from, and the originals are not published
+    def test_example_photos_have_an_origin(self):
+        cards = json.loads((SRC / "data" / "cards.json").read_text(encoding="utf-8"))["cards"]
+        origin = json.loads((SRC / "data" / "photos" / "photos.json").read_text(encoding="utf-8"))["photos"]
+        named = {n for c in cards for n in c.get("photos", []) + ([c["poster"]] if "poster" in c else [])}
+        self.assertEqual(named, set(origin)); self.assertEqual({f.stem for f in (SRC / "data" / "photos").glob("*.jpg")}, named)
+        for o in origin.values():
+            self.assertTrue(o["by"] and o["source"].startswith("https://"))
+        self.assertEqual([f for f in self.out.rglob("*.jpg") if f.stem in named], [])
 
     # 2. markup and tokens survive translation
     def test_translations_keep_markup_and_tokens(self):
@@ -1157,6 +1169,28 @@ class BrowserTest(unittest.TestCase):
         p, err = self.page("/help")
         self.assertLessEqual(p.evaluate("document.querySelector('.contact .ic').getBoundingClientRect().width"), 64)
         self.assertEqual(err, [])
+
+    def test_home_audience_and_wall(self):
+        for url, everyone in (("/", "y cualquier persona en SofIA"), ("/pt/?v=pt", "e qualquer pessoa na SofIA")):
+            p, err = self.page(url)
+            self.assertEqual(p.get_attribute("#aud-orbits", "data-n"), "1")
+            p.click('[data-aud="3"]')
+            self.assertEqual([p.get_attribute(f"#aud-{x}", "data-n") for x in ("orbits", "avatars")], ["3", "3"])
+            self.assertEqual(p.inner_text("#aud-more"), everyone)
+            self.assertEqual(p.locator('.aud-picker [aria-pressed="true"]').count(), 1)
+            # The wall runs doubled; its copy is not read, and a button stops it.
+            self.assertEqual(p.locator(".wall-set").count(), 2)
+            self.assertEqual(p.locator('.wall-set[aria-hidden="true"]').count(), 1)
+            if "pt" in url:
+                self.assertEqual(p.locator('.wall img:not([src*="/cards/pt-PT/"])').count(), 0)
+            word = p.inner_text("#wall-stop"); p.click("#wall-stop")
+            state = "getComputedStyle(document.querySelector('.wall-set')).animationPlayState"
+            self.assertEqual(p.evaluate(state), "paused"); self.assertNotEqual(p.inner_text("#wall-stop"), word)
+            self.assertEqual(err, [])
+        # With less motion the row stays still and scrolls by hand.
+        ctx = self.browser.new_context(reduced_motion="reduce"); self.addCleanup(ctx.close)
+        still = ctx.new_page(); still.goto(self.base + "/")
+        self.assertEqual(still.locator(".wall-set").count(), 1); self.assertFalse(still.is_visible("#wall-stop"))
 
     def test_help_filters(self):
         p, err = self.page("/help")

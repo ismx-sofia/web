@@ -325,7 +325,7 @@ class Site:
 
     # ---------- page data ----------
     def aud(self, dict_name, code, col):
-        return [{k: self.text(dict_name, f"aud.{n}.{k}", code, col) for k in ("chip", "who", "text")} for n in range(4)]
+        return [{k: self.text(dict_name, f"aud.{n}.{k}", code, col) for k in ("chip", "who", "text", "more")} for n in range(4)]
 
     def keys_in(self, tpl: str) -> list[str]:
         return sorted(set(re.findall(r"\{\{[ta]:([^}]+)\}\}", tpl)))
@@ -360,7 +360,7 @@ class Site:
         description = self.strip_title(self.text(name, meta["description-key"], code, col))
         alternates = [(self.locales[c]["hreflang"], self.url(page, c)) for c in self.order] + [("x-default", self.url(page, "es"))]
         extra = ""
-        data = {"aud": self.aud(name, code, col), "words": {"carousel": cfg["carousel"], "card": cfg["card"]}}
+        data = {"aud": self.aud(name, code, col)}
         if "variant" in cfg:
             v = cfg["variant"]
             keys = self.keys_in(self.chrome_tpl("header", page, code) + self.chrome_tpl("footer", page, code) + body_tpl)

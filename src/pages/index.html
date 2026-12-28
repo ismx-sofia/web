@@ -1,187 +1,210 @@
 <!-- page: index · title-key: meta.title · description-key: meta.description -->
 <section class="hero" id="home" data-was="inicio">
-<div aria-hidden="true" class="mesh"><i></i><i></i><i></i></div>
-<div aria-hidden="true" class="grid-bg"></div>
-<div class="wrap hero-grid">
-<div>
-<h1 data-i18n="hero.title">{{t:hero.title}}</h1>
-<p class="lede" data-i18n="hero.lede">{{t:hero.lede}}</p>
-<div class="actions" id="download" data-was="descargar">
+<div aria-hidden="true" class="sky"><i></i><i></i><i></i><i></i><span class="rings a"><i></i><i></i><i></i></span><span class="rings b"><i></i><i></i></span><svg aria-hidden="true" class="sp" style="left:13%;top:23%;width:26px;color:#fff" viewBox="0 0 24 24"><use href="#i-star"></use></svg><svg aria-hidden="true" class="sp" style="right:17%;top:34%;width:16px;color:#fff;animation-delay:-2.2s" viewBox="0 0 24 24"><use href="#i-star"></use></svg><svg aria-hidden="true" class="sp" style="left:22%;top:44%;width:14px;color:var(--star);animation-delay:-3.4s" viewBox="0 0 24 24"><use href="#i-star"></use></svg></div>
+<div class="wrap hero-t">
+<h1 class="in" data-i18n="hero.title">{{t:hero.title}}</h1>
+<p class="lede in"><span data-i18n="hero.w1">{{t:hero.w1}}</span> <span data-i18n="hero.w2">{{t:hero.w2}}</span> <span data-i18n="hero.w3">{{t:hero.w3}}</span></p>
+<div class="in" id="download" data-was="descargar">
 <div class="stores">
 <span aria-disabled="true" class="store"><svg aria-hidden="true" class="ico"><use href="#i-apple"></use></svg><span><small data-i18n="store.soon">{{t:store.soon}}</small><b>App Store</b></span></span>
 <span aria-disabled="true" class="store"><svg aria-hidden="true" class="ico"><use href="#i-play"></use></svg><span><small data-i18n="store.soon">{{t:store.soon}}</small><b>Google Play</b></span></span>
 </div>
 </div>
 </div>
-<div aria-label="{{a:hero.stageAria}}" class="stage" data-i18n-aria="hero.stageAria">
-<svg aria-hidden="true" class="star-deco" viewbox="0 0 24 24"><use href="#i-star"></use></svg>
-<div class="phone">
-<div class="screen">
+<div aria-label="{{a:hero.stageAria}}" class="stage-box in" data-i18n-aria="hero.stageAria" role="img">
+<div class="stage">
+<div class="dv pad">
+<div class="col">
+<div class="me"><span class="av" data-i18n="demo.name">{{t:demo.name}}</span><b data-i18n="demo.name">{{t:demo.name}}</b></div>
+<small data-i18n="demo.count">{{t:demo.count}}</small>
+<span class="gl month" data-i18n="demo.month">{{t:demo.month}}</span>
+<div class="row on"><b data-i18n="entry.coffee.title">{{t:entry.coffee.title}}</b><small data-i18n="demo.d1">{{t:demo.d1}}</small></div>
+<div class="gl row"><b data-i18n="m1.title">{{t:m1.title}}</b><small data-i18n="demo.d2">{{t:demo.d2}}</small></div>
+<div class="gl row"><b data-i18n="entry.voice.title">{{t:entry.voice.title}}</b><small data-i18n="demo.d3">{{t:demo.d3}}</small></div>
+<div class="gl tabs"><span><svg aria-hidden="true" class="ico"><use href="#i-search"></use></svg><span data-i18n="demo.explore">{{t:demo.explore}}</span></span><span><svg aria-hidden="true" class="ico"><use href="#i-home"></use></svg><span data-i18n="demo.home">{{t:demo.home}}</span></span><span class="on"><svg aria-hidden="true" class="ico"><use href="#i-book"></use></svg><span data-i18n="demo.journal">{{t:demo.journal}}</span></span></div>
+</div>
+<div class="page">
+<small data-i18n="phone.date">{{t:phone.date}}</small>
+<p class="t" data-i18n="entry.coffee.title">{{t:entry.coffee.title}}</p>
+<p class="e" data-i18n="entry.coffee.text">{{t:entry.coffee.text}}</p>
+<p class="e" data-i18n="entry.coffee.more">{{t:entry.coffee.more}}</p>
+<div class="only"><svg aria-hidden="true" class="ico"><use href="#i-lock"></use></svg><span data-i18n="aud.0.chip">{{t:aud.0.chip}}</span></div>
+</div>
+</div>
+<div class="dv phone">
 <span class="island"></span>
-<div class="scr-head"><b data-i18n="phone.today">{{t:phone.today}}</b><span data-i18n="phone.date">{{t:phone.date}}</span></div>
-<div aria-hidden="true" class="streak"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
-<div class="scr-card">
-<div class="m"><span data-i18n="phone.cardMeta">{{t:phone.cardMeta}}</span></div>
-<h5 data-i18n="entry.coffee.title">{{t:entry.coffee.title}}</h5>
-<p data-i18n="phone.cardText">{{t:phone.cardText}}</p>
+<div class="back"><span class="gl round"><svg aria-hidden="true" class="ico"><use href="#i-left"></use></svg></span><small data-i18n="entry.voice.meta">{{t:entry.voice.meta}}</small></div>
+<p class="t" data-i18n="entry.voice.title">{{t:entry.voice.title}}</p>
+<div class="gl wave"><span aria-hidden="true" class="bars"><i style="height:30%"></i><i style="height:55%"></i><i style="height:80%"></i><i style="height:45%"></i><i style="height:95%"></i><i style="height:60%"></i><i style="height:35%"></i><i style="height:75%"></i><i style="height:50%"></i><i style="height:90%"></i><i style="height:40%"></i><i style="height:65%"></i><i style="height:85%"></i><i style="height:30%"></i><i style="height:70%"></i><i style="height:50%"></i><i style="height:95%"></i><i style="height:45%"></i><i style="height:60%"></i><i style="height:80%"></i><i style="height:35%"></i><i style="height:55%"></i><i style="height:75%"></i><i style="height:40%"></i><i style="height:88%"></i><i style="height:52%"></i><i style="height:34%"></i><i style="height:68%"></i><i style="height:92%"></i><i style="height:46%"></i><i style="height:62%"></i><i style="height:38%"></i></span></div>
+<div class="said"><svg aria-hidden="true" class="ico"><use href="#i-text"></use></svg><span data-i18n="entry.voice.transcript">{{t:entry.voice.transcript}}</span></div>
+<p class="e" data-i18n="entry.voice.text">{{t:entry.voice.text}}</p>
+<div class="gl tabs"><span><svg aria-hidden="true" class="ico"><use href="#i-text"></use></svg><span data-i18n="demo.text">{{t:demo.text}}</span></span><span class="on"><svg aria-hidden="true" class="ico"><use href="#i-mic"></use></svg><span data-i18n="demo.audio">{{t:demo.audio}}</span></span><span><svg aria-hidden="true" class="ico"><use href="#i-book"></use></svg><span data-i18n="demo.podcast">{{t:demo.podcast}}</span></span></div>
 </div>
-<div class="scr-card">
-<div class="m"><span data-i18n="entry.voice.meta">{{t:entry.voice.meta}}</span></div>
-<div aria-hidden="true" class="mini-wave"><i style="height:30%"></i><i style="height:70%"></i><i style="height:45%"></i><i style="height:90%"></i><i style="height:60%"></i><i style="height:35%"></i><i style="height:80%"></i><i style="height:50%"></i><i style="height:65%"></i><i style="height:30%"></i><i style="height:75%"></i><i style="height:40%"></i><i style="height:55%"></i><i style="height:25%"></i></div>
+<div class="dv fold">
+<span class="hinge"></span>
+<div class="col">
+<div class="back"><span class="gl round"><svg aria-hidden="true" class="ico"><use href="#i-bell"></use></svg></span><b data-i18n="demo.hello">{{t:demo.hello}}</b></div>
+<div class="count"><i></i><i></i><span><b>27</b><small data-i18n="demo.entries">{{t:demo.entries}}</small></span></div>
+<div class="gl tabs"><span><svg aria-hidden="true" class="ico"><use href="#i-search"></use></svg><span data-i18n="demo.explore">{{t:demo.explore}}</span></span><span class="on"><svg aria-hidden="true" class="ico"><use href="#i-home"></use></svg><span data-i18n="demo.home">{{t:demo.home}}</span></span><span><svg aria-hidden="true" class="ico"><use href="#i-book"></use></svg><span data-i18n="demo.journal">{{t:demo.journal}}</span></span></div>
 </div>
-<div aria-hidden="true" class="tabbar">
-<svg class="ico"><use href="#i-home"></use></svg><svg class="ico"><use href="#i-search"></use></svg>
-<span class="fab"><svg class="ico"><use href="#i-plus"></use></svg></span>
-<svg class="ico"><use href="#i-book"></use></svg><svg class="ico"><use href="#i-bell"></use></svg>
+<div class="col">
+<b class="gt" data-i18n="goals.title">{{t:goals.title}}</b>
+<div class="goals"><span><i class="ring" style="--p:86"><svg aria-hidden="true" class="ico"><use href="#i-flame"></use></svg></i><span data-i18n="goals.streak">{{t:goals.streak}}</span></span><span><i class="ring" style="--p:70"><svg aria-hidden="true" class="ico"><use href="#i-clock"></use></svg></i><span data-i18n="goals.minutes">{{t:goals.minutes}}</span></span><span><i class="ring" style="--p:67"><svg aria-hidden="true" class="ico"><use href="#i-book"></use></svg></i><span data-i18n="goals.entries">{{t:goals.entries}}</span></span></div>
+<div class="gl past"><small data-i18n="demo.past">{{t:demo.past}}</small><p class="e" data-i18n="entry.memory.t1">{{t:entry.memory.t1}}</p></div>
+<div class="gl start"><svg aria-hidden="true" class="ico"><use href="#i-pencil"></use></svg><span data-i18n="demo.start">{{t:demo.start}}</span></div>
 </div>
-</div>
-</div>
-<span class="float f1"><span class="dot"><svg aria-hidden="true" class="ico"><use href="#i-lock"></use></svg></span><span><span data-i18n="float.private">{{t:float.private}}</span><small data-i18n="float.privateSub">{{t:float.privateSub}}</small></span></span>
-<span class="float f2"><span class="dot"><svg aria-hidden="true" class="ico"><use href="#i-mic"></use></svg></span><span><span data-i18n="float.transcribed">{{t:float.transcribed}}</span><small data-i18n="float.transcribedSub">{{t:float.transcribedSub}}</small></span></span>
-<span class="float f3"><span class="dot"><svg aria-hidden="true" class="ico"><use href="#i-calendar"></use></svg></span><span><span data-i18n="float.streak">{{t:float.streak}}</span><small data-i18n="float.streakSub">{{t:float.streakSub}}</small></span></span>
-</div>
-</div>
-</section>
-<section class="section" id="start" data-was="empezar" style="padding-top:0">
-<div class="wrap">
-<div class="head"><div class="t">
-<span class="eyebrow" data-i18n="modes.eyebrow">{{t:modes.eyebrow}}</span>
-<h2 data-i18n="modes.title">{{t:modes.title}}</h2>
-</div></div>
-<div class="modes">
-<div aria-label="{{a:modes.eyebrow}}" class="seg" data-i18n-aria="modes.eyebrow" role="tablist">
-<button aria-controls="panel-write" aria-selected="true" id="tab-write" role="tab"><svg aria-hidden="true" class="ico"><use href="#i-pencil"></use></svg><b data-i18n="modes.write">{{t:modes.write}}</b><span data-i18n="modes.writeText">{{t:modes.writeText}}</span></button>
-<button aria-controls="panel-talk" aria-selected="false" id="tab-talk" role="tab" tabindex="-1"><svg aria-hidden="true" class="ico"><use href="#i-mic"></use></svg><b data-i18n="modes.talk">{{t:modes.talk}}</b><span data-i18n="modes.talkText">{{t:modes.talkText}}</span></button>
-<button aria-controls="panel-remember" aria-selected="false" id="tab-remember" role="tab" tabindex="-1"><svg aria-hidden="true" class="ico"><use href="#i-history"></use></svg><b data-i18n="modes.remember">{{t:modes.remember}}</b><span data-i18n="modes.rememberText">{{t:modes.rememberText}}</span></button>
-</div>
-<div class="mode-stage">
-<div aria-labelledby="tab-write" class="panel" id="panel-write" role="tabpanel">
-<figure class="shot"><img alt="" data-card="write" decoding="async" loading="lazy" src="{{card:write.webp}}"><figcaption class="sr-only"><span data-i18n="entry.coffee.title">{{t:entry.coffee.title}}</span>. <span data-i18n="entry.coffee.text">{{t:entry.coffee.text}}</span> <span data-i18n="entry.coffee.tags">{{t:entry.coffee.tags}}</span></figcaption></figure>
-</div>
-<div aria-labelledby="tab-talk" class="panel" hidden="" id="panel-talk" role="tabpanel">
-<figure class="shot"><img alt="" data-card="talk" decoding="async" loading="lazy" src="{{card:talk.webp}}"><figcaption class="sr-only"><span data-i18n="entry.voice.title">{{t:entry.voice.title}}</span>.</figcaption></figure>
-<div class="transcript"><svg aria-hidden="true" class="ico"><use href="#i-text"></use></svg><p><b data-i18n="entry.voice.transcript">{{t:entry.voice.transcript}}</b> <span data-i18n="entry.voice.text">{{t:entry.voice.text}}</span></p></div>
-</div>
-<div aria-labelledby="tab-remember" class="panel" hidden="" id="panel-remember" role="tabpanel">
-<p class="chip on-brand"><svg aria-hidden="true" class="ico"><use href="#i-history"></use></svg><span data-i18n="entry.memory.meta">{{t:entry.memory.meta}}</span></p>
-<figure class="shot"><img alt="" data-card="remember" decoding="async" loading="lazy" src="{{card:remember.webp}}"><figcaption class="sr-only"><span data-i18n="entry.memory.t1">{{t:entry.memory.t1}}</span> <span data-i18n="entry.memory.text">{{t:entry.memory.text}}</span></figcaption></figure>
-<div aria-label="{{a:entry.memory.moodAria}}" class="mood" data-i18n-aria="entry.memory.moodAria"><span data-i18n="entry.memory.m1">{{t:entry.memory.m1}}</span><span data-i18n="entry.memory.m2">{{t:entry.memory.m2}}</span><span data-i18n="entry.memory.m3">{{t:entry.memory.m3}}</span></div>
 </div>
 </div>
 </div>
 </section>
-<section class="section" id="features" data-was="funciones" style="background:linear-gradient(180deg,transparent,var(--bg-2) 30%,var(--bg-2) 70%,transparent)">
+
+<section class="claim"><div class="wrap"><p data-i18n="claim">{{t:claim}}</p></div></section>
+
+<section class="pn lt" id="features" data-was="funciones empezar start">
 <div class="wrap">
-<div class="head">
-<div class="t">
-<span class="eyebrow" data-i18n="pillars.eyebrow">{{t:pillars.eyebrow}}</span>
-<h2 data-i18n="pillars.title">{{t:pillars.title}}</h2>
-<p data-i18n="pillars.text">{{t:pillars.text}}</p>
+<div class="hd rv"><span class="eyebrow" data-i18n="nav.features">{{t:nav.features}}</span><h2 data-i18n="features.title">{{t:features.title}}</h2><p class="sub" data-i18n="features.text">{{t:features.text}}</p></div>
+<div class="t3">
+<article class="bt rv">
+<span class="tag"><svg aria-hidden="true" class="ico"><use href="#i-pencil"></use></svg><span data-i18n="modes.write">{{t:modes.write}}</span></span>
+<h3 data-i18n="modes.writeText">{{t:modes.writeText}}</h3>
+<div class="leaf"><p class="t" data-i18n="entry.coffee.title">{{t:entry.coffee.title}}</p><p class="e"><span data-i18n="entry.coffee.text">{{t:entry.coffee.text}}</span><i aria-hidden="true" class="caret"></i></p><p class="e" data-i18n="entry.coffee.more">{{t:entry.coffee.more}}</p></div>
+</article>
+<article class="bt night rv">
+<span class="tag"><svg aria-hidden="true" class="ico"><use href="#i-mic"></use></svg><span data-i18n="modes.talk">{{t:modes.talk}}</span></span>
+<h3 data-i18n="modes.talkText">{{t:modes.talkText}}</h3>
+<div class="talk"><span aria-hidden="true" class="bars"><i style="height:30%"></i><i style="height:55%"></i><i style="height:80%"></i><i style="height:45%"></i><i style="height:95%"></i><i style="height:60%"></i><i style="height:35%"></i><i style="height:75%"></i><i style="height:50%"></i><i style="height:90%"></i><i style="height:40%"></i><i style="height:65%"></i><i style="height:85%"></i><i style="height:30%"></i><i style="height:70%"></i><i style="height:50%"></i><i style="height:95%"></i><i style="height:45%"></i><i style="height:60%"></i><i style="height:80%"></i><i style="height:35%"></i><i style="height:55%"></i><i style="height:75%"></i><i style="height:40%"></i><i style="height:88%"></i><i style="height:52%"></i><i style="height:34%"></i><i style="height:68%"></i><i style="height:92%"></i><i style="height:46%"></i><i style="height:62%"></i><i style="height:38%"></i></span><p class="e" data-i18n="entry.voice.text">{{t:entry.voice.text}}</p></div>
+</article>
+<article class="bt brand-bg rv">
+<span class="tag"><svg aria-hidden="true" class="ico"><use href="#i-history"></use></svg><span data-i18n="modes.remember">{{t:modes.remember}}</span></span>
+<h3 data-i18n="modes.rememberText">{{t:modes.rememberText}}</h3>
+<div class="ch">
+<div class="ch-who"><svg aria-hidden="true" class="face"><use href="#sofia-mark"></use></svg><b>SofIA</b></div>
+<p class="bs"><small data-i18n="demo.past">{{t:demo.past}}</small><span class="e" data-i18n="entry.memory.t1">{{t:entry.memory.t1}}</span></p>
+<p class="bu"><span data-i18n="chat.q">{{t:chat.q}}</span></p>
+<p class="bs"><span data-i18n="chat.a">{{t:chat.a}}</span></p>
 </div>
-<div class="ctrl" data-for="car-pillars">
-<button aria-label="{{a:carousel.prev}}" data-dir="-1" data-i18n-aria="carousel.prev" type="button"><svg aria-hidden="true" class="ico"><use href="#i-left"></use></svg></button>
-<button aria-label="{{a:carousel.next}}" data-dir="1" data-i18n-aria="carousel.next" type="button"><svg aria-hidden="true" class="ico"><use href="#i-right"></use></svg></button>
-</div>
-</div>
-<div class="carousel">
-<div aria-label="{{a:pillars.aria}}" aria-roledescription="carrusel" class="track" data-i18n-aria="pillars.aria" id="car-pillars" role="region" tabindex="0">
-<article class="feature"><span class="num">01 / 06</span><span class="tile"><svg aria-hidden="true" class="ico"><use href="#i-book"></use></svg></span><h3 data-i18n="p1.title">{{t:p1.title}}</h3><p data-i18n="p1.text">{{t:p1.text}}</p><ul><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p1.b1">{{t:p1.b1}}</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p1.b2">{{t:p1.b2}}</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p1.b3">{{t:p1.b3}}</span></li></ul></article>
-<article class="feature"><span class="num">02 / 06</span><span class="tile"><svg aria-hidden="true" class="ico"><use href="#i-lock"></use></svg></span><h3 data-i18n="p2.title">{{t:p2.title}}</h3><p data-i18n="p2.text">{{t:p2.text}}</p><ul><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p2.b1">{{t:p2.b1}}</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p2.b2">{{t:p2.b2}}</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p2.b3">{{t:p2.b3}}</span></li></ul></article>
-<article class="feature"><span class="num">03 / 06</span><span class="tile"><svg aria-hidden="true" class="ico"><use href="#i-sparkles"></use></svg></span><h3 data-i18n="p3.title">{{t:p3.title}}</h3><p data-i18n="p3.text">{{t:p3.text}}</p><ul><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p3.b1">{{t:p3.b1}}</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p3.b2">{{t:p3.b2}}</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p3.b3">{{t:p3.b3}}</span></li></ul></article>
-<article class="feature"><span class="num">04 / 06</span><span class="tile"><svg aria-hidden="true" class="ico"><use href="#i-world"></use></svg></span><h3 data-i18n="p4.title">{{t:p4.title}}</h3><p data-i18n="p4.text">{{t:p4.text}}</p><ul><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p4.b1">{{t:p4.b1}}</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p4.b2">{{t:p4.b2}}</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p4.b3">{{t:p4.b3}}</span></li></ul></article>
-<article class="feature"><span class="num">05 / 06</span><span class="tile"><svg aria-hidden="true" class="ico"><use href="#i-seedling"></use></svg></span><h3 data-i18n="p5.title">{{t:p5.title}}</h3><p data-i18n="p5.text">{{t:p5.text}}</p><ul><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p5.b1">{{t:p5.b1}}</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p5.b2">{{t:p5.b2}}</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p5.b3">{{t:p5.b3}}</span></li></ul></article>
-<article class="feature"><span class="num">06 / 06</span><span class="tile"><svg aria-hidden="true" class="ico"><use href="#i-calendar"></use></svg></span><h3 data-i18n="p6.title">{{t:p6.title}}</h3><p data-i18n="p6.text">{{t:p6.text}}</p><ul><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p6.b1">{{t:p6.b1}}</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p6.b2">{{t:p6.b2}}</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span data-i18n="p6.b3">{{t:p6.b3}}</span></li></ul></article>
-</div>
-<div class="dots" data-for="car-pillars"></div>
+</article>
 </div>
 </div>
 </section>
-<section class="section" id="privacy" data-was="privacidad">
+
+<section class="pn dk" id="privacy" data-was="privacidad">
 <div class="wrap">
-<div class="head"><div class="t">
-<span class="eyebrow" data-i18n="privacy.eyebrow">{{t:privacy.eyebrow}}</span>
-<h2 data-i18n="privacy.title">{{t:privacy.title}}</h2>
-<p data-i18n="privacy.text">{{t:privacy.text}}</p>
-</div></div>
-<div class="bento">
-<div class="cell c-aud">
+<div class="hd rv"><span class="eyebrow" data-i18n="nav.privacy">{{t:nav.privacy}}</span><h2 data-i18n="privacy.title">{{t:privacy.title}}</h2><p class="sub" data-i18n="privacy.text">{{t:privacy.text}}</p></div>
+<div class="aud">
+<div aria-live="polite" class="who rv">
+<span class="k" data-i18n="privacy.whoReads">{{t:privacy.whoReads}}</span>
+<b data-i18n="aud.1.who" id="aud-who">{{t:aud.1.who}}</b>
+<p data-i18n="aud.1.text" id="aud-text">{{t:aud.1.text}}</p>
+<div class="avatars" data-n="1" id="aud-avatars"><span data-i18n="aud.you">{{t:aud.you}}</span><i></i><i></i><i></i><i></i><i></i><em data-i18n="aud.1.more" id="aud-more">{{t:aud.1.more}}</em></div>
+<span class="chip" id="aud-chip"><svg aria-hidden="true" class="ico"><use href="#i-heart-users"></use></svg><span data-i18n="aud.1.chip">{{t:aud.1.chip}}</span></span>
+</div>
+<div class="orbits-box rv">
+<div aria-hidden="true" class="orbits" data-n="1" id="aud-orbits">
+<span class="rg r3"><em data-i18n="aud.3.label">{{t:aud.3.label}}</em></span><span class="rg r2"><em data-i18n="aud.2.label">{{t:aud.2.label}}</em></span><span class="rg r1"><em data-i18n="aud.1.label">{{t:aud.1.label}}</em></span>
+<span class="dots l3"><i style="left:97.0%;top:67.1%"></i><i style="left:6.7%;top:75.0%"></i><i style="left:9.0%;top:21.3%"></i><i style="left:88.3%;top:17.9%"></i><i style="left:75.0%;top:93.3%"></i><i style="left:28.9%;top:95.3%"></i><i style="left:25.0%;top:6.7%"></i><i style="left:98.3%;top:37.1%"></i></span><span class="dots l2"><i style="left:79.5%;top:70.6%"></i><i style="left:43.7%;top:85.5%"></i><i style="left:15.2%;top:59.3%"></i><i style="left:24.5%;top:24.5%"></i><i style="left:75.5%;top:24.5%"></i></span><span class="dots l1"><i style="left:69.1%;top:61.0%"></i><i style="left:30.9%;top:61.0%"></i><i style="left:32.0%;top:37.4%"></i></span>
+<span class="core" data-i18n="aud.you">{{t:aud.you}}</span>
+</div>
 <div aria-label="{{a:privacy.pickerAria}}" class="aud-picker" data-i18n-aria="privacy.pickerAria" role="group">
-<button aria-pressed="true" data-aud="0" type="button"><svg aria-hidden="true" class="ico"><use href="#i-lock"></use></svg><span data-i18n="aud.0.label">{{t:aud.0.label}}</span></button>
-<button aria-pressed="false" data-aud="1" type="button"><svg aria-hidden="true" class="ico"><use href="#i-heart-users"></use></svg><span data-i18n="aud.1.label">{{t:aud.1.label}}</span></button>
+<button aria-pressed="false" data-aud="0" type="button"><svg aria-hidden="true" class="ico"><use href="#i-lock"></use></svg><span data-i18n="aud.0.label">{{t:aud.0.label}}</span></button>
+<button aria-pressed="true" data-aud="1" type="button"><svg aria-hidden="true" class="ico"><use href="#i-heart-users"></use></svg><span data-i18n="aud.1.label">{{t:aud.1.label}}</span></button>
 <button aria-pressed="false" data-aud="2" type="button"><svg aria-hidden="true" class="ico"><use href="#i-users"></use></svg><span data-i18n="aud.2.label">{{t:aud.2.label}}</span></button>
 <button aria-pressed="false" data-aud="3" type="button"><svg aria-hidden="true" class="ico"><use href="#i-world"></use></svg><span data-i18n="aud.3.label">{{t:aud.3.label}}</span></button>
 </div>
-<div class="aud-view">
-<div class="aud-card">
-<span class="chip" id="aud-chip"><svg aria-hidden="true" class="ico"><use href="#i-lock"></use></svg><span data-i18n="aud.0.chip">{{t:aud.0.chip}}</span></span>
-<figure class="shot"><img alt="" data-card="audience" decoding="async" loading="lazy" src="{{card:audience.webp}}"><figcaption class="sr-only"><span data-i18n="privacy.entryTitle">{{t:privacy.entryTitle}}</span>. <span data-i18n="privacy.entryText">{{t:privacy.entryText}}</span></figcaption></figure>
-</div>
-<div aria-live="polite" class="who-sees">
-<b data-i18n="privacy.whoReads">{{t:privacy.whoReads}}</b>
-<div class="avatars" id="aud-avatars"><i></i><em data-i18n="aud.0.who">{{t:aud.0.who}}</em></div>
-<p data-i18n="aud.0.text" id="aud-text">{{t:aud.0.text}}</p>
 </div>
 </div>
-</div>
-<div class="cell c-1"><span class="ic"><svg aria-hidden="true" class="ico"><use href="#i-mask"></use></svg></span><h3 data-i18n="privacy.anonTitle">{{t:privacy.anonTitle}}</h3><p data-i18n="privacy.anonText">{{t:privacy.anonText}}</p></div>
-<div class="cell c-2"><span class="ic"><svg aria-hidden="true" class="ico"><use href="#i-clock"></use></svg></span><h3 data-i18n="privacy.schedTitle">{{t:privacy.schedTitle}}</h3><p data-i18n="privacy.schedText">{{t:privacy.schedText}}</p></div>
-<div class="cell c-3 c-dark"><span class="ic"><svg aria-hidden="true" class="ico"><use href="#i-faceid"></use></svg></span><h3 data-i18n="privacy.lockTitle">{{t:privacy.lockTitle}}</h3><p data-i18n="privacy.lockText">{{t:privacy.lockText}}</p></div>
-<div class="cell c-4"><span class="ic"><svg aria-hidden="true" class="ico"><use href="#i-download"></use></svg></span><h3 data-i18n="privacy.exportTitle">{{t:privacy.exportTitle}}</h3><p data-i18n="privacy.exportText">{{t:privacy.exportText}}</p><div class="fmt"><span>HTML</span><span data-i18n="privacy.formatText">{{t:privacy.formatText}}</span><span>Markdown</span></div></div>
-<div class="cell c-5"><span class="ic"><svg aria-hidden="true" class="ico"><use href="#i-trash"></use></svg></span><h3 data-i18n="privacy.deleteTitle">{{t:privacy.deleteTitle}}</h3><p data-i18n="privacy.deleteText">{{t:privacy.deleteText}}</p></div>
+<div class="q4 rv">
+<div class="op"><span class="ib"><svg aria-hidden="true" class="ico"><use href="#i-mask"></use></svg></span><h3 data-i18n="privacy.anonTitle">{{t:privacy.anonTitle}}</h3><p data-i18n="privacy.anonText">{{t:privacy.anonText}}</p></div>
+<div class="op"><span class="ib"><svg aria-hidden="true" class="ico"><use href="#i-clock"></use></svg></span><h3 data-i18n="privacy.schedTitle">{{t:privacy.schedTitle}}</h3><p data-i18n="privacy.schedText">{{t:privacy.schedText}}</p></div>
+<div class="op"><span class="ib"><svg aria-hidden="true" class="ico"><use href="#i-faceid"></use></svg></span><h3 data-i18n="privacy.lockTitle">{{t:privacy.lockTitle}}</h3><p data-i18n="privacy.lockText">{{t:privacy.lockText}}</p></div>
+<div class="op"><span class="ib"><svg aria-hidden="true" class="ico"><use href="#i-users"></use></svg></span><h3 data-i18n="privacy.privTitle">{{t:privacy.privTitle}}</h3><p data-i18n="privacy.privText">{{t:privacy.privText}}</p></div>
 </div>
 </div>
 </section>
-<section class="section" id="moments" data-was="momentos" style="padding-top:0">
+
+<section class="wall-box" id="moments" data-was="momentos">
+<div class="wrap"><div class="hd rv"><span class="eyebrow" data-i18n="moments.eyebrow">{{t:moments.eyebrow}}</span><h2 data-i18n="moments.title">{{t:moments.title}}</h2><p class="sub" data-i18n="moments.text">{{t:moments.text}}</p></div></div>
+<div class="wall" id="wall" role="region" tabindex="0" aria-label="{{a:moments.sample}}" data-i18n-aria="moments.sample">
+<div class="wall-set">
+<div class="wc"><div class="tl a"><figure class="shot"><img alt="" data-card="m1" decoding="async" loading="lazy" src="{{card:m1.webp}}"><figcaption class="sr-only"><span data-i18n="m1.who">{{t:m1.who}}</span>. <span data-i18n="m1.title">{{t:m1.title}}</span>. <span data-i18n="m1.text">{{t:m1.text}}</span></figcaption></figure></div></div>
+<div class="wc"><div class="tl b"><figure class="shot"><img alt="" data-card="m2" decoding="async" loading="lazy" src="{{card:m2.webp}}"><figcaption class="sr-only"><span data-i18n="m2.who">{{t:m2.who}}</span>. <span data-i18n="m2.title">{{t:m2.title}}</span>.</figcaption></figure></div><div class="tl c"><figure class="shot"><img alt="" data-card="m3" decoding="async" loading="lazy" src="{{card:m3.webp}}"><figcaption class="sr-only"><span data-i18n="m3.who">{{t:m3.who}}</span>. <span data-i18n="m3.text">{{t:m3.text}}</span></figcaption></figure></div></div>
+<div class="wc"><div class="tl c"><figure class="shot"><img alt="" data-card="m6" decoding="async" loading="lazy" src="{{card:m6.webp}}"><figcaption class="sr-only"><span data-i18n="m3.who">{{t:m3.who}}</span>. <span data-i18n="m6.title">{{t:m6.title}}</span>. <span data-i18n="m6.text">{{t:m6.text}}</span></figcaption></figure></div></div>
+<div class="wc"><div class="tl a"><figure class="shot"><img alt="" data-card="m4" decoding="async" loading="lazy" src="{{card:m4.webp}}"><figcaption class="sr-only"><span data-i18n="m4.who">{{t:m4.who}}</span>. <span data-i18n="m4.title">{{t:m4.title}}</span>. <span data-i18n="m4.text">{{t:m4.text}}</span></figcaption></figure></div></div>
+<div class="wc"><div class="tl b"><figure class="shot"><img alt="" data-card="m5" decoding="async" loading="lazy" src="{{card:m5.webp}}"><figcaption class="sr-only"><span data-i18n="m5.who">{{t:m5.who}}</span>. <span data-i18n="m5.title">{{t:m5.title}}</span>. <span data-i18n="m5.text">{{t:m5.text}}</span></figcaption></figure></div></div>
+<div class="wc"><div class="tl c"><figure class="shot"><img alt="" data-card="m7" decoding="async" loading="lazy" src="{{card:m7.webp}}"><figcaption class="sr-only"><span data-i18n="m1.who">{{t:m1.who}}</span>. <span data-i18n="entry.coffee.title">{{t:entry.coffee.title}}</span>. <span data-i18n="entry.coffee.text">{{t:entry.coffee.text}}</span></figcaption></figure></div></div>
+</div>
+</div>
+<p class="sample"><span data-i18n="moments.sample">{{t:moments.sample}}</span> <button hidden id="wall-stop" type="button"><span data-i18n="carousel.pause">{{t:carousel.pause}}</span><span data-i18n="carousel.play" hidden>{{t:carousel.play}}</span></button></p>
+</section>
+
+<section class="pn vi" id="ai" data-was="ia">
 <div class="wrap">
-<div class="head">
-<div class="t">
-<span class="eyebrow" data-i18n="moments.eyebrow">{{t:moments.eyebrow}}</span>
-<h2 data-i18n="moments.title">{{t:moments.title}}</h2>
-<p class="sample" data-i18n="moments.sample">{{t:moments.sample}}</p>
+<div class="hd rv"><span class="eyebrow" data-i18n="nav.ai">{{t:nav.ai}}</span><h2 data-i18n="ai.title">{{t:ai.title}}</h2><p class="sub" data-i18n="ai.text">{{t:ai.text}}</p></div>
+<div class="q3 rv">
+<article>
+<div class="ch">
+<div class="ch-who"><svg aria-hidden="true" class="face"><use href="#sofia-mark"></use></svg><b>SofIA</b></div>
+<p class="bu"><span data-i18n="c1.1">{{t:c1.1}}</span></p>
+<p class="bs"><span data-i18n="c1.2">{{t:c1.2}}</span></p>
+<p class="bu"><span data-i18n="c1.3">{{t:c1.3}}</span></p>
+<p class="bs"><span data-i18n="c1.4">{{t:c1.4}}</span></p>
+<div aria-hidden="true" class="gl cm"><span data-i18n="chat.write">{{t:chat.write}}</span><i><svg aria-hidden="true" class="ico"><use href="#i-up"></use></svg></i></div>
 </div>
-<div class="ctrl" data-for="car-moments">
-<button aria-label="{{a:carousel.prev}}" data-dir="-1" data-i18n-aria="carousel.prev" type="button"><svg aria-hidden="true" class="ico"><use href="#i-left"></use></svg></button>
-<button aria-label="{{a:carousel.next}}" data-dir="1" data-i18n-aria="carousel.next" type="button"><svg aria-hidden="true" class="ico"><use href="#i-right"></use></svg></button>
+<div class="ai-t"><h3 data-i18n="ai.s1.title">{{t:ai.s1.title}}</h3><p data-i18n="ai.s1.text">{{t:ai.s1.text}}</p></div>
+</article>
+<article>
+<div class="ch">
+<div class="ch-who"><svg aria-hidden="true" class="face"><use href="#sofia-mark"></use></svg><b>SofIA</b></div>
+<p class="bu note"><svg aria-hidden="true" class="ico"><use href="#i-mic"></use></svg><span aria-hidden="true" class="bars small"><i style="height:30%"></i><i style="height:55%"></i><i style="height:80%"></i><i style="height:45%"></i><i style="height:95%"></i><i style="height:60%"></i><i style="height:35%"></i><i style="height:75%"></i><i style="height:50%"></i><i style="height:90%"></i><i style="height:40%"></i><i style="height:65%"></i><i style="height:85%"></i><i style="height:30%"></i><i style="height:70%"></i><i style="height:50%"></i><i style="height:95%"></i><i style="height:45%"></i><i style="height:60%"></i><i style="height:80%"></i><i style="height:35%"></i><i style="height:55%"></i><i style="height:75%"></i><i style="height:40%"></i><i style="height:88%"></i><i style="height:52%"></i><i style="height:34%"></i><i style="height:68%"></i><i style="height:92%"></i><i style="height:46%"></i><i style="height:62%"></i><i style="height:38%"></i></span><span>1:42</span></p>
+<p class="bs"><small data-i18n="entry.voice.transcript">{{t:entry.voice.transcript}}</small><span class="e" data-i18n="entry.voice.text">{{t:entry.voice.text}}</span></p>
+<p class="bu"><span data-i18n="c2.q">{{t:c2.q}}</span></p>
+<p class="bs"><span data-i18n="c2.a">{{t:c2.a}}</span></p>
+<div aria-hidden="true" class="gl cm"><span data-i18n="chat.write">{{t:chat.write}}</span><i><svg aria-hidden="true" class="ico"><use href="#i-up"></use></svg></i></div>
 </div>
+<div class="ai-t"><h3 data-i18n="ai.s2.title">{{t:ai.s2.title}}</h3><p data-i18n="ai.s2.text">{{t:ai.s2.text}}</p></div>
+</article>
+<article>
+<div class="ch">
+<div class="ch-who"><svg aria-hidden="true" class="face"><use href="#sofia-mark"></use></svg><b>SofIA</b></div>
+<p class="bu"><span data-i18n="c3.1">{{t:c3.1}}</span></p>
+<p class="bs"><span data-i18n="c3.2">{{t:c3.2}}</span></p>
+<p class="bu"><span data-i18n="c3.3">{{t:c3.3}}</span></p>
+<p class="bs"><span data-i18n="c3.4">{{t:c3.4}}</span></p>
+<div aria-hidden="true" class="gl cm"><span data-i18n="chat.write">{{t:chat.write}}</span><i><svg aria-hidden="true" class="ico"><use href="#i-up"></use></svg></i></div>
 </div>
-<div class="carousel">
-<div aria-label="{{a:moments.sample}}" aria-roledescription="carrusel" class="track" data-i18n-aria="moments.sample" id="car-moments" role="region" tabindex="0">
-<div class="moment"><figure class="shot"><img alt="" data-card="m1" decoding="async" loading="lazy" src="{{card:m1.webp}}"><figcaption class="sr-only"><span data-i18n="m1.who">{{t:m1.who}}</span>. <span data-i18n="m1.when">{{t:m1.when}}</span>. <span data-i18n="m1.title">{{t:m1.title}}</span>. <span data-i18n="m1.text">{{t:m1.text}}</span></figcaption></figure><span class="chip"><svg aria-hidden="true" class="ico"><use href="#i-world"></use></svg><span data-i18n="aud.3.chip">{{t:aud.3.chip}}</span></span></div>
-<div class="moment b"><figure class="shot"><img alt="" data-card="m2" decoding="async" loading="lazy" src="{{card:m2.webp}}"><figcaption class="sr-only"><span data-i18n="m2.who">{{t:m2.who}}</span>. <span data-i18n="m2.when">{{t:m2.when}}</span>. <span data-i18n="m2.text">{{t:m2.text}}</span></figcaption></figure><span class="chip"><svg aria-hidden="true" class="ico"><use href="#i-mask"></use></svg><span data-i18n="m2.chip">{{t:m2.chip}}</span></span></div>
-<div class="moment c"><figure class="shot"><img alt="" data-card="m3" decoding="async" loading="lazy" src="{{card:m3.webp}}"><figcaption class="sr-only"><span data-i18n="m3.who">{{t:m3.who}}</span>. <span data-i18n="m3.date">{{t:m3.date}}</span>. <span data-i18n="m3.text">{{t:m3.text}}</span></figcaption></figure><span class="chip"><svg aria-hidden="true" class="ico"><use href="#i-users"></use></svg><span data-i18n="aud.2.chip">{{t:aud.2.chip}}</span></span></div>
-<div class="moment"><figure class="shot"><img alt="" data-card="m4" decoding="async" loading="lazy" src="{{card:m4.webp}}"><figcaption class="sr-only"><span data-i18n="m4.who">{{t:m4.who}}</span>. <span data-i18n="m4.when">{{t:m4.when}}</span>. <span data-i18n="m4.title">{{t:m4.title}}</span>. <span data-i18n="m4.text">{{t:m4.text}}</span> <span data-i18n="m4.tags">{{t:m4.tags}}</span></figcaption></figure><span class="chip"><svg aria-hidden="true" class="ico"><use href="#i-world"></use></svg><span data-i18n="aud.3.chip">{{t:aud.3.chip}}</span></span></div>
-<div class="moment b"><figure class="shot"><img alt="" data-card="m5" decoding="async" loading="lazy" src="{{card:m5.webp}}"><figcaption class="sr-only"><span data-i18n="m5.who">{{t:m5.who}}</span>. <span data-i18n="m5.date">{{t:m5.date}}</span>. <span data-i18n="m5.text">{{t:m5.text}}</span></figcaption></figure><span class="chip"><svg aria-hidden="true" class="ico"><use href="#i-users"></use></svg><span data-i18n="aud.2.chip">{{t:aud.2.chip}}</span></span></div>
+<div class="ai-t"><h3 data-i18n="ai.s3.title">{{t:ai.s3.title}}</h3><p data-i18n="ai.s3.text">{{t:ai.s3.text}}</p></div>
+</article>
 </div>
-<div class="dots" data-for="car-moments"></div>
-</div>
+<p class="sample" data-i18n="chat.sample">{{t:chat.sample}}</p>
 </div>
 </section>
-<section class="section" id="ai" data-was="ia" style="padding-top:0">
+
+<section class="pn lt" id="wellbeing">
 <div class="wrap">
-<div class="ai">
-<div class="head"><div class="t">
-<span class="eyebrow" data-i18n="ai.eyebrow">{{t:ai.eyebrow}}</span>
-<h2 data-i18n="ai.title">{{t:ai.title}}</h2>
-<p data-i18n="ai.text">{{t:ai.text}}</p>
-</div></div>
-<div class="ai-steps">
-<div class="ai-step"><span class="k" data-i18n="ai.s1.k">{{t:ai.s1.k}}</span><h3 data-i18n="ai.s1.title">{{t:ai.s1.title}}</h3><p data-i18n="ai.s1.text">{{t:ai.s1.text}}</p><div class="chips"><span data-i18n="ai.s1.c1">{{t:ai.s1.c1}}</span><span data-i18n="ai.s1.c2">{{t:ai.s1.c2}}</span><span data-i18n="ai.s1.c3">{{t:ai.s1.c3}}</span></div></div>
-<div class="ai-step"><span class="k" data-i18n="ai.s2.k">{{t:ai.s2.k}}</span><h3 data-i18n="ai.s2.title">{{t:ai.s2.title}}</h3><p data-i18n="ai.s2.text">{{t:ai.s2.text}}</p><div class="chips"><span data-i18n="ai.s2.c1">{{t:ai.s2.c1}}</span><span data-i18n="ai.s2.c2">{{t:ai.s2.c2}}</span><span data-i18n="ai.s2.c3">{{t:ai.s2.c3}}</span></div></div>
-<div class="ai-step"><span class="k" data-i18n="ai.s3.k">{{t:ai.s3.k}}</span><h3 data-i18n="ai.s3.title">{{t:ai.s3.title}}</h3><p data-i18n="ai.s3.text">{{t:ai.s3.text}}</p><div class="chips"><span data-i18n="ai.s3.c1">{{t:ai.s3.c1}}</span><span data-i18n="ai.s3.c2">{{t:ai.s3.c2}}</span><span data-i18n="ai.s3.c3">{{t:ai.s3.c3}}</span></div></div>
-</div>
+<div class="hd rv"><span class="eyebrow" data-i18n="well.eyebrow">{{t:well.eyebrow}}</span><h2 data-i18n="well.title">{{t:well.title}}</h2><p class="sub" data-i18n="well.text">{{t:well.text}}</p></div>
+<div class="bn">
+<article class="bt s4 rv"><h3 class="big" data-i18n="p5.title">{{t:p5.title}}</h3><p><span data-i18n="p5.text">{{t:p5.text}}</span> <span data-i18n="well.check">{{t:well.check}}</span></p>
+<svg aria-hidden="true" class="mood-line" viewBox="0 12 640 126"><defs><linearGradient id="ml" x1="0" x2="1"><stop offset="0" stop-color="#3B7BFF"/><stop offset="1" stop-color="#8E6BFF"/></linearGradient></defs><path d="M8 128C70 118 96 60 150 72S232 132 290 110S380 36 436 46S530 96 580 62S620 30 632 26" fill="none" stroke="url(#ml)" stroke-width="7" stroke-linecap="round" stroke-dasharray="800"/><circle cx="290" cy="110" r="8" fill="#3B7BFF"/><circle class="pu" cx="436" cy="46" r="20" fill="#F2A93B" opacity=".28"/><circle cx="436" cy="46" r="10" fill="#F2A93B"/></svg></article>
+<article class="bt s2 brand-bg rv"><h3 class="big" data-i18n="p6.title">{{t:p6.title}}</h3><p class="six" data-i18n="week.of">{{t:week.of}}</p><div aria-hidden="true" class="week"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="now"></i></div><p data-i18n="p6.b1">{{t:p6.b1}}</p></article>
+<article class="bt s2 sky-bg rv"><h3 data-i18n="goals.title">{{t:goals.title}}</h3><p data-i18n="goals.text">{{t:goals.text}}</p><div class="goals"><span><i class="ring" style="--p:86"><svg aria-hidden="true" class="ico"><use href="#i-flame"></use></svg></i><span data-i18n="goals.streak">{{t:goals.streak}}</span></span><span><i class="ring" style="--p:70"><svg aria-hidden="true" class="ico"><use href="#i-clock"></use></svg></i><span data-i18n="goals.minutes">{{t:goals.minutes}}</span></span><span><i class="ring" style="--p:67"><svg aria-hidden="true" class="ico"><use href="#i-book"></use></svg></i><span data-i18n="goals.entries">{{t:goals.entries}}</span></span></div></article>
+<article class="bt s2 night rv"><h3 data-i18n="repeat.title">{{t:repeat.title}}</h3><p data-i18n="repeat.text">{{t:repeat.text}}</p><div class="topics"><span data-i18n="repeat.t1">{{t:repeat.t1}}</span><span data-i18n="repeat.t2">{{t:repeat.t2}}</span><span data-i18n="repeat.t3">{{t:repeat.t3}}</span><span data-i18n="repeat.t4">{{t:repeat.t4}}</span></div></article>
+<article class="bt s2 lilac-bg rv"><h3 data-i18n="check.title">{{t:check.title}}</h3><p data-i18n="check.text">{{t:check.text}}</p><div class="ask"><b data-i18n="check.ask">{{t:check.ask}}</b><div aria-hidden="true" class="scale"><i></i><i></i><i></i><i></i><i></i></div><div class="moods"><span data-i18n="entry.memory.m1">{{t:entry.memory.m1}}</span><span data-i18n="entry.memory.m2">{{t:entry.memory.m2}}</span><span data-i18n="entry.memory.m3">{{t:entry.memory.m3}}</span></div></div></article>
+<article class="bt s2 rv"><span class="ib"><svg aria-hidden="true" class="ico"><use href="#i-lock"></use></svg></span><h3 data-i18n="privacy.lockTitle">{{t:privacy.lockTitle}}</h3><p data-i18n="well.lockText">{{t:well.lockText}}</p></article>
+<article class="bt s2 rv"><span class="ib"><svg aria-hidden="true" class="ico"><use href="#i-download"></use></svg></span><h3 data-i18n="privacy.exportTitle">{{t:privacy.exportTitle}}</h3><p data-i18n="privacy.exportText">{{t:privacy.exportText}}</p></article>
+<article class="bt s2 rv"><span class="ib"><svg aria-hidden="true" class="ico"><use href="#i-trash"></use></svg></span><h3 data-i18n="privacy.deleteTitle">{{t:privacy.deleteTitle}}</h3><p data-i18n="privacy.deleteText">{{t:privacy.deleteText}}</p></article>
 </div>
 </div>
 </section>
-<section aria-labelledby="cta-title" class="wrap">
-<div class="cta">
-<svg aria-hidden="true" class="star-deco" viewbox="0 0 24 24"><use href="#i-star"></use></svg>
-<div>
-<h2 data-i18n="cta.title" id="cta-title">{{t:cta.title}}</h2>
-<p data-i18n="cta.health">{{t:cta.health}}</p>
-</div>
+
+<section aria-labelledby="cta-title" class="pn ob">
+<div aria-hidden="true" class="cta-sky"><span class="rings c"><i></i><i></i></span><svg aria-hidden="true" class="sp" style="left:18%;top:22%;width:22px;color:#fff" viewBox="0 0 24 24"><use href="#i-star"></use></svg><svg aria-hidden="true" class="sp" style="right:20%;top:60%;width:16px;color:#fff;animation-delay:-2.4s" viewBox="0 0 24 24"><use href="#i-star"></use></svg><svg aria-hidden="true" class="sp" style="right:27%;top:18%;width:12px;color:#FFB3D1;animation-delay:-3.6s" viewBox="0 0 24 24"><use href="#i-star"></use></svg></div>
+<div class="wrap cta-in">
+<svg aria-hidden="true" class="app-mark"><use href="#sofia-mark"></use></svg>
+<h2 data-i18n="hero.title" id="cta-title">{{t:hero.title}}</h2>
 <div class="stores">
 <span aria-disabled="true" class="store"><svg aria-hidden="true" class="ico"><use href="#i-apple"></use></svg><span><small data-i18n="store.soon">{{t:store.soon}}</small><b>App Store</b></span></span>
 <span aria-disabled="true" class="store"><svg aria-hidden="true" class="ico"><use href="#i-play"></use></svg><span><small data-i18n="store.soon">{{t:store.soon}}</small><b>Google Play</b></span></span>
 </div>
+<p data-i18n="cta.health">{{t:cta.health}}</p>
 </div>
 </section>
