@@ -111,6 +111,22 @@ class BuildTest(unittest.TestCase):
             self.assertEqual(sorted(used - set(d)), [], f"{name}: missing keys")
             self.assertEqual(sorted(set(d) - used), [], f"{name}: keys no template uses")
 
+    # 1c. what the check of the live site looks for is in the site this repository builds
+    def test_check_live_asks_for_what_is_built(self):
+        script = (build.ROOT / "tools" / "check_live.sh").read_text(encoding="utf-8")
+        checks = re.findall(r"^check (\S+) +(\d+)(?: +'([^']*)')?", script, re.M)
+        self.assertGreater(len(checks), 30)
+        for url, status, text in checks:
+            path = url.split("?")[0].strip("/")
+            page = next((f for f in (self.out / path, self.out / f"{path}.html", self.out / path / "index.html") if f.is_file()), None)
+            if status == "404":
+                self.assertIsNone(page, url)
+                page = self.out / "404.html"
+            elif status == "200":
+                self.assertIsNotNone(page, url)
+            if text:
+                self.assertIn(text, page.read_text(encoding="utf-8"), url)
+
     # 1b. every photo of an example entry says where it comes from, and the originals are not published
     def test_example_photos_have_an_origin(self):
         cards = json.loads((SRC / "data" / "cards.json").read_text(encoding="utf-8"))["cards"]
