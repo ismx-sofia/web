@@ -1,6 +1,6 @@
 {
  "_doc": "Registry of the published versions of the legal documents (plan 261022-documentos-legales). One entry per version: `id` is the document in user_legal_document_type, `web` its URL slug, `version` YYMMDD of its effective date in Europe/Madrid, `material` → requires_acceptance, `changes` the «what changes» per i18n file (none on a first version), `files` the frozen bytes per web language with their sha256 and, for the versions published before /documents, the old URL they keep serving (`legacy`). A frozen file never changes: the build refuses one whose bytes no longer match. `serial` grows with every change of what the manifest says (core refuses a lower one, or the same one with other bytes). A document may list `withdrawn` versions (out of `versions`); a version that comes before others already published lists in theirs `includes`. `removed` lists the documents taken out of the history on purpose, deleted from core in the same window by its script (plan 261123 D18: the permission for Explorar became part of «Acompañar la cuenta de un menor»): signing does not ask them to stay. `reset` is the serial at which the history restarted (Israel, 04-11-2026, before launch: one version per document, the previous ones and their acceptances deleted): against a published manifest of a lower serial, signing it does not ask the old versions to stay.",
- "serial": 30,
+ "serial": 31,
  "documents": [
   {
    "id": "terms",
@@ -148,9 +148,9 @@
      }
     },
     {
-     "version": 270201,
-     "effective": "2027-02-01T20:00:00+01:00",
-     "material": true,
+     "version": 270101,
+     "effective": "2027-01-01T00:30:00+01:00",
+     "material": false,
      "changes": {
       "es": "Se actualiza la escala de medidas: con 5, 7 y 9 puntos la cuenta queda oculta 7, 30 y 90 días (antes, con 6 puntos, hasta 180 días), y los puntos cuentan durante 365 días sin infracciones nuevas (antes, 180). Se incluyen las ideas para SofIA: se revisan antes de publicarse, y una idea retirada suma 1 punto y deja 90 días sin proponer otra. Se aclara que la foto de cabecera solo se revisa si alguien la reporta. El resto son aclaraciones.",
       "en": "The scale of measures is updated: at 5, 7 and 9 points the account is hidden for 7, 30 and 90 days (before, at 6 points, for up to 180 days), and points count until 365 days pass without a new violation (before, 180). Ideas for SofIA are included: they are reviewed before being published, and a removed idea adds 1 point and leaves 90 days without proposing another. We clarify that the header photo is only reviewed if someone reports it. The rest are clarifications.",
@@ -163,11 +163,14 @@
      },
      "files": {
       "es": {
-       "path": "terms/270201.html",
-       "sha256": "c6635ba43c52f2e3cb90e75568cac1051470a2e6705a61ff70b31b2e9f20d95d"
+       "path": "terms/270101.html",
+       "sha256": "3a80a848d2f58177c6f5111190a98e17d1a3dcceeee6c1666a7b8e4267b49692"
       }
      }
     }
+   ],
+   "withdrawn": [
+    270201
    ]
   },
   {
