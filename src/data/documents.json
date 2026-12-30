@@ -1,6 +1,6 @@
 {
  "_doc": "Registry of the published versions of the legal documents (plan 261022-documentos-legales). One entry per version: `id` is the document in user_legal_document_type, `web` its URL slug, `version` YYMMDD of its effective date in Europe/Madrid, `material` → requires_acceptance, `changes` the «what changes» per i18n file (none on a first version), `files` the frozen bytes per web language with their sha256 and, for the versions published before /documents, the old URL they keep serving (`legacy`). A frozen file never changes: the build refuses one whose bytes no longer match. `serial` grows with every change of what the manifest says (core refuses a lower one, or the same one with other bytes). A document may list `withdrawn` versions (out of `versions`); a version that comes before others already published lists in theirs `includes`. `removed` lists the documents taken out of the history on purpose, deleted from core in the same window by its script (plan 261123 D18: the permission for Explorar became part of «Acompañar la cuenta de un menor»): signing does not ask them to stay. `reset` is the serial at which the history restarted (Israel, 04-11-2026, before launch: one version per document, the previous ones and their acceptances deleted): against a published manifest of a lower serial, signing it does not ask the old versions to stay.",
- "serial": 26,
+ "serial": 27,
  "documents": [
   {
    "id": "terms",
@@ -333,6 +333,27 @@
       "es": {
        "path": "privacy/261231.html",
        "sha256": "d4cd03d249558193f788698fcbba35282a90d4c4bc0b3fe3c81718c5e432fde2"
+      }
+     }
+    },
+    {
+     "version": 270101,
+     "effective": "2027-01-01T00:00:00+01:00",
+     "material": false,
+     "changes": {
+      "es": "Se aclara que, en una herramienta de inteligencia artificial, el modelo temporal de OpenAI recibe lo que le das para que responda, sea texto o fotos.",
+      "en": "It clarifies that, in an artificial intelligence tool, the temporary OpenAI model receives what you give it to answer, whether text or photos.",
+      "ca": "S’aclareix que, en una eina d’intel·ligència artificial, el model temporal d’OpenAI rep el que li dones perquè respongui, sigui text o fotos.",
+      "fr": "Il est précisé que, dans un outil d’intelligence artificielle, le modèle temporaire d’OpenAI reçoit ce que tu lui donnes pour qu’il réponde, texte ou photos.",
+      "pt-BR": "Esclarece-se que, em uma ferramenta de inteligência artificial, o modelo temporário da OpenAI recebe o que você dá a ele para que responda, seja texto ou fotos.",
+      "pt-PT": "Esclarece-se que, numa ferramenta de inteligência artificial, o modelo temporário da OpenAI recebe o que lhe dás para que responda, seja texto ou fotos.",
+      "de": "Klargestellt ist, dass in einem Werkzeug mit künstlicher Intelligenz das vorübergehende Modell von OpenAI erhält, was du ihm zum Antworten gibst, ob Text oder Fotos.",
+      "it": "Si chiarisce che, in uno strumento di intelligenza artificiale, il modello temporaneo di OpenAI riceve ciò che gli dai perché risponda, testo o foto."
+     },
+     "files": {
+      "es": {
+       "path": "privacy/270101.html",
+       "sha256": "e4a9718ca3c21e7d2100ac3c9c51a53a40cd694e7768b6b8704fc61410c0716f"
       }
      }
     }
@@ -765,6 +786,27 @@
       "es": {
        "path": "ai/261231.html",
        "sha256": "0ed193176203325396ebc3b5cac570df7479284a24f8dafa5328541481d0b1c7"
+      }
+     }
+    },
+    {
+     "version": 270101,
+     "effective": "2027-01-01T00:00:00+01:00",
+     "material": false,
+     "changes": {
+      "es": "Se dice para qué están las herramientas, sin describirlas una a una, y que el modelo temporal de OpenAI recibe lo que das a la herramienta que usas, sea texto o fotos.",
+      "en": "It states what the tools are for, without describing them one by one, and that the temporary OpenAI model receives what you give the tool you use, whether text or photos.",
+      "ca": "Es diu per a què serveixen les eines, sense descriure-les una per una, i que el model temporal d’OpenAI rep el que dones a l’eina que fas servir, sigui text o fotos.",
+      "fr": "Il est indiqué à quoi servent les outils, sans les décrire un à un, et que le modèle temporaire d’OpenAI reçoit ce que tu donnes à l’outil que tu utilises, texte ou photos.",
+      "pt-BR": "Indica-se para que servem as ferramentas, sem descrevê-las uma a uma, e que o modelo temporário da OpenAI recebe o que você dá à ferramenta que usa, seja texto ou fotos.",
+      "pt-PT": "Indica-se para que servem as ferramentas, sem as descrever uma a uma, e que o modelo temporário da OpenAI recebe o que dás à ferramenta que usas, seja texto ou fotos.",
+      "de": "Beschrieben ist, wozu die Werkzeuge da sind, ohne sie einzeln zu beschreiben, und dass das vorübergehende Modell von OpenAI erhält, was du dem Werkzeug gibst, das du nutzt, ob Text oder Fotos.",
+      "it": "Si indica a cosa servono gli strumenti, senza descriverli uno per uno, e che il modello temporaneo di OpenAI riceve ciò che dai allo strumento che usi, testo o foto."
+     },
+     "files": {
+      "es": {
+       "path": "ai/270101.html",
+       "sha256": "faaa535423118bfe3af1c1e9dc8b9fb311da68603e12273d0e96fad8bb65458b"
       }
      }
     }
