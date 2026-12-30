@@ -1,6 +1,6 @@
 {
  "_doc": "Registry of the published versions of the legal documents (plan 261022-documentos-legales). One entry per version: `id` is the document in user_legal_document_type, `web` its URL slug, `version` YYMMDD of its effective date in Europe/Madrid, `material` → requires_acceptance, `changes` the «what changes» per i18n file (none on a first version), `files` the frozen bytes per web language with their sha256 and, for the versions published before /documents, the old URL they keep serving (`legacy`). A frozen file never changes: the build refuses one whose bytes no longer match. `serial` grows with every change of what the manifest says (core refuses a lower one, or the same one with other bytes). A document may list `withdrawn` versions (out of `versions`); a version that comes before others already published lists in theirs `includes`. `removed` lists the documents taken out of the history on purpose, deleted from core in the same window by its script (plan 261123 D18: the permission for Explorar became part of «Acompañar la cuenta de un menor»): signing does not ask them to stay. `reset` is the serial at which the history restarted (Israel, 04-11-2026, before launch: one version per document, the previous ones and their acceptances deleted): against a published manifest of a lower serial, signing it does not ask the old versions to stay.",
- "serial": 27,
+ "serial": 28,
  "documents": [
   {
    "id": "terms",
@@ -123,6 +123,27 @@
       "es": {
        "path": "terms/261214.html",
        "sha256": "4ea705333bc0f0b2810314528e46b4f6b0e4dc6de03a944345e59a405fe81041"
+      }
+     }
+    },
+    {
+     "version": 261231,
+     "effective": "2026-12-31T20:00:00+01:00",
+     "material": false,
+     "changes": {
+      "es": "Se corrige cómo funciona la inteligencia artificial: de forma temporal, OpenAI genera por cuenta de SofIA las respuestas que le pides, y si vinculas otro proveedor, genera las que admite con sus condiciones. Se mantiene que tu contenido no se usa para entrenar modelos de SofIA ni de OpenAI cuando trabaja por cuenta nuestra. El detalle ya estaba en el Consentimiento de IA y en la Política de privacidad.",
+      "en": "How the AI works is corrected: temporarily, OpenAI generates on SofIA's behalf the answers you ask for, and if you link another provider, it generates the ones it supports under its own terms. Your content is still not used to train SofIA's models, nor OpenAI's when it works on our behalf. The details were already in the AI Consent and the Privacy Policy.",
+      "ca": "Es corregeix com funciona la intel·ligència artificial: de manera temporal, OpenAI genera per compte de SofIA les respostes que li demanes, i si vincules un altre proveïdor, genera les que admet amb les seves condicions. Es manté que el teu contingut no es fa servir per entrenar models de SofIA ni d'OpenAI quan treballa per compte nostre. El detall ja era al Consentiment d'IA i a la Política de privacitat.",
+      "fr": "Le fonctionnement de l'intelligence artificielle est corrigé : de façon temporaire, OpenAI génère pour le compte de SofIA les réponses que tu demandes et, si tu associes un autre fournisseur, il génère celles qu'il prend en charge selon ses propres conditions. Ton contenu ne sert toujours pas à entraîner les modèles de SofIA, ni ceux d'OpenAI lorsqu'il travaille pour notre compte. Le détail figurait déjà dans le Consentement à l'IA et la Politique de confidentialité.",
+      "pt-BR": "Corrige-se como funciona a inteligência artificial: de forma temporária, a OpenAI gera por conta da SofIA as respostas que você pede e, se você vincular outro provedor, ele gera as que admite, com as condições dele. Seu conteúdo continua sem ser usado para treinar modelos da SofIA nem da OpenAI quando trabalha por nossa conta. Os detalhes já estavam no Consentimento de IA e na Política de privacidade.",
+      "pt-PT": "Corrige-se como funciona a inteligência artificial: de forma temporária, a OpenAI gera por conta da SofIA as respostas que pedes e, se associares outro fornecedor, este gera as que admite, com as suas condições. O teu conteúdo continua a não ser usado para treinar modelos da SofIA nem da OpenAI quando trabalha por nossa conta. Os detalhes já estavam no Consentimento de IA e na Política de privacidade.",
+      "de": "Korrigiert wird, wie die KI funktioniert: Vorübergehend erzeugt OpenAI im Auftrag von SofIA die Antworten, um die du bittest, und wenn du einen anderen Anbieter verknüpfst, erzeugt er die von ihm unterstützten zu seinen eigenen Bedingungen. Deine Inhalte werden weiterhin nicht zum Training von Modellen von SofIA verwendet, auch nicht von OpenAI, wenn es in unserem Auftrag arbeitet. Die Einzelheiten standen bereits in der KI-Einwilligung und in der Datenschutzerklärung.",
+      "it": "Si corregge come funziona l'intelligenza artificiale: in via temporanea, OpenAI genera per conto di SofIA le risposte che chiedi e, se colleghi un altro fornitore, questo genera quelle che supporta, alle sue condizioni. I tuoi contenuti continuano a non essere usati per addestrare i modelli di SofIA, né quelli di OpenAI quando lavora per nostro conto. I dettagli erano già nel Consenso all'IA e nell'Informativa sulla privacy."
+     },
+     "files": {
+      "es": {
+       "path": "terms/261231.html",
+       "sha256": "ae8dc5769754975b964f8b275f87be0b7f71f56512231b08c9eea6eb66951191"
       }
      }
     }
