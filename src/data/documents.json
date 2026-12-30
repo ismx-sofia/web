@@ -1,6 +1,6 @@
 {
  "_doc": "Registry of the published versions of the legal documents (plan 261022-documentos-legales). One entry per version: `id` is the document in user_legal_document_type, `web` its URL slug, `version` YYMMDD of its effective date in Europe/Madrid, `material` → requires_acceptance, `changes` the «what changes» per i18n file (none on a first version), `files` the frozen bytes per web language with their sha256 and, for the versions published before /documents, the old URL they keep serving (`legacy`). A frozen file never changes: the build refuses one whose bytes no longer match. `serial` grows with every change of what the manifest says (core refuses a lower one, or the same one with other bytes). A document may list `withdrawn` versions (out of `versions`); a version that comes before others already published lists in theirs `includes`. `removed` lists the documents taken out of the history on purpose, deleted from core in the same window by its script (plan 261123 D18: the permission for Explorar became part of «Acompañar la cuenta de un menor»): signing does not ask them to stay. `reset` is the serial at which the history restarted (Israel, 04-11-2026, before launch: one version per document, the previous ones and their acceptances deleted): against a published manifest of a lower serial, signing it does not ask the old versions to stay.",
- "serial": 28,
+ "serial": 29,
  "documents": [
   {
    "id": "terms",
@@ -144,6 +144,27 @@
       "es": {
        "path": "terms/261231.html",
        "sha256": "ae8dc5769754975b964f8b275f87be0b7f71f56512231b08c9eea6eb66951191"
+      }
+     }
+    },
+    {
+     "version": 270201,
+     "effective": "2027-02-01T20:00:00+01:00",
+     "material": true,
+     "changes": {
+      "es": "Se actualiza la escala de medidas: con 5, 7 y 9 puntos la cuenta queda oculta 7, 30 y 90 días (antes, con 6 puntos, hasta 180 días), y los puntos cuentan durante 365 días sin infracciones nuevas (antes, 180). Se incluyen las ideas para SofIA: se revisan antes de publicarse, y una idea retirada suma 1 punto y deja 90 días sin proponer otra. Se aclara que la foto de cabecera solo se revisa si alguien la reporta. El resto son aclaraciones.",
+      "en": "The scale of measures is updated: at 5, 7 and 9 points the account is hidden for 7, 30 and 90 days (before, at 6 points, for up to 180 days), and points count until 365 days pass without a new violation (before, 180). Ideas for SofIA are included: they are reviewed before being published, and a removed idea adds 1 point and leaves 90 days without proposing another. We clarify that the header photo is only reviewed if someone reports it. The rest are clarifications.",
+      "ca": "S'actualitza l'escala de mesures: amb 5, 7 i 9 punts el compte queda ocult 7, 30 i 90 dies (abans, amb 6 punts, fins a 180 dies), i els punts compten fins que passen 365 dies sense infraccions noves (abans, 180). S'inclouen les idees per a SofIA: es revisen abans de publicar-se, i una idea retirada suma 1 punt i deixa 90 dies sense proposar-ne cap altra. S'aclareix que la foto de capçalera només es revisa si algú la denuncia. La resta són aclariments.",
+      "fr": "L'échelle des mesures est mise à jour : à 5, 7 et 9 points, le compte est masqué pendant 7, 30 et 90 jours (auparavant, à 6 points, jusqu'à 180 jours), et les points comptent jusqu'à ce que 365 jours passent sans nouvelle infraction (auparavant, 180). Les idées pour SofIA sont incluses : elles sont examinées avant d'être publiées, et une idée retirée compte 1 point et empêche d'en proposer une autre pendant 90 jours. Il est précisé que la photo d'en-tête n'est examinée que si quelqu'un la signale. Le reste, ce sont des précisions.",
+      "pt-BR": "A escala de medidas é atualizada: com 5, 7 e 9 pontos a conta fica oculta por 7, 30 e 90 dias (antes, com 6 pontos, por até 180 dias), e os pontos contam até passarem 365 dias sem novas infrações (antes, 180). As ideias para o SofIA são incluídas: são revisadas antes de serem publicadas, e uma ideia retirada soma 1 ponto e deixa 90 dias sem propor outra. Esclarecemos que a foto de capa só é revisada se alguém a denunciar. O restante são esclarecimentos.",
+      "pt-PT": "A escala de medidas é atualizada: com 5, 7 e 9 pontos a conta fica oculta durante 7, 30 e 90 dias (antes, com 6 pontos, até 180 dias), e os pontos contam até passarem 365 dias sem novas infrações (antes, 180). As ideias para o SofIA são incluídas: são revistas antes de serem publicadas, e uma ideia retirada soma 1 ponto e deixa 90 dias sem propor outra. Esclarecemos que a fotografia de capa só é revista se alguém a denunciar. O resto são esclarecimentos.",
+      "de": "Die Stufen der Maßnahmen werden aktualisiert: Bei 5, 7 und 9 Punkten wird das Konto 7, 30 und 90 Tage lang verborgen (bisher bei 6 Punkten bis zu 180 Tage), und Punkte zählen, bis 365 Tage ohne neuen Verstoß vergangen sind (bisher 180). Ideen für SofIA sind aufgenommen: Sie werden vor der Veröffentlichung geprüft; eine entfernte Idee zählt 1 Punkt, und 90 Tage lang kann keine weitere vorgeschlagen werden. Wir stellen klar, dass das Titelbild nur geprüft wird, wenn es jemand meldet. Der Rest sind Klarstellungen.",
+      "it": "La scala delle misure è aggiornata: con 5, 7 e 9 punti l'account resta nascosto per 7, 30 e 90 giorni (prima, con 6 punti, fino a 180 giorni), e i punti contano finché non passano 365 giorni senza nuove violazioni (prima, 180). Sono incluse le idee per SofIA: vengono esaminate prima della pubblicazione, e un'idea rimossa vale 1 punto e lascia 90 giorni senza poterne proporre un'altra. Si chiarisce che la foto di copertina viene esaminata solo se qualcuno la segnala. Il resto sono chiarimenti."
+     },
+     "files": {
+      "es": {
+       "path": "terms/270201.html",
+       "sha256": "c6635ba43c52f2e3cb90e75568cac1051470a2e6705a61ff70b31b2e9f20d95d"
       }
      }
     }
@@ -1325,6 +1346,51 @@
        "sha256": "c1dd67602051b6b77602df2db9e614d0c4183678641fc5f6f0ba25f693832dcd"
       }
      }
+    },
+    {
+     "version": 270201,
+     "effective": "2027-02-01T20:00:00+01:00",
+     "material": false,
+     "changes": {
+      "es": "Se actualiza la cuota de inteligencia artificial de cada plan. En Starter, Plus, Pro y Max pasa a 24.000, 60.000, 150.000 y 360.000 tokens cada 4 horas, y a 72.000, 420.000, 1.050.000 y 2.520.000 cada 7 días: sube la de 4 horas y baja la de 7 días, salvo en Max, que sube un poco. Se explica el límite mensual de gasto que comparten las cuentas de un mismo grupo de planes, también las de pago, y qué gasta cuota y qué no.",
+      "en": "The AI allowance of each plan is updated. For Starter, Plus, Pro and Max it becomes 24,000, 60,000, 150,000 and 360,000 tokens every 4 hours, and 72,000, 420,000, 1,050,000 and 2,520,000 every 7 days: the 4-hour one goes up and the 7-day one goes down, except on Max, where it goes up slightly. We explain the monthly spending limit shared by the accounts in the same group of plans, paid ones included, and what does and doesn't use the allowance.",
+      "ca": "S'actualitza la quota d'intel·ligència artificial de cada pla. A Starter, Plus, Pro i Max passa a 24.000, 60.000, 150.000 i 360.000 tokens cada 4 hores, i a 72.000, 420.000, 1.050.000 i 2.520.000 cada 7 dies: puja la de 4 hores i baixa la de 7 dies, excepte a Max, que puja una mica. S'explica el límit mensual de despesa que comparteixen els comptes d'un mateix grup de plans, també els de pagament, i què gasta quota i què no.",
+      "fr": "Le quota d'intelligence artificielle de chaque formule est mis à jour. Pour Starter, Plus, Pro et Max, il passe à 24 000, 60 000, 150 000 et 360 000 tokens toutes les 4 heures, et à 72 000, 420 000, 1 050 000 et 2 520 000 tous les 7 jours : celui de 4 heures augmente et celui de 7 jours diminue, sauf pour Max, où il augmente légèrement. Nous expliquons la limite de dépense mensuelle que partagent les comptes d'un même groupe de formules, y compris payantes, et ce qui consomme ou non le quota.",
+      "pt-BR": "A cota de inteligência artificial de cada plano é atualizada. No Starter, Plus, Pro e Max, passa a 24.000, 60.000, 150.000 e 360.000 tokens a cada 4 horas, e a 72.000, 420.000, 1.050.000 e 2.520.000 a cada 7 dias: a de 4 horas aumenta e a de 7 dias diminui, exceto no Max, em que aumenta um pouco. Explicamos o limite mensal de gasto compartilhado pelas contas de um mesmo grupo de planos, inclusive os pagos, e o que consome ou não a cota.",
+      "pt-PT": "A quota de inteligência artificial de cada plano é atualizada. No Starter, Plus, Pro e Max, passa a 24 000, 60 000, 150 000 e 360 000 tokens a cada 4 horas, e a 72 000, 420 000, 1 050 000 e 2 520 000 a cada 7 dias: a de 4 horas aumenta e a de 7 dias diminui, exceto no Max, em que aumenta um pouco. Explicamos o limite mensal de gasto partilhado pelas contas de um mesmo grupo de planos, incluindo os pagos, e o que gasta ou não a quota.",
+      "de": "Das KI-Kontingent jedes Abos wird aktualisiert. Bei Starter, Plus, Pro und Max beträgt es künftig 24.000, 60.000, 150.000 und 360.000 Tokens alle 4 Stunden sowie 72.000, 420.000, 1.050.000 und 2.520.000 alle 7 Tage: Das 4-Stunden-Kontingent steigt und das 7-Tage-Kontingent sinkt, außer bei Max, wo es leicht steigt. Wir erklären die monatliche Ausgabengrenze, die sich die Konten derselben Abo-Gruppe teilen, auch die kostenpflichtigen, und was das Kontingent belastet und was nicht.",
+      "it": "La quota di intelligenza artificiale di ogni piano è aggiornata. Per Starter, Plus, Pro e Max passa a 24.000, 60.000, 150.000 e 360.000 token ogni 4 ore, e a 72.000, 420.000, 1.050.000 e 2.520.000 ogni 7 giorni: quella di 4 ore aumenta e quella di 7 giorni diminuisce, tranne per Max, dove aumenta leggermente. Si spiega il limite di spesa mensile condiviso dagli account dello stesso gruppo di piani, anche a pagamento, e cosa consuma la quota e cosa no."
+     },
+     "files": {
+      "es": {
+       "path": "subscription/270201.html",
+       "sha256": "1be1052d5671d633d28969e92a90d2d3ba48aca476f813e949815093eebdecbe"
+      },
+      "en": {
+       "path": "subscription/en/270201.html",
+       "sha256": "418dc729a439d77cda64b15372c67967064e35f640a8b15d7ce6803d9c222c1b"
+      },
+      "ca": {
+       "path": "subscription/ca/270201.html",
+       "sha256": "9c3cacb45932c427f4d7681f883099a627119f45a2e33cf359b3dbbf84abaaf3"
+      },
+      "fr": {
+       "path": "subscription/fr/270201.html",
+       "sha256": "9efc9cb7191f4945d0c92344468fc727167721e60576f85067d76d39bf8c96c1"
+      },
+      "pt": {
+       "path": "subscription/pt/270201.html",
+       "sha256": "7a1523d5c3a9ea1feb5c27726997fbda7d47e2641a37dfc5a9f60a950f42f11e"
+      },
+      "de": {
+       "path": "subscription/de/270201.html",
+       "sha256": "0bb10f4936deb09d1dc560adf4f6b4505f6c53a22dd66b55371912fd8ce5d893"
+      },
+      "it": {
+       "path": "subscription/it/270201.html",
+       "sha256": "0e8528c5c40b224c03a226cfb14fe71522f4ec17ecfb514b67408e4c1e3fad99"
+      }
+     }
     }
    ]
   },
@@ -1386,6 +1452,27 @@
       "es": {
        "path": "guidelines/261220.html",
        "sha256": "7df468f8960969a9e3b58387b93b4c778133c84120dc309016648439d5a8899d"
+      }
+     }
+    },
+    {
+     "version": 270201,
+     "effective": "2027-02-01T20:00:00+01:00",
+     "material": false,
+     "changes": {
+      "es": "La escala de puntos y medidas deja de repetirse aquí: está en la sección 6 de los Términos. Se simplifica cómo reportar. Lo que se puede y no se puede publicar no cambia.",
+      "en": "The scale of points and measures is no longer repeated here: it is in section 6 of the Terms. How to report is explained more simply. What can and can't be published doesn't change.",
+      "ca": "L'escala de punts i mesures ja no es repeteix aquí: és a l'apartat 6 dels Termes. Se simplifica com denunciar. El que es pot publicar i el que no, no canvia.",
+      "fr": "L'échelle des points et des mesures n'est plus répétée ici : elle figure à la section 6 des Conditions d'utilisation. La façon de signaler est simplifiée. Ce qui peut ou non être publié ne change pas.",
+      "pt-BR": "A escala de pontos e medidas não é mais repetida aqui: está na seção 6 dos Termos. A forma de denunciar é simplificada. O que pode e o que não pode ser publicado não muda.",
+      "pt-PT": "A escala de pontos e medidas deixa de ser repetida aqui: está na secção 6 dos Termos. A forma de denunciar é simplificada. O que se pode e o que não se pode publicar não muda.",
+      "de": "Die Punkte- und Maßnahmenskala wird hier nicht mehr wiederholt: Sie steht in Abschnitt 6 der Nutzungsbedingungen. Das Melden wird einfacher erklärt. Was veröffentlicht werden darf und was nicht, ändert sich nicht.",
+      "it": "La scala di punti e misure non è più ripetuta qui: si trova nella sezione 6 dei Termini. Si semplifica come segnalare. Ciò che si può e non si può pubblicare non cambia."
+     },
+     "files": {
+      "es": {
+       "path": "guidelines/270201.html",
+       "sha256": "34a52262c546830cba98a1a608df8255db58ad4a15c0c0bf3643fb6156240793"
       }
      }
     }
