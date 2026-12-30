@@ -1,6 +1,6 @@
 {
  "_doc": "Registry of the published versions of the legal documents (plan 261022-documentos-legales). One entry per version: `id` is the document in user_legal_document_type, `web` its URL slug, `version` YYMMDD of its effective date in Europe/Madrid, `material` → requires_acceptance, `changes` the «what changes» per i18n file (none on a first version), `files` the frozen bytes per web language with their sha256 and, for the versions published before /documents, the old URL they keep serving (`legacy`). A frozen file never changes: the build refuses one whose bytes no longer match. `serial` grows with every change of what the manifest says (core refuses a lower one, or the same one with other bytes). A document may list `withdrawn` versions (out of `versions`); a version that comes before others already published lists in theirs `includes`. `removed` lists the documents taken out of the history on purpose, deleted from core in the same window by its script (plan 261123 D18: the permission for Explorar became part of «Acompañar la cuenta de un menor»): signing does not ask them to stay. `reset` is the serial at which the history restarted (Israel, 04-11-2026, before launch: one version per document, the previous ones and their acceptances deleted): against a published manifest of a lower serial, signing it does not ask the old versions to stay.",
- "serial": 24,
+ "serial": 25,
  "documents": [
   {
    "id": "terms",
@@ -291,6 +291,27 @@
       "es": {
        "path": "privacy/261228.html",
        "sha256": "2e29d24ef1ea254281a050d52c012518c0687b8f43af7acb3416689045d0ae18"
+      }
+     }
+    },
+    {
+     "version": 261230,
+     "effective": "2026-12-30T20:00:00+01:00",
+     "material": false,
+     "changes": {
+      "es": "Se aclara que un proveedor de inteligencia artificial vinculado con tu clave recibe también el texto que estás escribiendo cuando usas con él una herramienta.",
+      "en": "It clarifies that an artificial intelligence provider linked with your key also receives the text you are writing when you use a tool with it.",
+      "ca": "S’aclareix que un proveïdor d’intel·ligència artificial vinculat amb la teva clau rep també el text que estàs escrivint quan hi fas servir una eina.",
+      "fr": "Il est précisé qu’un fournisseur d’intelligence artificielle associé avec ta clé reçoit aussi le texte que tu écris quand tu utilises un outil avec lui.",
+      "pt-BR": "Esclarece-se que um provedor de inteligência artificial vinculado com a sua chave também recebe o texto que você está escrevendo quando usa uma ferramenta com ele.",
+      "pt-PT": "Esclarece-se que um fornecedor de inteligência artificial associado com a tua chave também recebe o texto que estás a escrever quando usas uma ferramenta com ele.",
+      "de": "Klargestellt ist, dass ein mit deinem Schlüssel verknüpfter KI-Anbieter auch den Text erhält, den du gerade schreibst, wenn du ein Werkzeug mit ihm nutzt.",
+      "it": "Si chiarisce che un fornitore di intelligenza artificiale collegato con la tua chiave riceve anche il testo che stai scrivendo quando usi uno strumento con lui."
+     },
+     "files": {
+      "es": {
+       "path": "privacy/261230.html",
+       "sha256": "abb1c7448b76e83328889dac77273767702390354ae16d64197425db4bc2a210"
       }
      }
     }
@@ -681,6 +702,27 @@
       "es": {
        "path": "ai/261226.html",
        "sha256": "0d4d70834a0bc22a202386c46354bd4f6729a88c64acc8c669292e2f235f4925"
+      }
+     }
+    },
+    {
+     "version": 261230,
+     "effective": "2026-12-30T20:00:00+01:00",
+     "material": false,
+     "changes": {
+      "es": "Se aclara que un proveedor vinculado con tu clave también responde en Sugerir título y Reescribir historia, y qué recibe en cada una.",
+      "en": "It clarifies that a provider linked with your key also answers in the tools that suggest a title and rewrite your story, and what it receives in each.",
+      "ca": "S’aclareix que un proveïdor vinculat amb la teva clau també respon a les eines que suggereixen un títol i reescriuen la història, i què rep en cadascuna.",
+      "fr": "Il est précisé qu’un fournisseur associé avec ta clé répond aussi dans les outils qui suggèrent un titre et réécrivent ton histoire, et ce qu’il reçoit dans chacun.",
+      "pt-BR": "Esclarece-se que um provedor vinculado com a sua chave também responde nas ferramentas que sugerem um título e reescrevem a história, e o que recebe em cada uma.",
+      "pt-PT": "Esclarece-se que um fornecedor associado com a tua chave também responde nas ferramentas que sugerem um título e reescrevem a história, e o que recebe em cada uma.",
+      "de": "Klargestellt ist, dass ein mit deinem Schlüssel verknüpfter Anbieter auch in den Werkzeugen antwortet, die einen Titel vorschlagen und deine Geschichte umschreiben, und was er jeweils erhält.",
+      "it": "Si chiarisce che un fornitore collegato con la tua chiave risponde anche negli strumenti che suggeriscono un titolo e riscrivono la storia, e che cosa riceve in ciascuno."
+     },
+     "files": {
+      "es": {
+       "path": "ai/261230.html",
+       "sha256": "f45bc7fd7b0e25dd95aaf3c8c534f926a78ccc9ee3df29b0dfcaa6d29e5ae4ed"
       }
      }
     }
