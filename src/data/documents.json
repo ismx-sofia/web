@@ -1,6 +1,6 @@
 {
  "_doc": "Registry of the published versions of the legal documents (plan 261022-documentos-legales). One entry per version: `id` is the document in user_legal_document_type, `web` its URL slug, `version` YYMMDD of its effective date in Europe/Madrid, `material` → requires_acceptance, `changes` the «what changes» per i18n file (none on a first version), `files` the frozen bytes per web language with their sha256 and, for the versions published before /documents, the old URL they keep serving (`legacy`). A frozen file never changes: the build refuses one whose bytes no longer match. `serial` grows with every change of what the manifest says (core refuses a lower one, or the same one with other bytes). A document may list `withdrawn` versions (out of `versions`); a version that comes before others already published lists in theirs `includes`. `removed` lists the documents taken out of the history on purpose, deleted from core in the same window by its script (plan 261123 D18: the permission for Explorar became part of «Acompañar la cuenta de un menor»): signing does not ask them to stay. `reset` is the serial at which the history restarted (Israel, 04-11-2026, before launch: one version per document, the previous ones and their acceptances deleted): against a published manifest of a lower serial, signing it does not ask the old versions to stay.",
- "serial": 29,
+ "serial": 30,
  "documents": [
   {
    "id": "terms",
@@ -1348,8 +1348,8 @@
      }
     },
     {
-     "version": 270201,
-     "effective": "2027-02-01T20:00:00+01:00",
+     "version": 261231,
+     "effective": "2026-12-31T03:00:00+01:00",
      "material": false,
      "changes": {
       "es": "Se actualiza la cuota de inteligencia artificial de cada plan. En Starter, Plus, Pro y Max pasa a 24.000, 60.000, 150.000 y 360.000 tokens cada 4 horas, y a 72.000, 420.000, 1.050.000 y 2.520.000 cada 7 días: sube la de 4 horas y baja la de 7 días, salvo en Max, que sube un poco. Se explica el límite mensual de gasto que comparten las cuentas de un mismo grupo de planes, también las de pago, y qué gasta cuota y qué no.",
@@ -1363,35 +1363,38 @@
      },
      "files": {
       "es": {
-       "path": "subscription/270201.html",
-       "sha256": "1be1052d5671d633d28969e92a90d2d3ba48aca476f813e949815093eebdecbe"
+       "path": "subscription/261231.html",
+       "sha256": "f3226cd8a9966da846143eda6ee8c001ca69bb3e3fd305826a8c56051669f69a"
       },
       "en": {
-       "path": "subscription/en/270201.html",
-       "sha256": "418dc729a439d77cda64b15372c67967064e35f640a8b15d7ce6803d9c222c1b"
+       "path": "subscription/en/261231.html",
+       "sha256": "f4dc6202728a89ca8682190834013afd208af44cd20b3b234bb344b972f2b525"
       },
       "ca": {
-       "path": "subscription/ca/270201.html",
-       "sha256": "9c3cacb45932c427f4d7681f883099a627119f45a2e33cf359b3dbbf84abaaf3"
+       "path": "subscription/ca/261231.html",
+       "sha256": "92510c948f70d847a9656e2e42907111887c5a378a2a62761699b45a515b3621"
       },
       "fr": {
-       "path": "subscription/fr/270201.html",
-       "sha256": "9efc9cb7191f4945d0c92344468fc727167721e60576f85067d76d39bf8c96c1"
+       "path": "subscription/fr/261231.html",
+       "sha256": "fab121c04df2664bc092ae6a6f49edb6083d4be1d165df591c24c9d3f8b9ca47"
       },
       "pt": {
-       "path": "subscription/pt/270201.html",
-       "sha256": "7a1523d5c3a9ea1feb5c27726997fbda7d47e2641a37dfc5a9f60a950f42f11e"
+       "path": "subscription/pt/261231.html",
+       "sha256": "edb6494f209ebdfdb522dc0444a7c4d8de1fab926bc22a0cd994f58df3840c50"
       },
       "de": {
-       "path": "subscription/de/270201.html",
-       "sha256": "0bb10f4936deb09d1dc560adf4f6b4505f6c53a22dd66b55371912fd8ce5d893"
+       "path": "subscription/de/261231.html",
+       "sha256": "a7f97a3cca3a581f48f4d53a216592b4b7622a44a8440c189f2231a06cee8df7"
       },
       "it": {
-       "path": "subscription/it/270201.html",
-       "sha256": "0e8528c5c40b224c03a226cfb14fe71522f4ec17ecfb514b67408e4c1e3fad99"
+       "path": "subscription/it/261231.html",
+       "sha256": "3eb1367e90d8c0d80a47b43b0b2bcb94a72d0e0a5f4782212da4ba50d4e7e6b0"
       }
      }
     }
+   ],
+   "withdrawn": [
+    270201
    ]
   },
   {
@@ -1456,8 +1459,8 @@
      }
     },
     {
-     "version": 270201,
-     "effective": "2027-02-01T20:00:00+01:00",
+     "version": 261231,
+     "effective": "2026-12-31T03:00:00+01:00",
      "material": false,
      "changes": {
       "es": "La escala de puntos y medidas deja de repetirse aquí: está en la sección 6 de los Términos. Se simplifica cómo reportar. Lo que se puede y no se puede publicar no cambia.",
@@ -1471,11 +1474,14 @@
      },
      "files": {
       "es": {
-       "path": "guidelines/270201.html",
-       "sha256": "34a52262c546830cba98a1a608df8255db58ad4a15c0c0bf3643fb6156240793"
+       "path": "guidelines/261231.html",
+       "sha256": "9a279aba6ea007cfb1a7e7c8a783ce72f335cafce10a0029a03b7632189971ed"
       }
      }
     }
+   ],
+   "withdrawn": [
+    270201
    ]
   },
   {

@@ -501,6 +501,8 @@ class BuildTest(unittest.TestCase):
             (src / "data").mkdir()
             reg = json.loads((SRC / "data" / "documents.json").read_text(encoding="utf-8"))
             reg.pop("reset", None)  # the rules of continuity; the restart has its own case below
+            for d in reg["documents"]:
+                d.pop("withdrawn", None)  # what was withdrawn for real is not of this history: each case sets its own
             # The rules need a history: three more versions of the terms, announced, on the frozen file of the first.
             terms = next(d for d in reg["documents"] if d["id"] == "terms")
             first = terms["versions"][0]
