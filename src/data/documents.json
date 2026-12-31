@@ -1,6 +1,6 @@
 {
  "_doc": "Registry of the published versions of the legal documents (plan 261022-documentos-legales). One entry per version: `id` is the document in user_legal_document_type, `web` its URL slug, `version` YYMMDD of its effective date in Europe/Madrid, `material` → requires_acceptance, `changes` the «what changes» per i18n file (none on a first version), `files` the frozen bytes per web language with their sha256 and, for the versions published before /documents, the old URL they keep serving (`legacy`). A frozen file never changes: the build refuses one whose bytes no longer match. `serial` grows with every change of what the manifest says (core refuses a lower one, or the same one with other bytes). A document may list `withdrawn` versions (out of `versions`); a version that comes before others already published lists in theirs `includes`. `removed` lists the documents taken out of the history on purpose, deleted from core in the same window by its script (plan 261123 D18: the permission for Explorar became part of «Acompañar la cuenta de un menor»): signing does not ask them to stay. `reset` is the serial at which the history restarted (Israel, 04-11-2026, before launch: one version per document, the previous ones and their acceptances deleted): against a published manifest of a lower serial, signing it does not ask the old versions to stay.",
- "serial": 31,
+ "serial": 32,
  "documents": [
   {
    "id": "terms",
@@ -854,6 +854,27 @@
        "sha256": "faaa535423118bfe3af1c1e9dc8b9fb311da68603e12273d0e96fad8bb65458b"
       }
      }
+    },
+    {
+     "version": 270102,
+     "effective": "2027-01-02T00:00:00+01:00",
+     "material": false,
+     "changes": {
+      "es": "El mismo modelo que responde valora si lo que se escribe indica que la persona está en peligro, y en ese caso se muestran los recursos de ayuda en lugar de la respuesta. Antes, un texto con señales de riesgo no se enviaba al proveedor.",
+      "en": "The same model that answers judges whether what is written shows that the person is in danger, and in that case help resources are shown instead of the answer. Before, a text with signs of risk was not sent to the provider.",
+      "ca": "El mateix model que respon valora si el que s’escriu indica que la persona està en perill, i en aquest cas es mostren els recursos d’ajuda en lloc de la resposta. Abans, un text amb senyals de risc no s’enviava al proveïdor.",
+      "fr": "Le modèle qui répond évalue lui-même si ce qui est écrit indique que la personne est en danger ; dans ce cas, les ressources d’aide s’affichent à la place de la réponse. Auparavant, un texte présentant des signes de risque n’était pas envoyé au fournisseur.",
+      "pt-BR": "O mesmo modelo que responde avalia se o que se escreve indica que a pessoa está em perigo e, nesse caso, os recursos de ajuda aparecem no lugar da resposta. Antes, um texto com sinais de risco não era enviado ao provedor.",
+      "pt-PT": "O mesmo modelo que responde avalia se o que se escreve indica que a pessoa está em perigo e, nesse caso, são apresentados os recursos de ajuda em vez da resposta. Antes, um texto com sinais de risco não era enviado ao fornecedor.",
+      "de": "Dasselbe Modell, das antwortet, beurteilt, ob das Geschriebene darauf hindeutet, dass die Person in Gefahr ist; dann werden statt der Antwort die Hilfsangebote gezeigt. Bisher wurde ein Text mit Anzeichen von Gefahr nicht an den Anbieter gesendet.",
+      "it": "Lo stesso modello che risponde valuta se ciò che si scrive indica che la persona è in pericolo e, in tal caso, vengono mostrate le risorse di aiuto al posto della risposta. Prima, un testo con segnali di rischio non veniva inviato al fornitore."
+     },
+     "files": {
+      "es": {
+       "path": "ai/270102.html",
+       "sha256": "f16857d47f05544624eeabb6657f5f91257fc51f709dfd0bd7313eecc7ee88e8"
+      }
+     }
     }
    ]
   },
@@ -1653,6 +1674,51 @@
       "it": {
        "path": "crisis/it/261104.html",
        "sha256": "7e6cab36934f09d045f3bbd2c0af37009ee6d78f95457cc1607bcdf8affabee2"
+      }
+     }
+    },
+    {
+     "version": 270102,
+     "effective": "2027-01-02T00:00:00+01:00",
+     "material": false,
+     "changes": {
+      "es": "Quien valora si un texto hace pensar en una crisis es el mismo modelo de inteligencia artificial que responde, en el asistente y en las herramientas, en lugar de una búsqueda de expresiones. Se dice cuándo no hay valoración. Se retira lo que se decía de los cuestionarios de bienestar.",
+      "en": "Whether a text suggests a crisis is judged by the same artificial intelligence model that answers, in the assistant and in the tools, instead of a search for expressions. It states when there is no such judgement. What was said about the wellbeing questionnaires is removed.",
+      "ca": "Qui valora si un text fa pensar en una crisi és el mateix model d’intel·ligència artificial que respon, a l’assistent i a les eines, en lloc d’una cerca d’expressions. Es diu quan no hi ha valoració. Es retira el que es deia dels qüestionaris de benestar.",
+      "fr": "C’est le modèle d’intelligence artificielle qui répond, dans l’assistant et dans les outils, qui évalue si un texte laisse penser à une crise, au lieu d’une recherche d’expressions. Il est indiqué quand il n’y a pas d’évaluation. Ce qui était dit des questionnaires de bien-être est retiré.",
+      "pt-BR": "Quem avalia se um texto leva a pensar em uma crise é o mesmo modelo de inteligência artificial que responde, no assistente e nas ferramentas, em vez de uma busca de expressões. Indica-se quando não há avaliação. Retira-se o que se dizia dos questionários de bem-estar.",
+      "pt-PT": "Quem avalia se um texto faz pensar numa crise é o mesmo modelo de inteligência artificial que responde, no assistente e nas ferramentas, em vez de uma procura de expressões. Indica-se quando não há avaliação. Retira-se o que se dizia dos questionários de bem-estar.",
+      "de": "Ob ein Text auf eine Krise hindeutet, beurteilt dasselbe Modell mit künstlicher Intelligenz, das antwortet, im Assistenten und in den Werkzeugen, statt einer Suche nach Ausdrücken. Angegeben ist, wann es keine Beurteilung gibt. Entfallen ist die Angabe zu den Fragebögen zum Wohlbefinden.",
+      "it": "A valutare se un testo fa pensare a una crisi è lo stesso modello di intelligenza artificiale che risponde, nell’assistente e negli strumenti, al posto di una ricerca di espressioni. Si indica quando non c’è valutazione. Si toglie ciò che si diceva dei questionari sul benessere."
+     },
+     "files": {
+      "es": {
+       "path": "crisis/270102.html",
+       "sha256": "6b32e0bb3000314c3c47634f286b69571c3ea34931430f4e380ca5639d11b9b3"
+      },
+      "en": {
+       "path": "crisis/en/270102.html",
+       "sha256": "5b7a6c7e402cab934d6066bc02a563602fb41a800ccad036749cb8890194805b"
+      },
+      "ca": {
+       "path": "crisis/ca/270102.html",
+       "sha256": "9f0d67f20c4f859678b041ea9bfd92dc831846c219085d4f0e4c2dbc2e878c24"
+      },
+      "fr": {
+       "path": "crisis/fr/270102.html",
+       "sha256": "d4aa924fadb39560cd8a333063a94ab929696b329b82c9f16c6a7b7d158f6afc"
+      },
+      "pt": {
+       "path": "crisis/pt/270102.html",
+       "sha256": "f0effdcfe36abd8f7db690222a04119bcef3b672796e2eef481cf6b71b5faf00"
+      },
+      "de": {
+       "path": "crisis/de/270102.html",
+       "sha256": "a7254530116afd64e62c8f663944c1411626d7daea939c24bea57e6fdb90b73e"
+      },
+      "it": {
+       "path": "crisis/it/270102.html",
+       "sha256": "02dc4902e6faaacdb366bb1fae0a2826301ef7f01efbbd1da0e0155e454fe3a7"
       }
      }
     }
